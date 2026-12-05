@@ -1206,16 +1206,20 @@ class ChapterBinder {
             .replace(/"/g, "&quot;")
             .replace(/'/g, "&#39;");
     }
-    renderProseMarkBlock(block) {
+    safeProseMarkClass(value, fallback) {
+        const token = String(value !== null && value !== void 0 ? value : "")
+            .replace(/[^A-Za-z0-9_-]+/g, "")
+            .replace(/^[^A-Za-z_]+/, "");
+        return token || fallback;
+    }
+    renderProseMarkBlock(block, preserveBreaks = false) {
         var _a;
         const markdown = String((_a = block === null || block === void 0 ? void 0 : block.markdown) !== null && _a !== void 0 ? _a : "");
         // A malformed or accidentally exposed directive is never public prose.
         if (/^\s*\|\s*@/m.test(markdown))
             return "";
         const spans = Array.isArray(block === null || block === void 0 ? void 0 : block.spans) ? block.spans : [];
-        if (!spans.length)
-            return this.escapeProseMarkText(markdown);
-        return spans.map((span) => {
+        const rendered = (spans.length ? spans : [{ text: markdown, marks: [] }]).map((span) => {
             var _a;
             let value = this.escapeProseMarkText(String((_a = span === null || span === void 0 ? void 0 : span.text) !== null && _a !== void 0 ? _a : ""));
             const marks = Array.isArray(span === null || span === void 0 ? void 0 : span.marks) ? span.marks : [];
@@ -1235,8 +1239,51 @@ class ChapterBinder {
                         break;
                 }
             });
+            if (preserveBreaks)
+                value = value.replace(/\r?\n/g, "<br>");
             return value;
         }).join("");
+        return rendered;
+    }
+    renderProseMarkSemanticBlock(block) {
+        var _a, _b, _c, _d;
+        const kind = String((_a = block === null || block === void 0 ? void 0 : block.kind) !== null && _a !== void 0 ? _a : "paragraph").toLowerCase();
+        const metadata = (_b = block === null || block === void 0 ? void 0 : block.metadata) !== null && _b !== void 0 ? _b : {};
+        if (kind === "message") {
+            const direction = String((_c = metadata.direction) !== null && _c !== void 0 ? _c : "from").toLowerCase();
+            const style = direction === "to" ? "MessageTo" : "MessageFrom";
+            const sender = String((_d = metadata.sender) !== null && _d !== void 0 ? _d : "").trim();
+            const senderClass = this.safeProseMarkClass(this.WhoIsSender(sender), "Anon");
+            const details = [
+                sender,
+                metadata.recipient ? `to ${String(metadata.recipient)}` : "",
+                metadata.time ? String(metadata.time) : "",
+                metadata.service ? String(metadata.service) : "",
+            ].filter(Boolean).map(value => this.escapeProseMarkText(value)).join(" · ");
+            const detailMarkup = details
+                ? `<span class="MessageMeta by${senderClass}">${details}</span><br>`
+                : "";
+            return { style: `${style} by${senderClass}`, html: detailMarkup + this.renderProseMarkBlock(block, true) };
+        }
+        if (kind === "artifact") {
+            const artifactTypeToken = this.safeProseMarkClass(metadata.type, "Document");
+            const artifactType = artifactTypeToken.charAt(0).toUpperCase() + artifactTypeToken.slice(1);
+            const styleClass = metadata.style ? ` Artifact${this.safeProseMarkClass(metadata.style, "")}` : "";
+            const heading = [metadata.title, metadata.author, metadata.date]
+                .filter(Boolean)
+                .map(value => this.escapeProseMarkText(value))
+                .join(" · ");
+            const headingMarkup = heading ? `<div class="ArtifactHeader">${heading}</div>` : "";
+            return {
+                style: `Artifact${artifactType}${styleClass}`,
+                html: headingMarkup + this.renderProseMarkBlock(block, true),
+            };
+        }
+        if (["display", "epigraph", "verse", "transcript"].includes(kind)) {
+            const style = `ProseMark${this.safeProseMarkClass(kind, "Block")}`;
+            return { style, html: this.renderProseMarkBlock(block, true) };
+        }
+        return { style: "", html: this.renderProseMarkBlock(block) };
     }
     normalizeProseMarkPartition(payload, requestedChapter) {
         var _a, _b;
@@ -1250,10 +1297,11 @@ class ChapterBinder {
                 : ((_l = (_k = chapterInfo.Character) === null || _k === void 0 ? void 0 : _k[index]) !== null && _l !== void 0 ? _l : "Default");
             const blocks = Array.isArray(scene.blocks) ? scene.blocks : [];
             return blocks
-                .filter((block) => (block === null || block === void 0 ? void 0 : block.kind) !== "artifact")
                 .map((block) => {
-                const rendered = this.renderProseMarkBlock(block);
-                return rendered ? [`Body${sectionStyle}`, rendered, true, false, false] : null;
+                const renderedBlock = this.renderProseMarkSemanticBlock(block);
+                const rendered = renderedBlock.html;
+                const style = renderedBlock.style || `Body${sectionStyle}`;
+                return rendered ? [style, rendered, true, false, false] : null;
             })
                 .filter((feedline) => feedline !== null);
         });
@@ -1391,7 +1439,7 @@ class ChapterBinder {
             let thisSection = 0;
             // Each chapter holds a section.
             chapter.forEach((section) => {
-                var _a, _b, _c;
+                var _a, _b, _c, _d;
                 const sceneStyle = this.getSceneStyle(ChapterInfo, thisSection);
                 const sceneSetting = this.getSceneSetting(requestedChapter, thisSection);
                 // Define a Section ID for this section.
@@ -1408,10 +1456,10 @@ class ChapterBinder {
                 let sectionContent = "";
                 let lineContent = [];
                 // Get tag metadata for this chaacter type.
-                let TAGCONFIG = (_b = this.Config.TagConfig[sceneStyle]) !== null && _b !== void 0 ? _b : this.Config.TagConfig["Default"];
+                let TAGCONFIG = (_c = (_b = this.Config.TagConfig[sceneStyle]) !== null && _b !== void 0 ? _b : this.Config.TagConfig["Default"]) !== null && _c !== void 0 ? _c : { doName: false, doDate: false, doTime: false, doSetting: false, TimeZone: "Earth" };
                 // Handle story starter tags.
                 if (this.SHOW_STARTER_TAGS) {
-                    let sceneDate = (_c = sceneSetting.ISO) !== null && _c !== void 0 ? _c : "";
+                    let sceneDate = (_d = sceneSetting.ISO) !== null && _d !== void 0 ? _d : "";
                     let RegionName = `${sceneSetting.Area == "Unspecified" ? "" : (sceneSetting.Area + ", ")}${sceneSetting.Region}`;
                     let PlaceName = `${sceneSetting.Location == "Unspecified" ? "" : sceneSetting.Location}`;
                     //console.debug(ChapterInfo.Character[thisSection])
@@ -1617,6 +1665,11 @@ class ChapterBinder {
             }
             else if (style.includes("Note") && (!isSpecial)) {
                 //console.warn(style) 
+                isSpecial = true;
+                ParagraphStyle = style;
+            }
+            else if ((style.includes("Artifact") || style.includes("ProseMark"))
+                && (!isSpecial)) {
                 isSpecial = true;
                 ParagraphStyle = style;
             }

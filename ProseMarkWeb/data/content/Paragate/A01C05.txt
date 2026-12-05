@@ -1,0 +1,843 @@
+| @prosemark 	0.1
+| @strict 	true
+| @project 	Knightfall & Daybreak
+
+| @chapter 5
+| @name The Uninvited Guest
+| @brief
+|    A recovering Katiya storms through the threshold to confront her noisy neighbor and walks into Cody's surprise housewarming.
+| @purpose
+|    Bring Cody's family into his new home, force the protagonists into prolonged nonviolent cooperation, and complicate their hostile first impressions through ordinary social pleasure and unexpected consideration.
+| @blurb
+|    Katiya wants a quiet recovery. Cody wants a quiet evening. Neither gets one when his family stages an unexpected housewarming and she turns up among the guests.
+| @groups
+|    arc: temptation-and-misrecognition
+|    relationship: cody-katiya
+| @todo
+|    Settle the date and elapsed recovery time; establish the mechanics of the reopened, previously barricaded threshold; limit the party guest list; choose the practical obstacle to Katiya's departure; determine the first voluntary reason she remains; establish the handoff into Chapter Six.
+| @question
+|    What makes Katiya's arrival and initial inability to leave believable? What specific encounter makes each protagonist revise their judgment of the other? What changes when Katiya is free to leave but chooses not to?
+| @continuity
+|    Provisional story date: Friday 2028-04-28, following Katiya's Meadowdream fire on Saturday 2028-04-22 and Cody's workday on Tuesday 2028-04-25. Katiya's side of the door was fused and barricaded. Cody possesses her repaired carved owl; Katiya possesses his iPod. Miguel has previously encountered Katiya. Cody's parents' earlier offer to help furnish the house may have been declined; their access and surprise require a credible explanation. Katiya is still with Jullian. The shared door remains the only physical passage.
+
+| @scene
+| @name An Uninvited Guest
+| @created 26-11-21
+| @pov Katiya
+| @characters
+|    Katiya, Kimberly, Alan, Miguel, Kei (as present during setup; final attendance unsettled)
+| @setting
+|    Day: Friday (provisional)
+|    Date: 2028-04-28 (provisional)
+|    Time: Late afternoon to early evening
+|    Region: Davenshire / Colorado
+|    Area: Gaffesend / Evergreen Estates
+|    Location: Katiya's cottage, adjoining threshold, Cody's townhouse
+| @groups
+|    SaveTheCat:
+|        B Story / relational debate (provisional)
+|    Campbell:
+|        unset
+| @brief
+|    Recovery and an escalating household disturbance push Katiya through the closet into a surprise she cannot explain.
+| @summary
+|    Homebound after Meadowdream, Katiya becomes increasingly agitated by preparations in Cody's adjacent house. She crosses to confront him just as the guests conceal themselves for his arrival, is mistaken for an invited participant, and improvises a misleading explanation of their acquaintance.
+| @premise
+|    Trying to defend her solitude forces Katiya to participate in somebody else's domestic life.
+
+| @waypoint
+|    date: 26-11-21
+|    source: ChatGPT-GPT-6
+|    text: [Begin in Katiya's cottage, physically recovering from Meadowdream. Convey the recovery quest/order and unwanted dependence through immediate action or a visible document; avoid duplicating the full military debrief already paid for in Chapter Four. Flame-resistant bedding and Essence-assisted healing remain optional details, subject to established limits.]
+
+| @feedback 
+|    date: 26-11-22 
+|    source: self 
+|    phase: Narrative 
+> Consider whether this introduction is fully necessary if word counts are tight or it does not fit in here. Potential to condense and fold into next section before going to Cody's.
+
+| @ignore
+
+   P  A  R  A  G  A  T  E  
+   ACT 01  |  CHAPTER  05
+  ╓───────────────────────╖
+      :::::::      :::    
+     :+:   :+:   :+:+:    
+     +:+  :+:+     +:+    
+     +#+ + +:+     +#+    
+     +#+#  +#+     +#+    
+     #+#   #+#     #+#    
+      #######    #######  
+  ╙───────────────────────╜
+ >> KATIYA BREAKEY-HILDE <<
+
+| @endignore
+
+"No, but it actually says that?" Ryder asks. "You're serious?"
+
+It feels like if I grip the quest sheet any longer, I might combust the vellum. "I'll trade you," I say.
+
+He leans in the doorframe of my entryway, then hands me the sealed envelope holding a copy of the action report. Naya raises on her toes to look over Ryder's shoulder. 
+
+Ryder's face creases on the same wrinkle lines when he's reading. "Astonishing."
+
+"Get better," Naya reads. "That's the title. Then it says, two day quest." She flicks her tail. "Did you make a copy?"
+
+"I'm not a master forger," I say. "Besides — my handwriting is deplorable. If only there were a machine to do it."
+
+"If only," Ryder says, handing it back to me. "Well, we just wanted to check on you. Big first day, huh?"
+
+"That's right."
+
+Naya asks, "and the Essence transfusion went over well?"
+
+"I'm brimming with it. Feels like I can feel the little crystals of Eyr in my blood," I say, still feeling my hands shake. "Afraid to lift anything small or else I might break it — and the mood swings feel like I'm having a second time of the month."
+
+I cover my mouth, but Ryder laughs: a rare sight. He turns to look toward the sun, and so does Naya. "Well, we have a patrol to get back to. And you have a an enviable task."
+
+| @feedback 
+|    date: 26-11-22 
+|    source: self 
+|    phase: Narrative 
+> Cutoff here of where the above content could be cut or condensed into the lower content.
+
+I hold the smile longer, gripping the door. "I'll certainly try," I say, before closing it behind them and tearing the report out of the envelope.
+
+I flip to the cover page as I ascend the stairs: my legs still straining from the lap I ran around the lake this morning. The round, regal stamps are pressed into their fields by order of assessment: first of House Kesgrisin, then House Anastos. Below them, Bertram's circled "B.S." holds as a stand-in without a stamp, and below that, my brother's "E.B."
+
+I find the last space left when I make it to my desk in the bedroom, taking the quill from the inkwell in lieu of any regal stamp. "K.BH," I write and circle, adding the hyphen my brother's always left out.
+
+Then I turn the page before my stomach drops: a hefty document with a lot of blanks between the statements, scrawled with ink of different origins and handwriting with different strokes. They must have already aggregated most of their testimonies into this draft while I was busy with the medics.
+
+| @feedback 
+|    date: 26-11-22 
+|    source: self 
+|    phase: Narrative 
+> Decide whether Katiya's segments are pre-recorded during her time in hospital, or if she was left to recover until now and report on what happened in the house. Alternative option for the last line above, something like this stating that Katiya already gave a testimony:
+> "They briefly visited me in the medical building to collect my statements, but the transfusion had already begun, and I don't even recall what I told them."
+
+| @artifact
+|    type: document
+|    author: "CMDR Aldrin Valensend"
+|    title: "Incident Report: Meadowdream Fire"
+|    date: 2A-628, 54th of Verdantide
+> This document summarizes eyewitness reports of events pertaining to the Meadowdream Fire, and the initiate group's response on the first day of their cohort's probation.
+> Fire CAUSE unknown at this time. Adversarial instigation improbable. Flames started to the south-southeast 2 klicks past Meadowdream near the Willoughbry Barn.
+> First flare fired by JULLIAN ANASTOS one mile west of location.
+> Emergency preparation procedure incomplete by initiates: group arrived before departure of Response Team Zulu from Fort Bridge.
+
+I flip the page, feeling my heart rise into my throat as I skim the document.
+
+| @artifact
+|    type: document
+> Initiate KATIYA BREAKEY-HILDE advances without team present. Enters DUNVERS home upon report of child AYLEN inside.
+
+And then the long gap of an entire blank page, bounded at the end by:
+
+| @artifact
+|    type: document
+> Initiates ARYN KESGRISIN and BERTRAM SALDOFF complete rescue of AYLEN DUNVERS and initiate KATIYA.
+
+Yet I refuse to turn the page to see all the comments over this sparsely-written section, so I begin between the blocks of typed letters, knowing they'll formalize my rhetoric later.
+
+*I started by running away like I always do.*
+
+| @artifact
+|    type: document
+|    author: Katiya Breakey-Hilde
+> Initiate Katiya ~~flees~~ departs from scouting party as first responder on-site.
+> Encounters DUNVERS matriarch reporting missing boy AYLEN inside the family cabin.
+
+*Yet I was so transfixed on getting inside that I forgot to ask.*
+
+| @artifact
+|    type: document
+|    author: Katiya Breakey-Hilde
+> Boy reported last seen on second floor.
+
+*And then I dragged myself through, fighting myself every step of the way.*
+
+| @artifact
+|    type: document
+|    author: Katiya Breakey-Hilde
+> Obstructions prevented swift progress. Took stairs to ascend to second floor.
+
+*And the room.* 
+
+| @artifact
+|    type: document
+|    author: Katiya Breakey-Hilde
+> Sounds heard from closet. Child trapped behind door.
+
+*And I just waited there, frozen in a burning oven.*
+
+| @artifact
+|    type: document
+|    author: Katiya Breakey-Hilde
+> Boy retrieved after initiate destroyed closet door.
+
+*And I took so long that he went limp in my arms.*
+
+| @artifact
+|    type: document
+|    author: Katiya Breakey-Hilde
+> Victim weak at time of retrieval. Child shielded from fall through collapsing floor.
+
+*I wasted all the strength I needed to get us out.*
+
+| @artifact
+|    type: document
+|    author: Katiya Breakey-Hilde
+> Arrival of other initiates to complete save.
+
+| @sawdust
+|    note: Written before decision to move this to the end of the chapter. Reveal of child's death would overshadow narrative.
+
+And then I flip the page with my lies on the first page, holding my breath to see the feedback and the aftermath: all I didn't see when they took me away.
+| @artifact
+|    type: document
+> Child later pronounced dead after egress to Gaffesend Proper.
+My fist pounds against the desk, spilling deep red ink from the inkwell across the unpolished surface. It soaks into the fibers of the wood: an unremovable red stain forever marked across the pure grain, and I lift the pages moments before the ink can redact the irrevocable.
+My anger flares with the heat in my body: far too much of it, and I left a sizable divot in the desk. The metallic pen is crushed: the only wetness on the page are from the tears in my eyes that might evaporate if my body could reject the thought that I deserve them.
+But I read on as I sit at the corner of my bed, finding the first scribbles that were written there by other hands.
+| @artifact
+|    type: document
+|    author: Aryn Kesgrisin
+> Aside from unprompted departure from group, Initiate Katiya's response was swift and without hesitation.
+| @artifact
+|    type: document
+|    author: Jullian Anastos
+> Initiate Katiya's intrepid response was quick, fearless, and without hesitation.
+| @artifact
+|    type: document
+|    author: Bertram Saldoff
+Initiate Katiya ran from her party, but was brave and without hesitation.
+And even my brother:
+| @artifact
+|    type: document
+|    author: Erik Breakey
+> Initiate Katiya's response was quick, attracted to the burning cabin like moths to flame.
+And then I pen my testimony before I return the pages to the envelope, recalling the words we'll write for every incident like another signature.
+| @artifact
+|    type: document
+|    author: Katiya Breakey-Hilde
+The above information is a full and unequivocal report of the events witnessed. All thoughts and intentions are accurately chronicled in the above statements.
+I look once more to the pen that holds the power of redaction: how my soul longs to cross off and bleed on the pages even redder than the ink.
+*But I'll be better,* I tell myself. *My future acts will make this look like nothing. I will save someone.*
+And when I set the envelope on the far side of the uneven desk, away from the stain I left there, a deafening screech sounds off in the kitchen — much like the scream of a small animal.
+
+| @endsawdust
+
+| @waypoint
+|    text: [Start of disturbance that stops her from reading the rest of the report.]
+
+I hesitate to flip the page: it holds the truth of every affect my actions wrought, like turning over a test paper the schoolmarm sets face-down against the desk — and I know exactly how I felt during the examination.
+
+The feeling of my self-loathing disappointment fails to overcome the hurdle of fear. And the anger of my current state might burn the pages if I don't set them on the desk: truth-side down like the coward I am.
+
+And the distraction doesn't come until after it could ever be an excuse, as I sit there for minutes, wondering if my whole day will be spent in this room. A deafening screech sounds off in the kitchen — much like the scream of a small animal.
+
+"Khiras above," I mutter. "Even animals can break in now?"
+
+And then pounding, over and over, like blows of a blacksmith's hammer against steel, driving pain into my head with the sound of each slam.
+
+"Gods fucking damn it," I say, storming down the stairs, ready to incinerate whatever unwitting creature dares to break my two days of mandated inactivity. And then the screeching again, and then voices — but when I make it to the ground floor, I find nothing.
+
+"Hello?" I scream. Then the pounding starts again, and I try to locate it with my heightened senses, kindling fire in my hands as if I'd burn down this cottage just to remove a worthless pest.
+
+But the sound seems directionless, and the more the mechanical scream whirs, the voices chatter, and the pounding echoes, I find the only logical source in the exact center of the room.
+
+And then I catch a glimpse of a burly man like my stepfather, using a luminous, bright-green tool to drive holes into my wall. "Stop that immediately! What are you—"
+
+I reach to put my hands on him, barely restraining the anger that might crush bones in this state, but then I blink and he's gone: replaced with an empty wall, and the sound coming from somewhere behind the unmentionable space I bounded off with a bookshelf.
+
+I wanted to never speak his name again. "Cody," I say, and if it were any other day — and the crystalline Eyr didn't flood my circuits with so much Essence — I might have gone upstairs, wrapped my head with pillows, and tried to sleep until my afternoon run.
+
+But I grab at the full bookshelf, lifting and dropping it against the wall where Cody's dent still holds true. My hand incinerates the half-melted handle, melting it the rest of the way until the door opens, and even though the silence holds unusually long, I still pass through with the same rage.
+
+But I only find the space dark: shades drawn, and the life energy of a whole lot of people crowded in a tight space.
+
+"I said you should have started it earlier, Alan," a woman mutters to the man I saw only moments before.
+
+"I had to go home to get the grill you said I didn't need, Kim" he says, crouching behind the marble counter. I find five evenly-spaced holes in the wall, and the neon tool resting on the counter. "But if it's for my son, I'll do anything."
+
+And then she sees me.
+
+"Oh, dear, why are you hiding in there?" Kim says. "He can't see you there."
+
+"Finally coming out of the closet," says Cody's companion. "He must have left an impression, huh?"
+
+"Shut up, Miguel," says a dark-haired woman, as Kim comes to take my hand, leading me into position for some kind of an ambush: and if Cody's getting his comeuppance, I don't mind joining in on the fun.
+
+I make sure to close Cody's door behind me.
+
+"How do you know him?" Kim asks.
+
+"We're really close," I say, gesturing to the closet before realizing I'm giving too much away. But her face flushes, and the dark-haired woman looks surprised.
+
+"How close?" She asks. The man named Alan smiles.
+
+"You could say we're like neighbors at this point," I say. "More like sworn en—"
+
+A low hum reverberates from the far room, and it sounds like something heavy approaches. Cody must have a lot of enemies if this many people are here to attack, and before he opens the door in a near thirty seconds of silence, I ready myself to be the one to strike first.
+
+The door opens, and when he flicks on the lights, that's when we all finally make our move. 
+
+
+| @scene
+| @name The Surprise
+| @created 26-11-21
+| @pov Cody
+| @characters
+|    Cody, Katiya, Alan, Kimberly, Miguel, Kei; optional established friend or one carefully justified new guest
+| @setting
+|    Day: Friday (provisional)
+|    Date: 2028-04-28 (provisional)
+|    Time: Evening
+|    Region: Colorado
+|    Area: Evergreen Estates
+|    Location: Cody's townhouse, garage, living room, and kitchen
+| @groups
+|    SaveTheCat:
+|        B Story / social collision (provisional)
+|    Campbell:
+|        unset
+| @brief
+|    Cody comes home hoping to withdraw and discovers both an unwanted celebration and the Knight who nearly killed him.
+| @summary
+|    Cody's exhausting workday ends with a surprise gathering organized by loved ones. He finds Katiya inexplicably among the guests and reluctantly helps her navigate the situation while trying to keep the portal secret. Their forced alliance reveals the authentic claims and frictions of Cody's social world.
+| @premise
+|    Being cared for is not the same as being ready to receive care; protecting another person's dignity can begin before affection does.
+
+| @ignore
+
+   P  A  R  A  G  A  T  E  
+   ACT 01  |  CHAPTER  05
+  ╓───────────────────────╖
+     :::::::    ::::::::  
+    :+:   :+:  :+:    :+: 
+    +:+  :+:+        +:+  
+    +#+ + +:+      +#+    
+    +#+#  +#+    +#+      
+    #+#   #+#   #+#       
+     #######   ########## 
+  ╙───────────────────────╜
+     >> CODY DUNSMORE <<
+
+| @endignore
+
+It's one of those days where I'm too beat to even turn the damn stereo on.
+
+My hatchback snakes back down through the canyon, among the last to leave, and I still wonder how it was possible that I worked longer than Kei. I overheard tell from Nav about "some approaching event" — whether it's one of our department's 
+happy hours at the local Chili's — but it's a [day of the week], and it seems he doesn't even bother to come over and ask me anymore.
+
+I'm all caught up now, and I slaved away to get to this threshold: ready to accept more of the same uncreative weight when I roll in tomorrow.
+
+*I'll need to waste a whole lot more time efficiently to recharge,* I think, unbuttoning my pants to get some airflow as I pass the EVERGREEN ESTATES sign: debating which frozen meal it will be today, or if I'll just let so much time pass that I don't eat until tomorrow.
+
+A lot of cars line the street, and when I pull around to the back with all the garages, I press the button on the controller, remembering how I've procrastinated linking the second button on my controller to the garage door.
+
+But all I have time for now is to unwind, and when I pull in close enough that my old dog's suspended tennis ball plinks against the glass, I get out of the car with my work backpack, ready to draw the blinds, strip down, and relax in my chonies.
+
+But something feels off when I crack open the door and flick on the lights. Mom's weird questions after they never got the chance to come over — or Miguel asking me what my favorite IPA is — or Navesh asking if I have enough to work on — and so I zip up my pants before pushing the door further, not quite to the button when...
+
+I flick on the lights, and a familiar silhouette barrels towards me.
+
+"Surprise!" Several people shout, and it changes the expression on Katiya when she doesn't have the chance to slow herself. She collides with me, wrapping her arms around my waist with a hasty hug, sending both of us against the entry door.
+
+She feels different when she's not wearing the armor. And she grips so tight I think she might break my ribs.
+
+"Oh . . . wow," I say, slipping back into work mode with a smile, using Katiya's unlikely cover to button my pants the rest of the way. I laugh before proceeding, reading the repurposed birthday banner that reads HAPPY H DAY with B, I, R, and T tucked away. "H-day?"
+
+"Housewarming day," my mother says. Katiya looks up at me and blushes — our faces far too close as she's moored to the only refuge that might safely get her home.
+
+"Who is this special friend of yours, lover boy?" My mother asks, and there's that malevolent layer baked into her voice that only I can hear. *What are you keeping from us?*
+
+Kei reads my expression from across the room, surely finding more confusion at Katiya's assault than joy — and I hope this ambush doesn't hurt my chances.
+
+I push her off of me. "She's a neighbor," I say.
+
+"So a *neighbor* neighbor," my dad says. "But haven't you only been here for a couple of days? That's pretty fast."
+
+"Yeah," I say, looking to my computer tower tucked in the corner that I'd rather be playing games on. "We've found we both like fantasy stories. Can't seem to separate ourselves cleanly from other worlds."
+
+But my mother is a heavy reader. "So you read Tolkien? Or George R. R. Martin? Or how about Sanderson, or Herbert?"
+
+"Lord of the Rings. Say it," I whisper in Katiya's ear, and it makes her shiver.
+
+"The Ring Lord," she starts until I elbow her, "of the Rings. Very heavy book. I got it from the capital."
+
+"An old edition," Mom says, and I begin to wander away from Katiya until she tightly grabs my wrist. "Oh. The other guests, sure. But dinner will be ready soon — this time the barbecue came to you!"
+
+"What are you doing?" She mutters to me. "Don't leave me, you idiot!"
+
+"I don't know how you got here," I say, "but we're getting you out before you cleave someone's head off, you damn brute!" Her grasp on my arm tightens, and I feel my skin begin to warm a little, like touching my father's grill outside. "God damn it, okay," I say. "Just don't talk."
+
+| @note [Establish brief credit beat of goodwill for Nav being a good person but under the pressure of management]
+
+"Ah, the new homeowner," Nav says. "I'm only stopping by for the surprise. But I wanted to tell you that you should be proud."
+
+"Thanks, Nav," I say, shaking his hand.
+
+"Your father told me at work. You're about the only thing he's talked about since I started [fifteen?] years ago — and boy, you know the floor guys can sure talk." Miguel and Kei approach from behind him. "Well, I'll let you kids have your fun."
+
+"I thought I dreamed you, *chica*, the way you vanished like that," Miguel says. "Downright mercury-able."
+
+"Mercurial, you mean. You'll hurt yourself if you try using big words like that." Kei turns to Katiya as she still grabs my arm, and I'm unable to shake her off. "I don't think we've met. How do you know Cody?"
+
+"We're not friends, if that's what you're asking," Katiya says, lightening her grasp on my arm but not quite letting go of it. "Just saying that so you don't get the wrong idea."
+
+I laugh. "She's a popular streamer. She lives next door, and doesn't get much more contact than her super-chats on livestream."
+
+"So you're playing a bit?" Kei asks.
+
+"We don't play at all. Not when there's a war going on," she says, finally letting go. "But it's nice to meet you, I suppose."
+
+"Still in character after all this time," Miguel says, pulling out his phone. "What's your Snap or Insta?"
+
+Katiya stares blankly.
+
+"Stalker issues," I invent. "She keeps her stuff private after an incident — not that you'd do anything like that, but I hope you can understand."
+
+"Oh. Sure," he says.
+
+Then Katiya drags me towards the couch, to the only spot away from all the others. Miguel does his asshole trick to force my father to shotgun a beer while he's on the grill, and Kei goes over to talk to some childhood friends from my parents' neighborhood.
+
+I grab her by the shoulders. "How the hell did you get in here? I thought you sealed that door for a reason!"
+
+"Well, you didn't seal yours," she says, bashfully, "and there was so much noise that I couldn't rest."
+
+I close my eyes and take a breath. "Look. I don't even want to  deal with all this right now in the first place, but I promise: I'll get you home so we don't have to ever see each other again."
+
+Her expression softens as she turns to look out the window, and in the light I see she looks even more disheveled than she did before: wounded by something she'll never share. My father drains a beer with Miguel in front of the grill as my mother records a video. The house is mysteriously clean, with three shelves half-assembled, sitting in the corner as an unfinished surprise, and she says, "you're really saying that you don't want this?"
+
+I try to locate the feeling I should have at a moment like this, but it's not there: that spark that other people have. The reason I never felt a sense of rapture at my graduation. The reason I'll never really fall in love or get married, unless it's someone in my past that loved me for that fleeting frame of vivacious character.
+
+"I do, of course. Just not on a [current day]," I say, "a work day, and my space is mine, you know? It's not fun having people barge in."
+
+The loud music from Miguel's playlist makes it hard to hear her words, so she leans closer. "Then I guess we're even now," she says.
+
+I gesture to the closet: one of [house guest] leans against the door. "We can't get you in there yet, so look, you might as well enjoy this," I say. "Try a hot dog: it's not a dog. Then maybe some Doritos, with Mom's famous dip. And remember, you won't have to see any of these people again."
+
+She releases, and I realize she's been gripping my hand the entire time.
+
+"Just don't talk about violence and stuff," I say. "What about your interests? What do you do in your free time?"
+
+"I'm not a damn child," she says. "What do you mean?"
+
+"Or what can you talk about? How about fashion? You've got to wear something besides armor."
+
+"I'm not a girl," she says, tracing her finger against the scar on her cheek. "Not like your paramour over there. I'm not soft like that."
+
+"Paramour?" I pause. "Well . . . look, I can tell you've earned every once of strength you have. There's nothing wrong with that, and you certainly own it," I say, and her amber eyes lighten. "Look. Don't talk about war or suffering: some people here are still sensitive to it. All you're going to do is just ask people about themselves and let them talk: it's how you can make anyone like you."
+
+"Okay," she mutters. "But . . . don't go far."
+
+"This is my house. I'm not going anywhere," I say, rising from the couch, but then someone pushes me back.
+
+"How about a picture?" My mother asks. "With that neighbor of yours."
+
+
+| @scene
+| @name The Other Side of Ordinary
+| @created 26-11-21
+| @pov Katiya
+| @characters
+|    Katiya, Cody, Kimberly, Alan, Miguel, Kei; any optional guest already established in Scene Two
+| @setting
+|    Day: Friday (provisional)
+|    Date: 2028-04-28 (provisional)
+|    Time: Evening to late evening
+|    Region: Colorado / Davenshire
+|    Area: Evergreen Estates / Gaffesend
+|    Location: Cody's townhouse, family gathering, shared threshold, Katiya's cottage
+| @groups
+|    SaveTheCat:
+|        B Story / reluctant participation (provisional)
+|    Campbell:
+|        unset
+| @brief
+|    Katiya encounters the emotional reality of Cody's ordinary world and voluntarily prolongs an encounter she originally wanted to end.
+| @summary
+|    After the social panic subsides, Katiya observes Cody's family relationships and the peaceful pleasures of a household celebration. She notices his consideration and his discomfort with being cared for, participates in a small ordinary good without obligation, and leaves with a less certain judgment of him. Their exchanged belongings and unresolved household damage set the terms of future contact.
+| @premise
+|    A life without immediate danger can still require courage: the choice to accept and return ordinary care.
+
+"And you're that neighbor of his?" Some guy asks.
+
+"That's right. I stream videos for people on the net work," I say, then remember Cody's crucial caveat. "Of playing the video games. Like the war...erm, Animals and their Crossing, this nature story."
+
+"Very nice," he says, less perplexed than the last person that asked about a console. "My cousin's boy likes that stuff."
+
+"But enough about me," I recite, holding a thin, red cup with something strong inside of it. "Uh, so what about yourself?"
+
+Cody's mother Kim approaches from behind us as the gentleman talks on about jobs I've only ever heard about in the capital, reserved for the rich and powerful: jobs you can only have when food and water and health and safety are an assurance, not married to the work itself.
+
+"But that's what those office pukes do. I work with Cody's father Alan as a technician," he says. "The name's Bruce, but they call me Brucifer on the floor."
+
+"Like a code name," I say.
+
+"Yeah. Like the statue at the airport. And Alan's is Beefcake: he's seen service. Took a bullet before honorable discharge, and he's built like a damn—"
+
+"Oh, Bruce," Kim says, leading me gently by the hand. "Excuse us a second. I haven't gotten to talk to this young lady yet."
+
+"Don't miss the arm wrestling later," Bruce adds, before turning back to watch Cody help his father install shelves as they sip from those decorated cans.
+
+She sits me at the counter, pouring me another drink and nudging her bean dip closer. But I've known interrogations since I learned how to do them. "So what do you know of my son?"
+
+"Cody," I say.
+
+"He's never mentioned you. I'm surprised," she says. "But this is good for him: he's had it rough for a long time, you know."
+
+| @note [Potential dialogue exposition here to expose a sensitive side of Cody that challenged Katiya's perspective on him.]
+
+"He hasn't talked about it with me," I say. "Maybe just not ready yet."
+
+"And that's fine. But he needs people that can light up his life. That way you rushed him," she says with a laugh, "and that funny face he made there, I haven't seen him react like that in a long while. You seem like one of those special kinds of people in this world."
+
+"What kind?"
+
+"The kind that overflows with joy to share," she says. "He's all calloused on the outside and all — but trust me, I'm sure he still feels it."
+
+"I see," I say, reaching across the kitchen counter for something to snack on, over half-empty chip bowls and trays of meat circles and cheese, still astonished about how they source all this profound variety, until my hand grazes something that doesn't belong here.
+
+I lift it from behind the powered rice pot, and feeling the familiar etched contours in my hands immediately calms me down.
+
+"Oh, you know where he got that? Beautiful piece. My two boys used to love woodworking: I was thinking *Crate & Barrel* or *HomeGoods*, but it looks too nice for that."
+
+My father's carving is chipped in so many places, but it's been so thoughtfully and intensively put back together.
+
+"I'm just asking that you stick around," Kim asks, as I put my father's totem back on Cody's kitchen counter. 
+
+We watch the two men arguing over what *level* means, with Cody pulling out some glowing device and Alan using an actual level, telling him that *"he doesn't trust those commie devices for nothing."* Cody rolls his sleeves up his forearms, and I can see his definition when he holds the brackets and turns the screws.
+
+And so the celebration goes on, mildly fluctuating in number before Brucifer insists again on an arm wrestle.
+
+"This man and I can beat anyone here," Bruce says, wrapping his arm around Alan and gesturing to the kids on the couch. "Especially those office pukes." Cody and Kei laugh, sitting together on the couch as Miguel shows them something on his glowing box.
+
+"Oh please, boys, not here," Kim tells her husband. "You're both strong."
+
+But so many technicians have trickled in from second-shift hours, ensconced by Cody's father's barbecue that he cooks for holiday parties. They begin to insult each other like cadets, and for the first time, I feel entirely at home in Cody's world.
+
+One of the bruisers with a heavy beard gestures to me. "Everyone's in. Maybe we should get little missy here out of the way," he says.
+
+But Cody steps between us. "Come on, Squish, don't talk to her like that." I don't need a man to protect me, but his next words are a threat. "This girl could kill you: besides turning a wrench, do you even go to the gym?"
+
+The other technicians guffaw. A look of enviable pride flashes Alan's face as the man approaches me.
+
+"What is this?" I ask. "An arm wrestle?"
+
+"Too busy cooking and cleaning to know men's sport," he says. Then Cody looks angry, then confused at my reaction.
+
+"Really?" I ask. "Why do you think?"
+
+The man looks confused. I'm asking a genuine question.
+
+"Anyways, let's get this over with," he says, putting his arm on the kitchen table. "You drive my arm to the other side, simple as. I won't hurt you. Just submit."
+
+Cody glares at me: a look of horror on his face, but I oblige as he takes my hand, and I'm still looking at him when the man tries to wedge my arm early on the other side.
+
+Cody shakes his head, coaxing me to follow his eyes as he looks at the side of failure.
+
+"What in Jesus' name?" The technician says, as the others laugh. I slowly release my arm to fall in failure.
+
+"That's right," the man says. "You ain't got it, little girl."
+
+And then I feel my circuits blast with the slightest invocation. Just as I'm about to lose, we flip, and his hand slams against the table on the other side, and all the others are left astonished.
+
+Alan elbows his son. "A computer girl, you said?"
+
+"She's had other jobs," Cody says, grabbing my shoulder to pull me back, and whispers, "you can't do that!"
+
+"He's an imbecile," I say.
+
+"Well, I'll be damned if that wasn't impressive," the technician says, flexing his fingers. "No workers' comp for this. You should fight the big man! Or his son."
+
+Alan smiles mischievously. "Go on, Cody."
+
+"Ah, fuck," he mutters, face flushed.
+
+"You want me to let you win?" I whisper. "Consider it a mercy for the good food."
+
+"I don't take handouts," he grunts, and proudly rests his arm against the table. "Bring it on, barbarian Barbie."
+
+We hold hands again: this time he's the one afraid, and decides not to try and trick me like the other guy. He pulls his sleeve down a little further before his father places his meaty hands on ours, then beckons us to go.
+
+Cody's face contorts in funny ways. I find myself more transfixed by his forearms and the definition in his biceps: grimacing and breathing like he is, but twisting our grasp to admire the way his muscles move beneath his work shirt.
+
+Beads of sweat crest his hairline. He's certainly strong for a civilian of his build, and I warm myself with Essence so it looks like I'm sweating a little.
+
+Then I extort an answer.
+
+"Why do uou have it?" I ask.
+
+"What?" He groans, and I push a little further. "What, the ... wood thing? You threw it, remember?"
+
+I drive until his hand nearly touches the table. Miguel cheers in the background, and I remember to grate my words. "But why? Why did you fix it"
+
+"Because ... because it seemed like it mattered to you, okay?" he says, and I let up on my grasp. 
+
+We struggle a little longer. And right when he think he's got the upper hand, I make my move.
+
+Alan's pride is contagious, even though his son is being beat by a girl. *If only Father could see me now,* I think, before pinning Cody against the table.
+
+| @scene
+| @name unset
+| @created unset
+| @pov Katiya
+| @characters 
+|    unset
+| @setting 
+|    Day: unset
+|    Date: unset
+|    Time: unset
+|    Region: unset
+|    Area: unset
+|    Location: unset
+| @groups
+|    SaveTheCat: 
+|        unset
+|    Campbell:
+|        unset
+| @brief unset
+| @summary
+|    unset 
+| @premise 
+|    unset
+
+| @note
+> Scene four will be clean-up and set-up for later. Katiya gets a chance to leave but insists on staying to clean up. They get into an argument when everything seems to be improving. Set up next chapter and decide on what will happen.
+
+| @ignore
+ 
+   P  A  R  A  G  A  T  E  
+   ACT 01  |  CHAPTER  05
+  ╓───────────────────────╖
+    :::::::     ::::::::   
+   :+:   :+:   :+:    :+:  
+   +:+  :+:+          +:+  
+   +#+ + +:+       +#++:   
+   +#+#  +#+          +#+  
+   #+#   #+#   #+#    #+#  
+    #######     ########   
+  ╙───────────────────────╜
+ >> KATIYA BREAKEY-HILDE <<
+
+| @endignore
+
+
+"No. No, you're going to take this whether you like it or not," Kim tells me, wagging the finger she bandaged as she loads a plate with her other hand. "The technicians eat this for days! Don't tell me you didn't enjoy it?"
+
+"Oh, no, it was great," I insist. I can tell she loads all the excess things she's trying to get rid of.
+
+She pulls a long sheet of plastic film from a box with a metal edge that cut her moments earlier, piling the light plate higher and higher.
+
+"So that's paper?" I ask, taking an extra plate in my hands, scarcely able to believe its weight.
+
+"Oh, no, is that a problem?" She asks. "I know they can get soggy. Here. Cody," she snaps her fingers, "can you get me a plate from up there?"
+
+"Oh, no, that's not what I meant," I say, "I—"
+
+"But you're neighbors, aren't you?" She smirks. "I think a nice excuse to come back isn't the end of the world, right?"
+
+"Yeah..." I scratch my head as Cody glares at me, handing over an expensive plate to his mother.
+
+"The boy won't use this wrap for anything. He just keeps it in the take out box," she says, handing me the plate, heaped with food and a whole lot of meat. "You have a fridge, right?"
+
+"Fridge?" I ask. It's a cognate. "Oh, an ice box?"
+
+"Sure," she says.
+
+"And so you salt it?" I ask, looking at the fine cuts of tri-tip Cody says are his favorite.
+
+"Not me, personally," she says. "But my husband is *daring* with his cholesterol."
+
+The crescents in Cody's eyes are deeper than when he came in the door, but he still wears the same smile. And it feels genuine. "I can take it from here, ma," he says. "Work, tomorrow, remember?"
+
+"Please," she insists. "Just a couple minutes between the two of us, and your dad, and we could have this all done!"
+
+He laughs, standing there weakly like a marionette with only one string left. "Thanks, but I got it."
+
+"But you'll do it tonight, not tomorrow? Because—"
+
+"Kimberly," Alan says. "Let the boy be a man. He's got a girl to walk home."
+
+Cody approaches his mom, and gives her a sincere hug with the last of his energy. "Maybe a little invasive here being my place and all, but thanks, Mom," he says. "I love you."
+
+And a strange part of me hurts, watching the exchange.
+
+"We're so proud of you," she says. "And Jackson would be, too."
+
+Then Cody waves across the room to Alan, exchanging the slightest conceivable nod as his father coaxes Kim to go.
+
+*Tell him you love him,* I think, *what could happen tomorrow?*
+
+But Alan escorts her out the door, though her eyes are caught on all the unburned trash. I cycle the Essence to my hands. "Where's your burn pit?"
+
+"The what?" He asks. "The city collects it. Dear God, did your people invent cancer yet?"
+
+"Just trying to be helpful," I say. "Gods above."
+
+"It's fine. I just know you've been trying to leave since you got here," he says, and gestures to the closet. "No more parties, God knows I don't have the energy — so no noise complaints. So we can seal it off for good." He looks down at the plate. "Oh, and keep it, it's fine."
+
+But I just stand there, and suddenly I come to feel the imbalance of the atmosphere between our worlds: like resting here now in a mountain hot spring, when home is an endless cold plunge. 
+
+The water's fine when you're in it all the time. But the shock now might just stop my heart.
+
+"You're the richest person I know," I say, as he picks up porcelain plates and sets them in the metal sink. The room is silent, and it begins to scare me how anyone could ever get used to this.
+
+| @note
+|    date: 16-11-27
+> Both characters will provide each other with incomplete diagnoses for the other's ills from a position of spite.
+> Katiya tells Cody that he has to just start living instead of waiting for meaning: just do things (Miguel's tell left behind in the older draft)
+> Cody tells Katiya to stop fighting and holding all the weight of the world: to chill out.
+> But each solution is a freedom that they cannot grant themselves.
+
+"This world would destroy you," he says.
+
+"What do you mean?" I ask, collecting all the wasteful paper plates and cups. "A living — er, loving family? Not having the relentless maw of death forever chomping at your neck? Peace, instead of always being squeezed by terror?"
+
+"You act like fear is the only thing that makes life worth living," he says, running fresh water from the tap to clean the dirty plates. "You wouldn't last a day without it, and you're right — I *do* have it better than you. You went from an intruder to a tourist. And now you don't even want to go!"
+
+"You couldn't last a day in mine," I tell him, crushing the plastic cup in my hands. "Made so soft by this world that you'd bleed to death on the slightest cut!"
+
+"So tell me this, then: what is life about when nothing is left to chase you? What would you invent if you weren't fighting such a pointless war?"
+
+"Pointless?" I might breathe fire from the overwhelming Essence, since it can't manifest in my hands. "What's pointless is that you've had every chance to answer that question, and yet you never have!"
+
+"Then what is it, huh?" He asks, no longer tending the dishes, but starting to approach me, as if his extra inch of height could intimidate. "Sincerely, then, what's your answer?"
+
+"You just act," I say, poking his chest with my finger. "Stop slothing around waiting for a signal and just live!"
+
+"Spoken like a true soldier: living like your whole life as just orders," he says. "That's how people like you die so needlessly. How much will you ever live before you die, giving all you have for absolutely nothing?"
+
+"I don't have that luxury like you do, you damn lordling. You're worse than the nobles," I say, and up close, his skin and lips are so soft: untouched by real conflict, and it pisses me off even more. 
+
+"You'll never find peace in shouldering the weight of all the world, Katiya," he says. "The world always wins."
+
+"Yet I find a way to spend life instead of wasting it," I say, rushing towards the door after I throw my handful of crumpled trash in his waste receptacle. I storm all the way upstairs in Gaffesend, grabbing the music box from the stand with the old wires, scrub to that image I found on the screen and hold it out to him in the doorway as he acts like he's casually cleaning.
+
+"Maybe the boy in this picture can still teach you something. He's more a fighter than you'll ever be" I tell him, placing it on the counter, only to hear the sound of a knock in my world as the night settles on a day of questing.
+
+"Where did you—" he starts, but I close my door behind me: no longer a latch to retain it against the frame. I open my front door, greeted by Jullian.
+
+"Oh, and you finally show up," I say.
+
+"What?" He asks. "What's wrong?"
+
+"Nothing," I say.
+
+"Surely you're upset by the incident report," he says. "After a long day of scouting, I wanted to be the first to check on you."
+
+And I feel my anger twist entirely into something different, just as the closet door blasts open, and Cody stomps in with the statue.
+
+"And here's your stupid fucking statue," he says.
+
+Jullian's soft quiescence shifts into offense when he steps inside. "And who are — you're the inventor, uh, Cody?"
+
+"Jullian," Cody says.
+
+"What are you doing in my darling's home?" Jullian asks. "And now that I think of it ... was it coincidence, the night we met outside here?"
+
+"I'm a fixer of broken things," Cody says, setting the statue on the kitchen table. "It's no wonder I'm over often, but I'm leaving now." He turns to me. "When will I patch the wall with the dent, Miss Katiya?"
+
+I grumble, then I stutter. "Just fix the Gods-damn closet."
+
+A familiar glare of envy creases Jullian's face. "To have a noble at your beck and call," he says. "A Royal Inventor, no less - what *are* you to each other?"
+
+"And what are you to that catgirl?" Cody adds from somewhere behind my door, before loudly shutting his world away.
+
+"Cat girl? What does that mean? And — how do you even know each other?" I swallow. "Should I be worried?"
+
+"Not at all," he says, the expression still worn into his face. "He was outside your home, bleeding out about a week ago."
+
+"And the cat girl?" I ask. "Does he mean—"
+
+"Aryn. Aryn healed him," he says, "it was Aryn, Ryder and I."
+
+"Oh," I say. "The night you never came."
+
+"I'm sorry," he says.
+
+"No, no, I just meant — well, that's how I remembered it," I say, "not words of offense. But you're here now." 
+
+Then I remember the reason for his visit, and the truth I've deferred. The overturned packet brings me up the stairs faster than Jullian can grab my wrist, and I find it setting right next to where Cody's box used to be.
+
+Jullian rushes in right after me. "Wait — Katiya, so you haven't read it yet?" He watches my hand trembling over the fold in the middle of the sheets.
+
+I turn it over, reading the first words that have awaited me after all this time.
+
+| @artifact
+|    type: document
+> Child later pronounced dead after egress to Gaffesend Proper.
+
+My fist pounds against the desk, spilling deep red ink from the inkwell across the unpolished surface. It soaks into the fibers of the wood: an unremovable red stain forever marked across the pure grain. Jullian grabs my wrist from behind before I can bash again, and instead, I lift the pages moments before the ink can redact the irrevocable.
+
+My anger flares with the heat in my body: far too much of it, and I left a sizable divot in the desk.
+
+But I read on as I stand there, with Jullian embracing me, finding the first scribbles that were written there by other hands.
+
+| @artifact
+|    type: document
+|    author: Aryn Kesgrisin
+> Aside from unprompted departure from group, Initiate Katiya's response was swift and without hesitation.
+
+| @artifact
+|    type: document
+|    author: Jullian Anastos
+> Initiate Katiya's intrepid response was quick, fearless, and without hesitation.
+
+| @artifact
+|    type: document
+|    author: Bertram Saldoff
+Initiate Katiya ran from her party, but was brave and without hesitation.
+
+And even my brother:
+
+| @artifact
+|    type: document
+|    author: Erik Breakey
+> Initiate Katiya's response was quick.
+
+"How did it happen?" I ask Jullian. "Where did he pass? If only I..."
+
+"It was later," Jullian tells me, reaching to take the page from my hands as he embraces tighter, to try to absolve me of that grief, but I'm not ready.
+
+"If only I got there earlier," I say.
+
+"You ran away from us so quick," Jullian says. "How could you have left any earlier?"
+
+"I did run," I mutter.
+
+And so I pen my testimony before I return the pages to the envelope, recalling the words we'll write for every incident like another signature.
+
+"It's not your fault," he says. "You gave all that you could."
+
+| @artifact
+|    type: document
+|    author: Katiya Breakey-Hilde
+> The above information is a full and unequivocal report of the events witnessed. All thoughts and intentions are accurately chronicled in the above statements.
+
+I look once more to the pen that holds the power of redaction: how my soul longs to cross off and bleed on the pages even redder than the ink.
+
+*But I'll be better,* I tell myself, unable to incarnate the words in speech for Jullian to hear. *My future acts will make this look like nothing. I will save someone.*
+
+And when I set the envelope on the far side of the uneven desk, away from the stain I left there, the two of us get to bed, sharing a night that he probably thinks will help me forget.
+
+
+| @sawdust 
+
+But you'll never understand what it means to have everything and own nothing!
+
+"Then what is this?" I ask, holding the plate up to him. "How is there such abundance? And silence? You know what it's like, sleeping to the sounds of war in the months of Suntide when the burning heat keeps your window open?"
+
+| @endsawdust
+
+
+| @EOF
+
+---
+Annotations: 0,48125 SHA-256 718fc1cd7c6819cfbaf7  
+&ChatGPT: 0,3344 16327,1084 17761,27 26632,1268 35472,331  
+@SavantGuarde: 3344,261 3668 3956,2949 6951,21 6987,33 7033,26 7067,9260 17411 17475 17760 17788,8844 27900,7572 35803,218 36085 36381,1869 38256,1224 39489,8636  
+...

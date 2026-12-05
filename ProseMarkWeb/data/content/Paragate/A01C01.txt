@@ -1,0 +1,884 @@
+| @prosemark 0.1
+| @strict true
+| @project Knightfall & Daybreak
+
+| @act
+| @name Spring (Act One)
+
+| @chapter
+| @break true
+| @name Firsthand Home
+
+| @note
+|    source: Claude
+> This pass, 2026-11-15: all four chapters read in order against Draft One. Draft phase: narrative draft with its structure settled, the closest of the four to polishing. New comments from this pass are marked narrative or polishing as before. Earlier comments stand unless a new one says otherwise. The close-out list is at the end of the file.
+
+
+| @scene
+| @name A Night Alone
+| @created 2026-08-24
+| @pov Cody
+| @characters
+|    Cody, Kei, Miguel
+| @setting
+|    Day: Friday
+|    Date: 2028-04-21
+|    Time: 21:00 onward; visitors arrive at 22:00
+|    Region: Colorado
+|    Area: Emerald Estates
+|    Location: Cody’s townhouse
+| @groups
+|    SaveTheCat:
+|        Opening Image, Setup, Theme Stated, Catalyst
+|    Campbell:
+|        Ordinary World, Call To Adventure
+| @brief
+|    An unplanned housewarming interrupts Cody’s isolation before an impossible
+|    household fault draws him through the first threshold.
+| @summary
+|    Cody stays alone in his new townhouse despite telling his parents he would
+|    return for a farewell dinner. Miguel and Kei arrive with the missed meal
+|    and alcohol, turning his withdrawal into an improvised housewarming. Cody
+|    drinks, plays lacrosse with Miguel, and reconnects with Kei over the ambitions
+|    they have lost since college. Kei asks to see Cody’s dormant senior project,
+|    urges him toward Aerospace, and asks him to text her more; Cody promises both
+|    without taking an immediate concrete action. After Kei leaves, he pins their
+|    sparse conversation, settles beside the project, and begins to fall asleep
+|    while Miguel remains passed out nearby. A pressure disturbance blows open
+|    the front door and draws Cody to the under-stairs closet, whose door opens
+|    onto an unfamiliar adjoining house.
+| @premise
+|    Cody can still feel warmth, nostalgia, curiosity, and ambition when other
+|    people initiate contact, but he defaults to passive promises rather than
+|    action of his own. His friends bring the family celebration he abandoned
+|    directly to him; afterward, an impossible household fault gives his dormant
+|    curiosity something immediate enough that he cannot simply leave it alone.
+
+| @ignore
+
+   P  A  R  A  G  A  T  E  
+   ACT 01  |  CHAPTER  01
+  ╓───────────────────────╖
+      :::::::      :::    
+     :+:   :+:   :+:+:    
+     +:+  :+:+     +:+    
+     +#+ + +:+     +#+    
+     +#+#  +#+     +#+    
+     #+#   #+#     #+#    
+      #######    #######  
+  ╙───────────────────────╜
+     >> CODY DUNSMORE <<
+
+| @endignore
+
+In the long, dragging years after college, all I can ever ask for is to waste my life as efficiently as possible.
+
+| @note
+|    source: Claude
+> This line and the first line of Chapter Two are built as a pair, and the pairing holds. The cost is that Cody says the thesis again, aloud, to Kei: we learn to waste life efficiently. The spoken version is the stronger of the two because she answers it. If one has to give, it is this one.
+
+I waste it right now as I lie on the carpet, still dressed in formal work clothes. I told them I’d be back: Dad got the new smoker, and he’s been craving a chance to use it since. He’s been prepping a rack of ribs since sunrise, and Mom remembers when our family of four used to gather on the patio.
+
+But the comfort of dark spaces is one that has come to hold me tighter.
+
+| @sawdust [I am a living ghost; I can be touched but I can not feel; things pass through me that used to connect and I can feel the signature of their warmth I once used to feel]
+
+I stretch my leg to reach for my old lacrosse stick, then kick it up to a catch with my steel-toed shoes, cradling it upside-down as I take inventory of all I have right now. This interior space is inhabited but unfinished, like all the units on the other side of the street. It’s not enough to thrive — but most nights in college, I would forget to eat — and now that I’m alone, I try to locate a sense of fear that the rest of my life past twenty-five will be just like this.
+
+| @feedback
+|    phase: polishing
+|    type: continuity
+|    source: ChatGPT
+> Preserve the double reading of ‘interior space’ and ‘inhabited but unfinished,’ but the literal comparison still conflicts with the later statement that most units are unsettled. Adjust the comparison during polishing so the physical development remains coherent without explaining the metaphor.
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> The front door blows open about 2,200 words in, and nothing before it tells a reader which kind of book this is. The locked Act One decision kept a cold open in reserve as the anticipation device, and this draft has neither the cold open nor a substitute. The party earns its length as character work, so the cheaper repair is one early wrongness inside this inventory paragraph: a draught, a cold spot, or the closet handle seen and dismissed. That would also turn his later claim that he never noticed the handle into something the reader can check against the page. If the cold open returns, this comment is void.
+
+But then a car pulls down the vacant street: the high-beams slide across the barren walls. And then another set of headlights, this car blaring music with a trembling bass from the subwoofer that shakes the glass, nothing like the music my parents listen to.
+
+It could be for anyone that moved next door, perhaps a gathering or a housewarming. I thought about throwing one because it seemed like the regular thing to do, but I don’t cook must of anything unless it’s frozen or instant.
+
+| @feedback
+|    phase: polishing
+|    type: copy
+|    source: ChatGPT
+> ‘must of anything’ should be ‘most of anything.’ The weak housewarming excuse can remain if it is meant to expose Cody manufacturing a trivial logistical reason not to initiate.
+
+But then two muffled voices chatter somewhere beyond the glass, getting louder and clearer, and moved by enough curiosity, I rise to watch the strangers from behind my curtainless windows.
+
+| @feedback
+|    phase: polishing
+|    type: copy
+|    source: ChatGPT
+> Capitalize ‘but’ and change ‘class’ to ‘glass.’ ‘Moved by enough curiosity’ is also a candidate for simplification during the prose pass; the important action is that the voices finally get him off the floor.
+
+One voice makes my heart race. The other makes me panic, realizing I’m not making it out of here without a hangover. And together, I’m baffled about what force brought them together for the first time in ages, and how they found me here in the first place.
+
+I rush around the space to make it look like I was doing something: not a layabout like those nights in college. I turn the unmounted wall TV on, and the game I played much earlier reads KICKED FOR INACTIVITY.
+
+| @feedback
+|    phase: polishing
+|    type: compression
+|    source: ChatGPT
+> ‘Not a layabout like those nights in college’ explains what the physical scramble and KICKED FOR INACTIVITY already demonstrate. Consider trusting the joke and Cody’s behavior without the explanatory clause.
+
+“I know you’re in there,” he calls, pounding his fist on the front door. “I didn’t steal a thirty-rack from my cousin’s party to get locked out of this one!”
+
+“Maybe he fell asleep, Miguel,” she says.
+
+“Asleep? I swear … three seconds bro, then Kei and me are going through the damn window, whether it’s locked or not!”
+
+I hesitate to approach the door. Then Miguel starts dragging his greasy handprints all over the bay window.
+
+“Alright, alright,” I say, and find a smile crosses my face as I open the door. But something seems to trouble them.
+
+“It kinda sucks getting invited by your mom, you know,” Kei says. “She thought you invited us to dinner — like she suggested to you — and that you’re late to getting back because you stopped to pick us up.”
+
+“And yet you didn’t even invite us in the first place,” Miguel says. He’s in his work clothes like me: an Office Depot nametag reads VALDEZ-RUELAS pinned upside-down. “Do childhood friends mean nothing to you?”
+
+“I’m sorry,” I say. “I got wrapped up. We can all head over now. And I meant to, I—”
+
+“It’s ten o’clock, Cody,” Kei says.
+
+I look at my phone screen: a mess of missed messages from family and friends, and at the top, the clock is ten, right on the dot.
+
+“They figured you weren’t coming back, so we decided to bring it to you.”
+
+She hands me a plastic-wrapped paper plate of my favorite things, along with two additional plates. I think I feel a little bit of heat still in the entrees, though they’re mostly room temperature.
+
+| @sawdust [Kei says, “you still deserve to be celebrated, even if you won’t do it yourself.”]
+
+| @feedback
+|    phase: polishing
+|    type: dialogue
+|    source: ChatGPT
+> This directly states the emotional function of the friends bringing dinner. During polishing, test whether Kei would phrase the idea this therapeutically or whether the plates themselves can carry more of the meaning.
+
+The gremlin Miguel gestures to the crumpled thirty-rack under his arm, and waves the bottle of honey Jack like a wand. “Honey, drink,” he demands, then pushes me aside from the door, flicking the lights on.
+
+“How did you find me?”
+
+“You’ve been sharing your location with me since college,” Kei says. “Remember that semester you pledged? When they walked you, leaving your ass on that mountain by the sea with a jacket and the last quarter of a handle of Fireball?”
+
+| @note
+|    source: Claude
+> Kei can see where Cody is. That is a loaded device for the door story: each time he crosses, his dot either freezes on the townhouse or drops off her map. Nothing needs adding here. It is a live wire for Rule 4 whenever Kei is meant to notice, and its cause is already planted.
+
+I laugh, and my eyes move up and left. “Yeah, my pledge brother wouldn’t even pick me up. The only guy with a car was playing League.” I turn to Miguel as he tries to sit, but he falls through an empty cardboard box, spilling the cans across the carpet, but he holds steadfast to the handle of the handle. “That night tasted a lot like what he’s holding there. You saved me before I got to the bottom.”
+
+| @feedback
+|    phase: polishing
+|    type: copy
+|    source: ChatGPT
+> ‘the handle of the handle’ duplicates the noun. Keep the physical joke of Miguel falling through the box while protecting the liquor.
+
+“You’re lucky I’ve always been a year ahead, so I had a car,” she says, stepping inside as Miguel approaches us with three cans he scrounged from the floor. A mischievous grin splits across his face as he hands one to each of us. “It’s your fault that it’s warm, *puto*," he says. “The good Lord didn’t know about beer when he said that ‘man can’t live on bread alone!’
+
+He raises his car key to the side of the can, a hostage he plans to execute before we can protest, doing that asshole thing he does to force us all to drink. “You’re not going to waste my beer, are you?”
+
+“It’s not even yours, and— Miguel! Okay, okay, just take it outside, alright? Or the sink, just not in the house,” I say, coaxing him back out into the evening air.
+
+My feet crunch the late snow of fading winter. Both sides of the street are sparsely lit as our developer drags behind with the final touches: some settled, most unsettled, but all definitely sold.
+
+We chug in the darkness, and I learn that two years of office life has made me weak. I use my microwave for the first time to reheat our untouched leftovers, exchanging memories of high school through the entrees, and talking about Miguel’s split for trade school while Kei and I left Colorado to go to California for college. Then I’m harassed into another beer, and then another, and then a pull of Miguel’s handle, as Kei is responsible enough to know she has to drive home.
+
+| @feedback
+|    phase: polishing
+|    type: clarity
+|    source: ChatGPT
+> ‘Two years of office life has’ should agree with the plural subject. Also clarify ‘Miguel’s split for trade school’ during polishing; the intended contrast appears to be Miguel remaining on a trade-school path while Cody and Kei left Colorado to go to California for college.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Tenure ledger. Two years here, and two years twice in Chapter Four (the gate guard, and his answer to Reed), with Kei at three years and roughly one more than him. Chapter Three says the interview tour was eighteen months ago and that he has been there more than a year and a half. Pick one figure and sweep. Kei's arithmetic in Chapter Four only works with two years.
+
+But I live here now. And when Miguel and I laugh in the night, passing the lacrosse ball in the headlights of his beat-up Honda Civic as I struggle to run in my steel-toed shoes, reminiscing of our old team trips and games, a bad throw nearly shatters the glass of my front window.
+
+“No wonder you never scored a goal that first year,” I say. “I guess pre-gaming doesn’t work with sports.”
+
+“Fuck you,” he responds, and Kei laughs.
+
+The three of us head inside to crash on the carpet. Miguel moves to the futon before I can offer it to him. He mutters something about volunteering at his church in the morning, scrolls through his feed until his eyes get heavy, then falls asleep before Kei and I even notice: his phone still playing reels as it rests against the warmth of his cheek.
+
+| @note
+|    source: Claude
+> Withdrawn; see the next note. It is Friday night. Church in the morning lands on Saturday. The line has survived every draft, so it may be doing character work, but as written it is a weekday error.
+
+| @note
+|    source: Claude
+> Resolved by the rewrite to volunteering at his church. A Saturday-morning shift after a Friday night is ordinary, and the earlier flag called it a weekday error, which it is not. Strike the flag.
+
+The two of us are still on the floor, surrounded by a mess of crumpled empties, and my eyes trace the pallid walls as I try to gain traction against the spinning world. Kei reminisces further about high school seven years ago, and I can tell she feels the same rhyme of us finding ourselves together in dark spaces. Once she was president, and I was VP, planning the year in the dim light of that old club room in high school. Then it was so many nights studying together in a college dorm, and then a college house. And all these years later, it still hasn’t dared to be anything since.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Age ledger. Chapter Four makes Cody twenty-six: Reed is twenty-seven, a year older than he is, and Kei's age. That is compatible with the iPod in Chapter Three, a gift in his name in 2010. At twenty-six, seven years ago puts him a year into college, and Kei was a year ahead of him, so the club room they shared is eight to ten years back. The character bible still says twenty-seven, twenty-eight and twenty-eight. Draft Two is consistent with itself, so update the bible and correct this one figure.
+
+She snorts with laughter from the position she’s lying in. “I hope you won’t cover the walls with those gaudy posters like your room in the fraternity house — maybe I need to teach you what Home Goods is. And empty handles aren’t a conversation piece either,” she says, pointing to the bottle of honey Jack that went dry under Miguel’s supervision.
+
+“They used to be like participation trophies when drinking was new and cool, but I’ve changed a lot since college,” I insist.
+
+“Haven’t we both,” she says. “I think I’ve lost it, too.”
+
+“Lost what?” I ask. “I was saying we’ve matured. I have a mortgage now.”
+
+“The thing, you know, beyond all that stuff. The spark,” Kei says. “Whatever Miguel over there has — and he’s had it since grade school. You had it when you were doing the project. And at some point, I think I had it, too.”
+
+| @feedback
+|    phase: polishing
+|    type: dialogue
+|    source: ChatGPT
+> Kei is doing substantial thematic articulation in this stretch: celebration, the lost spark, belief in something more, and Cody’s career ambitions. Each beat works individually. During polishing, make sure the accumulation still sounds like Kei talking to an old friend rather than the manuscript diagnosing Cody through her.
+
+“Huh,” I say.
+
+She lets silence return to the room until the heater kicks on, prompting her next words.
+
+“What do you think happened to us?”
+
+“Us?” The question’s so large that I settle on playing it safe, though I long to reminisce on the unmentionable. “I think the world feels so big when you don’t have a scale for it yet, when you’re fighting to break out of the other side. But then you get some fraction of what you wanted, and you settle in, and — you know, maybe this is it. But it’s not nothing.”
+
+| @feedback
+|    phase: polishing
+|    type: compression
+|    source: ChatGPT
+> ‘The question’s so large that I settle on playing it safe’ and ‘I long to reminisce on the unmentionable’ explain Cody’s conversational strategy before the dialogue demonstrates it. Reassess how much of this interpretive scaffolding is needed once the scene is otherwise final.
+
+“But doesn’t that scare you?”
+
+“I don’t think so,” I say. “I said I wanted to be an astronaut at kindergarten graduation: you said something similar. Then in high school I wanted to design rockets. And now, we design battery enclosures,” I chuckle. “Not even batteries, but — I think it’s just life. We’re just more efficient now. We learn to waste life efficiently.”
+
+But she stirs on the carpet, shifting to add cadence. “I just have to believe there’s more,” she says. “Maybe you can’t be an astronaut — not with your shitty vision — but don’t you still want to at least reach for designing rockets? To move up, or at least across?”
+
+| @feedback
+|    phase: polishing
+|    type: line
+|    source: ChatGPT
+> ‘Shifting to add cadence’ describes the prose effect rather than a readily pictured physical action. During polishing, give the movement itself and let its conversational emphasis emerge from context.
+
+“I think I—” *remember really wanting to do that*, I almost say. “I think I, no, I do. The passion is still there, but there’s just a lot of dust on it,” I say, gesturing to the Pelican case tucked under the kitchen table.
+
+Her face lights up: maybe she didn’t notice it.
+
+“No way! Can I see it again?”
+
+We get off the floor and I quietly lift the latches, taking the project into my hands from the die-cut foam. It’s just as heavy as I remember it: a mechanical beast of rotors and unpowered lights.
+
+She smiles when I hand it to her. “As amazing as I remember.” She slides the power toggle on and off, noticing the dim green light fade as it tries and fails to wake. “I think he just needs a little charge, right?”
+
+“He’s been dead since college,” I say. “Once a battery goes below a certain voltage, it becomes defective. But you know that.”
+
+| @note “I think it’s important that these words are actually spoken by Cody instead of internal monologue.”
+
+| @feedback
+|    phase: polishing
+|    type: symbolism
+|    source: ChatGPT
+> Keep the diagnosis spoken by Cody. During polishing, reconsider whether ending on ‘But you know that’ weakens the harsher implication present in the earlier version: Cody knows an irrecoverably discharged battery is normally replaced or discarded. The ordinary engineering conclusion is what gives the unconscious self-description its sting.
+
+“Then find a new supply,” she says, and hands it back to me.
+
+| @note self "If a decision is made later for Cody to have an opportunity at something that isn't just the presentation in Act 4, seed it here. Otherwise this is enough."
+
+| @note
+|    source: Claude
+> The seed is acceptable as it stands: find a new supply, you should finish it, and I'll give it a shot. A promise with no object, date or second person is the point. Do not add more here. The risk runs the other way: if Act Four pays this off, it must use the supply line and the project already on the page, not introduce a new object, or the empty promise reads as an oversight instead of a pattern.
+
+“I would, if I thought it would change anything,” I say, returning the senior project back into the case, more focused on where I’m going to bury the large, cumbersome box since my parents won’t hold on to it.
+
+“Oh, come on,” she says. "You should finish it."
+
+“I'll give it a shot,” I respond.
+
+“Promise?”
+
+“Yeah,” I say. 
+
+I struggle to meet her eyes because I feel like too much time has passed, but she just lingers there, as if she’s still waiting for something.
+
+“Well, this was fun,” Kei says. She unties the jacket from her waist, putting it on. “I miss you, Cody, and I want you to text me more. Oh, and asking me for help over Teams on redlines doesn’t count.”
+
+“I miss you too,” I offer. “And yeah, I will.”
+
+She smiles one last time before closing the door. “See you Monday. And don’t sleep in too late for the Stand-Up Meeting again.”
+
+The door closes lightly behind her. I have to scroll far to find our past texts, and by the time I hear her engine start, I discover the last one I sent her three months ago.
+
+| @message @direction to @sender Cody @recipient Kei @time 08:37
+> Hey what time is the standup meeting?
+
+| @message @direction from @sender Kei @recipient Cody @time 08:38
+> It starts in twelve minutes! Are you going to be late again?
+
+| @message @direction to @sender Cody @recipient Kei @time 08:51
+> omw
+
+I pin her to the top of my messages. Maybe it will make me remember, though the seventeen unopened messages across my whole inbox beg to differ.
+
+I set the Pelican case on the floor against the wall next to Miguel, the only shape in a sea of cardboard that can hold my weight, and change the input on the old TV my parents handed down to me.
+
+`HELLO JACKSON`, it reads, queued with *Lone Survivor*, *Black Hawk Down*, and those shitty *Jarhead* sequels, though I just throw on something random as my eyes get heavy.
+
+| @note
+|    source: Claude
+> Jackson ledger for this chapter: the family of four on the patio, HELLO JACKSON on the hand-me-down television with its war films, my mother at the funeral, maybe this is how he felt, and losing a son for once. Five oblique plants and no explanation, which is the right ratio. It is also the ceiling for one chapter. Miguel says the name aloud to Katiya in Chapter Two, and the engraving and the photograph answer it in Chapter Three.
+
+I set the volume to two, and leaning against the wall, I feel the remote slip from my hands as sleep begins to release all the muscles of my body, eyes dragging from the subtitles of some 2000s movie to the carpet.
+
+I begin to drift off, but then the front door opens, crashing against the stopper on the wall.
+
+Miguel stirs again, his hand swiping empties in a crash that sounds like thunder, shedding several sheets of cardboard he improvised into a blanket, and with a start, I rush to the door with my lacrosse stick as an improvised weapon, realizing that Kei must not have closed it all the way.
+
+Outside, the trees are still: not so much as a whisper of wind shaking their leaves. I close the door, but a breeze still flows past me, leaving a chill that the heater can't settle.
+
+I search for the source, hoping I just found another item for the punch list. The air is dry, and when I stumble towards the source of the gusting winds — the small closet beneath the stairs — a faint, flickering light glows in the thin rectangle beneath the door, reflecting on the linoleum.
+
+The lacrosse stick braces me as I stumble closer, still feeling the buzz from Miguel’s liquid persuasion. I think back to my thermo class, knowing that all this flow *in* has to have an *out*, and hoping dearly it isn't some gaping hole to the outside.
+
+I touch the handle, and it’s freezing. Tumultuous winds scream beneath the door and through the cracks, and I find myself fixated on how strange the closet door looks. I never noticed the handle, etched with an intricacy so far outside the palette of the builders’ package.
+
+Surely Mom or Dad would have noticed it on any one of our tours, right?
+
+My ears pop, and I feel a swift reversal of the breeze, blowing in now through the crack beneath the door, and I think I hear something clatter on the other side. Then an odd, musty smell of age brings with it a sense of fear, remembering the college house we had to evacuate due to black mold.
+
+I'm not letting that happen again, because I own all of it this time. I turn the knob far enough that the latch no longer withholds the gale, and I lose all my control.
+
+The wooden door buffets me in the face. Stars flash in my vision, and if it weren’t for the lacrosse stick, I would have slammed my head on the granite counter. Instead, I find myself slumped beneath the bartop, barricaded by two metal stools.
+
+I rub away the ache in my head until the disturbance settles, then lift my eyes. No longer does the closet greet me, but the light of a whole other townhouse on the opposing side.
+
+
+
+| @ignore
+
+   P  A  R  A  G  A  T  E  
+   ACT 01  |  CHAPTER  01
+  ╓───────────────────────╖
+     :::::::    ::::::::  
+    :+:   :+:  :+:    :+: 
+    +:+  :+:+        +:+  
+    +#+ + +:+      +#+    
+    +#+#  +#+    +#+      
+    #+#   #+#   #+#       
+     #######   ########## 
+  ╙───────────────────────╜
+     >> CODY DUNSMORE <<
+
+| @endignore
+
+
+| @scene
+| @break true
+| @created 2026-08-29
+| @name Across the Threshold
+| @pov Cody
+| @characters
+|    Cody, Katiya, Miguel (asleep and audible across the threshold)
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Scene Two’s block is missing setting, groups, brief, summary, and premise. When they are restored, the summary must reflect the moons appearing here rather than in Scene Three, and the setting should name both worlds.
+
+The shapes in the opposing house flicker in a rustic orange, as if dimly lit by candlelight, and through the threshold, it looks as if the other side is a duller reflection of my own home. The footprint is nearly the same: all the bones of the house arranged with the same walls, but the corners are softer, as if the builders took sandpaper to every hard edge.
+
+I move my head to make sure the threshold isn’t an illusion, beginning to notice the strangeness of the color and texture. The floor is splintered with warped wooden planks that might have weathered whole generations of tenants, and along the walls, I can’t find a single white rectangle of a power outlet: decorated with gaudy, peeling wallpaper that yellows with age.
+
+My curiosity gets the better of me, whether it’s because Miguel invoked too many whiskey pulls from the bottle, I hit my head too hard, or this is all just a dream. My lacrosse stick becomes the cane that lifts me to my feet as the world still lightly spins. The only sound beyond Miguel’s soft snore is the wind: my house whistling on a ceaseless inhale, and after enough time passes, I decide to advance through the threshold.
+
+| @note
+|    source: Claude
+> Lock the two-stage recognition model. The real metal produces caution and eventually a desire to withdraw; the lake and two moons create the epistemic break. After the moons Cody accepts that his ordinary explanation has failed, but refuses to commit to a replacement explanation. Do not reopen this question in later passes.
+
+The contours of the floor change from my fake wood to real wood, some gaps showing through to the darkness of a basement that wasn’t an option for my unit. The space is code-less. I wonder if it’s some rich fogies that paid off the new HOA board and the inspectors, insisting on living in the technology of the last century. Why else would someone furnish their townhome this way, with walls and decor so aged my great-grandmother would be able to relive her childhood?
+
+“Hello? You forgot to lock your door,” I say, starting quietly, then sharpening my voice with each step. “Sorry to intrude, but I’m your neighbor on the other side. My name is Cody: Cody Dunsmore,” and without a response, I move in a little further, waiting there until the silence rings in my ears, until I’m convinced that no one is really home.
+
+But then I start to notice all the unmistakable little details, and a strange panic starts to shadow in my mind. The space is lit with real candles, dripping wax into the candlesticks, and the cast-iron kitchenware looks like it’s been used for generations. There’s no refrigerator, the air smells almost musty, and the place settings have those fancier plates beneath them — and most of all, on the far table, I find a knight’s costume, shaped to a woman’s measurements.
+
+| @note
+|    source: Claude
+> Retracted; see the reply below. Katiya wears her plate to the tavern in Chapter Two and again in Scene Three, so a second suit shaped to a woman cannot be hers. Either this is a different suit, her old issue or the previous tenant's, which would suit looks like it's seen hell and could carry the KESGRISIN history without anyone saying so, or Cody is looking at a different object, greaves or a helmet. Pick one and say which in a half-clause. A reader who has read both chapters in order will catch the mismatch.
+
+| @note
+|    source: ChatGPT
+> Agree. The previous-tenant option is especially economical because Chapter Two already puts KESGRISIN on the key; an old issue suit can make the cottage's prior occupancy tangible without new exposition. Do not make it Katiya's current armour while she is wearing that armour across town.
+
+| @note
+|    source: Claude
+> Retraction. My continuity flag was wrong. Cody says later on that she wears a flashier version of the outfit on the table, so the page already treats these as two suits, and Chapter Two supplies a compatible match: the old iron armour, a thick defence, against her own thin veneer. The table suit is the old issue and nothing contradicts. Remove it from the close-out. A half-clause tying it to the previous tenant would pay off KESGRISIN, but that is a bonus and not a repair.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> The plate-name lapse works as Cody not knowing “chargers.” Avoid stacking nearby jokes in which he inexplicably does not know ordinary household nouns; candlesticks itself does not need a joke.
+
+It shines with a metallic glimmer, even with nicks and scratches lashed into the surface finish. I touch the plating, expecting it to be convincing craft foam, but instead, the true metal is cool to the touch, conducting the heat away from my hands.
+
+| @note “Chance here to seed in the lore of the armor’s appearance being an imitation of ‘the old days of adventuring’ per the technological, near-industrial-revolution period this world exists in”
+
+It almost looks like an officer’s uniform from the twentieth century, yet plated with steel across the chest and gauntlets in a way that hearkens back to the middle ages. And it looks like it’s seen hell.
+
+But I feel my welcome overstayed in this odd, custom space without electric lights as the discomfort begins to turn my stomach, because I haven’t found a single shred of evidence of smoke and mirrors: not even a carbon monoxide or smoke detector, maybe hidden in the scenery like a queue line at a theme park.
+
+I turn to retreat home to my modern comforts, but it’s then that I see the greatest surprise of all leaning against the wall, right next to the closet door.
+
+I drop my lacrosse stick as I rush over, to try and take it into my hands, but the longsword is so damn heavy, nothing like the play weapons those basement-dwelling mall ninjas buy at conventions. The steel surface is battered and beaten like the armor: its edge so sharp I could get a cut just looking at it.
+
+“Christ almighty,” I exclaim, barely able to lift it, without even the slightest chance to level it. And I wonder how many wrist exercises it takes to hold a sword like this.
+
+| @feedback
+|    phase: polishing
+|    type: technical
+|    source: ChatGPT
+> Verify the intended sword mass. If this longsword is intentionally oversized or built for Essence-enhanced Guards, Cody’s difficulty can become another physical clue about the world. Otherwise a functional real-world longsword would be substantially easier for an adult man to lift and level than this description implies.
+
+In the corner of my vision, I think I see something shift behind the front windows. I take a glance, and all at once, my vague unease transforms into conscious fear, as I return the sword to its place against the wall.
+
+| @feedback polishing self “Find a better way to write the vague unease becoming conscious fear.”
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> The following observations already enact the transition from unease to fear. Preserve the shadow drawing his attention toward the window, but consider allowing the spiderwebs, curtains, lake, and moons to produce the emotional change instead of naming it in advance.
+
+I notice the spiderwebs collecting in the corner of the cabinets. The crimson curtains look bleached from decades of continuous sunlight, and beyond the imperfect, marbled window glass, the inexplicable view of a lake is accented with lanterns, explaining the rustic orange glow. Two moons hang above the water: one green and one pearlescent, shimmering across the vast lake in two parallel columns where the unfinished houses should be.
+
+“What the fuck?”
+
+I hear the heartbeat in my ears, and I suddenly long so much for the comfort of my unfinished home that is only several steps away. This space is dead silent in the absence of appliances. Yet I feel I’m at the mercy of something that haunts this place.
+
+I make the decision to lunge for my lacrosse stick instead of running away, and choose incorrectly.
+
+| @feedback
+|    phase: polishing
+|    type: narration
+|    source: ChatGPT
+> “And choose incorrectly” announces the consequence retrospectively before it occurs. The causal choice itself is useful; reconsider during polishing whether the narrator needs to tell us it was wrong before Katiya proves it.
+
+The front door blasts open, screeching on rusted hinges. The intruder closes the distance between us before I even have the chance to grab the shaft, blasting their glowing palm against my chest and casting me over the dining table, with a whole handprint burned through my beer-stained work shirt.
+
+The female knight is quick to pin me against the floor, straddling my waist with her strong thighs while holding what feels like a prop knife to my neck. I find a tremor in her hand when the edge abrades my unshaved stubble like a razor. And in her bright, golden eyes, I find the same fear when she looks away from me.
+
+She tries to mask her tell by tightening her grasp on both me and the blade. I’d think she was an influencer — or this was some kind of live-action role play from how she berates me in her mother language — but like everything else in this space, her act is so convincing. The way she holds back her emotions to stay strong is just as real as my mother at the funeral.
+
+| @note
+|    source: Claude
+> Just as real as my mother at the funeral is the first true sight either of them has of the other, and it comes while he is still calling her a cosplayer. It is the reason the four-beat disavowal in Chapter Two reads as false. Protect the sentence through every later pass.
+
+But a strange comprehension of her words overtakes me: I thought she was just speaking in tongues, but I feel my mind strain as it arranges itself to piece together the meaning of the words.
+
+“Just listen to me,” I beg, and when I respond, her head seems to ache, too. It’s only when the anguish passes that I realize I can understand her language fully.
+
+“Please listen,” I plead again, but the motions of my mouth and tongue feel different.
+
+| @lore "Translation mechanism defined here. Both gain the capacity to speak the other's language, even if unaware. It makes these characters' interactions with others easier to explain and less work."
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> The lore note above still defines the translation as speech. Chapter Three has both of them reading the other's script: the base of the owl, the back of the iPod. Amend this note to cover literacy so the payload and the page agree.
+
+“This house is no longer abandoned, interloper. This is my home,” she says.
+
+She glares down at me through what look like golden-colored contacts that almost seem to glow, and her blonde bangs conceal a convincing scar over her right eye: skin carved with a faint gash that barely missed, clipping her cheek and eyebrow in a small line.
+
+| @feedback
+|    phase: polishing
+|    type: pacing
+|    source: ChatGPT
+> The scar is worth preserving, but the detailed geometry of cheek, eyebrow, and near-miss occurs with a blade at Cody’s neck. During polishing, decide how much can register instantly without slowing the threat.
+
+“Did you hear me?” she asks, beginning to drag the cool edge of the blade against my neck, but not enough to draw blood. And I laugh, because my mind has to settle somewhere between conviction and denial.
+
+| @note From here on, cognitive dissonance. Occam's Razor pains him being unable to accept what he sees, but he still refuses.
+
+“Loud and clear,” I tell her. “I’m your neighbor, and you left the door open.” But my words don’t allay her. She rocks on my torso with every shallow breath, resisting every ounce of strength I have to fight with so little effort. She wears a flashier version of the outfit on the table, and I feel the coolness of her convincing armor chill the heat of my flesh as she sets aside the dagger to pin my arms with her gauntlets.
+
+“You aren’t going anywhere,” she shouts, trying to be menacing as she tightens her grasp to the point of pain. Her warm breath is on my neck as she grasps both my wrists with a single hand, then reaches again for the prop knife.
+
+Her hand trembles again, and she seems irritated when I notice: it looks like she’s going to cry. Her grasp weakens, and I feel the pulse of her heart accelerate.
+
+So she changes position, placing herself directly between me and the large sword leaning against the wall, as if I could swing it in the first place, never once breaking sight with stronger eye contact than I had at my first job interview. 
+
+| @sawdust [“and she can barely hold on to this act, breathing so heavily that” Too much of a tell that Cody probably cannot know]
+
+“Pathetic. Weak,” she pants, pointing the dagger at me as she braces her hand with the other, unaware of the inexplicable threshold there behind her. “You’re a fool to break into the military district. I’m a knight of the Royal Guard!”
+
+“I’m sure you are,” I tell her, though my voice also wavers. “And I am but a simple noble.”
+
+“Yeah, a simple, silk-handed lordling that broke into my house,” she says. “You'd be skewered like the crook you are if you didn't have someone minted to come looking for you! Pray to the Gods that daddy can save you from this one.”
+
+| @note "Katiya’s classification of Cody as a wealthy lordling now matters causally rather than merely supplying insults. She assumes he belongs to a class that can make an official dispute expensive for the Guard member involved. This misclassification can later help explain why she decides that filing an incident is more dangerous to her than simply ejecting him."
+
+Her embarrassing language annoys me more than it should. “Listen. The door was open, and I just walked in.” I point to the door behind her, yet she refuses to turn her head, or even blink, as if I could attack her that fast.
+
+“The closet? How would you break through a damn closet? There’s no windows in there.”
+
+“No shit,” I say, “I live there. My unit is on the other side!”
+
+“You do not live here,” she says, “this is the Military District, and you’ve proved that you are far too weak to live here.”
+
+| @note Once she refuses access, Cody decides that proving the closet route is not worth going through an armed soldier.
+
+“Fuck you,” I say. “I can bench a plate at least!”
+
+“Putting plates on benches?” She asks, circling the knife between her fingers. “What are you, some fat oaf that eats outside all day?” She looks for evidence between the tattered fabric of my work shirt — and I know damn well I train all the muscle groups three days a week to avoid getting chicken legs at the gym.
+
+The only way to get past this lunatic is diplomacy.
+
+“Look. I know you might be into cosplay or whatever, but this is taking things too far.” I rack my mind on all the anime and movies I’ve seen with characters like her, because maybe if I notice, it would calm her down.
+
+“Cosplay?” She asks.
+
+“Costume play,” I say, glaring at her in disbelief, this girl acting like a fish that’s never tried water. “At first I thought it was some grandma living here — the whole house is textbook fantasy. You look at Pinterest pages of fantasy games?” I still can’t find a power outlet, wondering how she plugs in a router.
+
+| @note “extra beat here from Cody as a crescendo to build her anger”
+
+“A costume?”
+
+I watch her nervousness escalate into something sharper as the words register. A sudden chill of fear makes me ramble further. “Do you use a laptop? Hell, I bet you don’t even play the games you stream.”
+
+“This is not a COSTUME!” She exclaims, and takes a cross-body swing with the dagger, and I feel myself roll towards the front door that’s still ajar. A strange heat comes off of her as she approaches me, and it almost looks like she is glowing: the metal armor taking on a crimson radiance.
+
+I try to remember the door code I set so Miguel doesn’t have to wake up to let me in.
+
+| @note Cody changes plans at this point.
+
+As I scramble backwards towards the door, I scan her house one last time to enumerate all the violations I’ll be anonymously reporting to the HOA to get her ass thrown out.
+
+But she’s not just angry.
+
+She’s offended.
+
+“Gods above, do you even understand how hard I worked for this? To get to this point in my life?”
+
+“Yeah,” I say, feeling my voice waver again. “Lots of trips to the craft store I’m sure: It’s so good that—”
+
+“How hard I worked to wear this? To have a chance to guard this village, and pathetic knobs like you?” Her voice cracks. “Why do you insult me like this?”
+
+My back touches the trim of the entry door, so now she’s just getting closer, and I feel that strange heat begin to burn like sitting too close to a campfire. It ignites the pain on my chest where her hand singed through my shirt, tipping the scales of adrenaline versus anguish.
+
+My fingers trace at the burn through the shirt, where my skin feels uneven. “I didn’t mean—”
+
+“Tell me, is it because I’m a female guard? Gods above, even the gentry believe it so: you don’t think I have a shot, like all the others?”
+
+“Of course not,” I say, then clarify, “no, not legitimate. Legit, I mean, as, as in, you’re very convincing. This is all so convincing, and I’m sure you have loads of followers like my cousin. If I didn’t purge social media, I know I’d follow you.”
+
+“You’re too scared to follow me anywhere,” she says, resisting the tremble that still resonates in her knife hand.
+
+“Online, I mean.”
+
+“On what line?”
+
+“The internet.”
+
+She laughs. “You join the civilian corps and I bet you’d still never get close to the front line. They’d have you peeling potatoes with those pink palms of yours!”
+
+“Soft hands? You stream on Twitch,” I say. "I’m the one that does the *real* work between the two of us.”
+
+“The real work is defending the ungrateful, undeserving gentry like you,” she says. “You’re not even worth the incident report: parlor lords like you jam the biggest rocks in the cogs of justice.”
+
+“Then join the Homeowners Board, if you even have a GED,” I say, yet she seems satisfied with her verbal assault.
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Compression. The scene turns at She's offended. After that turn the cross-world misreading joke runs five or six more times on one mechanism: the craft store, follow, online and the front line, Twitch, the GED. Each lands alone. In sequence they hold the scene in place for about thirty lines after it has turned. Keep the two exchanges that carry plot: is it because I'm a female guard, which is her wound, and not even worth the incident report, which is why nobody in Gaffesend hears about him. Choose one more for pleasure and cut the rest. This is the one place in the chapter where trimming changes the pace of the act.
+
+But I’m over it.
+
+“Enough pretend,” I say. The radiant heat makes me hesitate on my next words: too afraid to even check if the alien sky still hangs beyond the door. “Y-your knife isn’t even real!”
+
+“Pray tell, does this feel real?”
+
+She takes a slash at me with the letter opener, but I have no space left in her house to retreat. My heels catch the back of the sill, and as I lean out into the night, all I have left is to grasp the frame.
+
+“It’s time for you to leave,” she says, and I feel the cold steel of her boot bludgeon me straight in the chest, graphing a brown outline on what's left of the patterned print.
+
+My sleeve catches on something sharp in the frame — the only resistance keeping me from falling headlong into the night, tearing directly down the seam until it fully parts the cuff. I grasp for the door one last time, only for the same serrated edge of an exposed nail to part the flesh of my palm.
+
+The shock distracts me from the hardness of my impact as I roll down the steps, coming to rest on my back, freezing, left with nothing more than the scalding pain in my chest and fresh blood pooling in my palm.
+
+
+| @scene
+| @name unset
+| @created unset
+| @pov unset
+| @characters 
+|    unset
+| @setting 
+|    Day: unset
+|    Date: unset
+|    Time: unset
+|    Region: unset
+|    Area: unset
+|    Location: unset
+| @groups
+|    SaveTheCat: 
+|        unset
+|    Campbell:
+|        unset
+| @brief unset
+| @summary
+|    unset 
+| @premise 
+|    unset
+
+
+| @ignore
+ 
+   P  A  R  A  G  A  T  E  
+   ACT 01  |  CHAPTER  01
+  ╓───────────────────────╖
+    :::::::     ::::::::   
+   :+:   :+:   :+:    :+:  
+   +:+  :+:+          +:+  
+   +#+ + +:+       +#++:   
+   +#+#  +#+          +#+  
+   #+#   #+#   #+#    #+#  
+    #######     ########   
+  ╙───────────────────────╜
+     >> CODY DUNSMORE <<
+     
+| @endignore
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> No scene block follows this header, so under strict mode this scene's text attaches to Scene Two. It needs a name, pov, characters (Cody, Aryn, Jullian, Ryder, with Katiya's window as presence), a setting, groups, brief, summary and premise. The date crosses midnight in this stretch, so state which side of Saturday this scene sits on and make it agree with Chapter Two, Scene Three. Scene Two's block is still missing the same fields, as noted above.
+
+
+I tear the sleeve the rest of the way off my favorite Friday work shirt, but the fabric is too thin to absorb anything. It was the shirt I won at the Christmas raffle. Now the machine-stitched Navidson-Monroe logo soaks to the same color as the rest of the fabric, and all I see is red.
+
+The cold air activates the burning I feel on my chest, but all I can tend is the long gash in my hand. I quickly realize that my work's first responder courses and that middle school health class didn't teach me anything, unable to remember the decade of my last tetanus shot.
+
+But it isn't a sense of fear that stunts my recall, nor is it the pain or the adrenaline. As I lie on my back, staring up at an impossibly pristine sky, I'm more concerned with whether I should be afraid of how indifferent I feel.
+
+A wide band of stars stretches across the sky, and it looks like the Milky Way — except none of the constellations look familiar. The brightest light comes from a blue, pale speck that furthers my discomfort, so instead, I calmly take inventory.
+
+| @feedback polishing self "Work at improving this paragraph to nor directly callout the 'uncanny valley' but invoke it.
+
+My hand hurts. The cut is deep, and I can't remember the last time I bled this much in all my life. The thin fabric is already saturated with my blood again, and I feel annoyed as I tear off another strip of my shirt to slow the bleeding, plotting a crimson cardioid on the gridded pattern. If I die here, it will make a great Netflix true-crime documentary — and my family could actually get paid out for losing a son for once. Or I live, coupling in the monthly lashings of my mortgage with some astronomical medical bills, and I wonder if I should take an Uber to an Urgent Care instead.
+
+I check my phone with my good hand, unable to get a signal, so I shamble across the street in search of a few bars, or at my house's WiFi — but none even show up. My fingers struggle to register as warm taps on the screen, and I shiver, settling with my back against a tree across the street on the shoreline, though I could swear Emerald Lake was another block away. I look where my house should be and find nothing familiar: a wrought-iron fence and a small terrace just like every other unit along the street, with about six steps leading up to each door.
+
+| @note self "Cody acknowledges he cannot 'go around' which was a prior plan."
+
+And then the fabric is wet again. 
+
+My teeth chatter. The cold air saps the warmth from my skin as I tear new holes for it to enter. 
+
+*Maybe this is how he felt,* I wonder. But these holes were torn on purpose.
+
+A group of three strangers approaches. Their footfalls are heavy against the street, and they hasten their walk when they find me slumped against the tree. They're carrying swords and wearing armor, and I don't know whether to laugh or to cry.
+
+I ask, "What is going on here? Early Halloween? Did y'all leave a D&D session?" The secondhand shame makes greater pain in my chest than the burn.
+
+One of them is part-human, dressed in full armor with dark hair, cat ears, and a tail. She casts fire between her fingers to light the spaces the street lanterns can't reach. 
+
+"Were you attacked? What happened?" She asks, but I'm mesmerized by the flickering flame. She takes my silence as apprehension. "My name is Aryn, the youngest daughter of House Kesgrisin."
+
+| @note ChatGPT From this point on, Cody's body and decisions should already accept that the impossible effects are real even while his mouth refuses the cosmology.
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Kesgrisin ledger, now that Chapters One to Four exist. Youngest daughter here and second daughter in Chapter Four agree with each other if there are two daughters, and with the name on Katiya's key in Chapter Two: Rayna held the cottage first, so Rayna is the elder. That contradicts the character bible, which has Rayna as the younger sister, although Draft One's Act Four already says she failed out of the class before Aryn's. Draft Two's order is the one that explains the cottage. Update the bible. My Chapter Four comment calling second daughter an error is withdrawn there.
+
+"And I'm Jullian," says the thin, blonde-haired one.
+
+"And I'm Ryder. Ryder Zebal," says the bald, dark-skinned man. He bends down to inspect my hand. "We're prospective knights with the Royal Guard."
+
+"Will you fill out a quest sheet for this?" Jullian asks, then the others look at him disapprovingly. He quickly changes his tone. "Then, uh, what happened?"
+
+"I fell," I mutter.
+
+"You fell?" He asks. 
+
+"Cut my hand on a nail. It's all this new construction," I say, "even got a nail in my tire the other day."
+
+"These houses have been here for a century," Jullian says. "What are you talking about?"
+
+"Then how did you burn your chest?" Aryn asks. She kneels to inspect it, and I notice the faintest slits in her bright, azure eyes.
+
+"I was attacked," I say.
+
+"By whom?" Ryder asks. "Gaffesend hasn't the space for crime. We can only hold on to this land because we stand together."
+
+| @feedback polishing self "Refine Ryder's explanation that Gaffesend only survives because everyone knows there is no space for crime or whatever."
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> This line opens with feedbsck, an unknown tag, which will fail a strict parse or be read as prose. Fix the spelling. Separately, the file now carries three feedback forms: multi-line, bracketed, and quoted-string with the source after the phase. Normalise the self-notes to one form before the polishing draft.
+
+"I can heal him," Aryn tells them. "I have the training." Then she turns to me. "Is that alright?"
+
+I ask, "as in a med-kit? Some peroxide and a bandage?"
+
+"No," she says. "With Essence."
+
+"What is that?" I expect it's an off-brand painkiller or holistic herbs: nothing better than a Band-Aid.
+
+"Look — do you want our help or not?" she asks, and all I want now is for these freaks to move on so I can get some real medical help.
+
+"Sure," I say.
+
+Aryn tends to the burn, placing her steel-plated gauntlets against my chest, and it feels like she's healing me with glove-warmers and LEDs. Her hands glow between the spaces in her armor like she's wearing Etsy light gloves, and my flesh feels hot.
+
+I'll die from cringe if I don't break the ice.
+
+"Where's the Neighborhood Patrol? I thought the cops were patrolling since those kids went tagging at the pool," I say.
+
+"What in Khiras' name are you on about?" Jullian asks. "Say, are you from here? What's your name, anyway?"
+
+"I'm Cody. Cody Dunsmore. I just moved here," I say, and realize I don't have a hand to shake.
+
+"It's strange," Aryn says.
+
+"What's that?" Ryder asks.
+
+"This guy doesn't have a shred of Essence in him."
+
+A panic flushes Jullian's face. He reaches to draw his sword. "Then he's not Human, you mean. Is he..."
+
+"No. Not even Chymaeran Essence. Nothing," Aryn says, "he has no Essence at all."
+
+Jullian's eyes nervously cycle between me and the window of my neighbor's house, still watching closely. "And what are you doing outside Katiya's house?"
+
+| @feedback polishing self "Clarify Jullian's reason for suspicion here." 
+
+| @note
+|    source: Claude
+> Chapter Two supplies the clarification for free. Jullian told Katiya he would come later and wanted her to meet Aryn, so these three are here to keep that promise. A man arriving at his girlfriend's door to find a stranger bleeding on the step has a reason for suspicion that needs no explaining. The line only has to sound like what it is, who are you and what are you doing at her house, and not a procedural reflex.
+
+"Katiya?" I ask. "So you know her?"
+
+"Yeah," Jullian says. "We met a couple years ago. Went through the service together."
+
+"Service?" I ask. "So you're all ex-military. Or National Guard or something, doing weekends."
+
+"We're . . . just friends," he says, looking down. "But we—"
+
+"So Katiya really lives there?" Aryn says: the first note of emotion I've seen flashes in her face. "The survivor Katiya?"
+
+"Yeah," Jullian says. "Why, does that surprise you?"
+
+"I haven't found the chance to talk to her yet," Aryn says. "I thought you two were close?"
+
+"We've been for a long time," he says.
+
+| @note self [Jullian is dishonest about his relationship with Katiya by omission. Seeds in his growing incompatibility desiring the freedom to live out his delayed youth.]
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Ryder is standing here. In Chapter Two he sits at Katiya's table while Bertram asks whether she and Jullian are living together, so he knows just friends is false, and the page gives him no reaction. In reading order this scene comes first, so the reader cannot yet know it is a lie. A look from Ryder is the only tell available inside the scene. Without it the omission is invisible until a reread.
+
+| @note
+|    source: Claude
+> Aryn's first flash of emotion is spent on the house, not on Katiya: so Katiya really lives there. With KESGRISIN on the key and Rayna at the back window in Chapter Four, a reader can assemble why by the end of the act. Whether they should is a decision recorded at the key in Chapter Two. If the answer is yes, this line and her last glance at the window are doing exactly enough.
+
+"Thanks for saving me," I say.
+
+"Do you have your papers?" Ryder asks.
+
+The word "papers" is kinda weird, but I oblige, in case they live close and I have to see them again. I reach into my back pocket with my free hand, but my wallet isn't there. 
+
+"Hold on a sec," I say, remembering the app I just installed, and retrieve my phone from my pocket. They stare as if it were some kind of monolith. I light the screen with a tap then swipe up for the button to turn on the flashlight.
+
+The phone vibrates, and the light comes on, far brighter than any of the sources around us. I hear their swords unsheathe as they instantly stagger backwards. But Aryn is the only one that doesn't even hesitate.
+
+"Good thing I downloaded the MyColorado app recently," I say, swiping down to type M-Y-C in the search bar, then selecting the first result. They're a still petrified, standing there with their swords drawn.
+
+I turn the screen around to them after turning off the flashlight. "See? Right here. Class C. I can drive. Also an organ donor, in case one of you gets stabbed in the liver."
+
+I hold the bright screen towards Ryder, and he draws closer, entranced by the display.
+
+"What kind of magic is this? Are you an inventor in the Royal Court of Science? Or are you a Mask, of the Gods?"
+
+"I thought his clothes were weird for a commoner," Jullian says, returning his sword to the sheathe for a second time. "Who else would wear such fine fabrics?"
+
+"I'm just an engineer. And hardly one at that. I design battery enclosures: not even anything interesting."
+
+"Like the new Essence capacitors? Wow. So an inventor, then," Jullian says. And for the first time, it's *their* turn to react without having any other rational explanation. "Sorry for troubling you. It's just surprising to see someone from the Court this far north."
+
+"Business is business," I tell them, feeling light-headed. "Well, I've got to go home and bandage this for real, or else it's going to—"
+
+I flex my hand, and it feels like nothing.
+
+"I have to . . ."
+
+I trace my fingers against my chest through the gaping fabric hole, and the skin is smooth, without pain to the touch.
+
+I turn the flashlight on again, looking down at my palm.
+
+"Feeling better?" Aryn asks.
+
+I swallow. "Uh, yeah."
+
+"Then you should get back to your lodgings," Aryn says. "Gods know Valenseia needs its edge on technology if we're going to hold the Purgatory Line."
+
+"We can escort you home," Ryder offers.
+
+"It's alright," I say. "I'm staying nearby."
+
+"If you insist." Jullian says. He extends his arm around Aryn to lead her away, but she doesn't lean any closer — and instead, she glances one last time to Katiya's window.
+
+| @note
+|    source: Claude
+> Whether or not intended, this is Jullian's second departure from her door in one night, and the first that only the reader witnesses. He arrives late, with company, finds a lit window, and leaves without knocking. It is the best empty-promise echo in the act. Keep it and let nobody comment on it. Chapter Two should not hold it either: Katiya never learns he stood outside.
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Three Guards now know that a man with no Essence at all, carrying a light brighter than a lantern, was bleeding outside Katiya's house. Jullian's silence about it the next morning is covered as his third omission. Aryn's is not. She healed him, she is the one who does not flinch, and in Chapter Four she spends a morning and a full day's patrol beside Katiya without mentioning the Court inventor on her doorstep. Either she raises it, which forces Katiya's first lie about the door and gives her thread in Chapter Four a door touch with a cost, or the page needs her reason for holding it. As written it reads as forgotten. These three are also the first case law for Rule 4, and so far only Cody's witness, Miguel, is heard from again.
+
+I wait until the three of them disappear down the street in the other direction, then try the handle of Katiya's door.
+
+It's still locked.
+
+Then I peer through the window, finding the far window ajar, my lacrosse stick resting on the floor, and the longsword missing from the wall.
+
+| @note "There is only one sword between all these scenes, and it is the longsword that was first leaning against the wall. Katiya only has a dagger in these scenes."
+
+Then I run around the back onto an unfamiliar cobblestone street, counting as many houses over as it took to turn the corner.
+
+I flex my left hand, still not feeling anything, gathering the courage to enter and rush back through the only egress from this world towards anything that makes sense. So I throw open the window, dragging myself over the sill and depositing myself on the floor. I twist my body to get my feet beneath me, grasp the lacrosse stick, and use it to lift myself from the splintered wooden planks.
+
+| @note self "The following paragraphs will be mirrored from Katiya's view of Cody in 1.2.2"
+
+On the other side of the threshold, I find the vicious survivor girl called Katiya standing in front of the marble kitchen island, looking confused and terrified. 
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Marble here; granite in Scene One of this same chapter, where he nearly hits his head; marble four times in Chapter Three. The conflict is inside this file as well as across files.
+
+| @note
+|    source: Claude
+> Survivor is Aryn's word, and Cody has picked it up within minutes of hearing it. Chapter Four ends Katiya's first scene on the same word in Aryn's mouth. Keep it here. It shows the label travelling ahead of her.
+
+I tear the rubber end cap off the lacrosse stick for a little more edge, flipping it around so the basket faces me. And surely enough, like a reflection, she levels the longsword with a single hand.
+
+We pause there for a couple seconds, and even though she has the better weapon, there's a panic still deep in her eyes, looking as if she's calculating whether to fight or run, and she knows like I do that only one of us is getting through that threshold at a time,
+
+I stagger my footing with my hands apart on the stick, ready to body her with a cross-check, waiting for her to make the first move since I'm on defense — even though I once played attack.
+
+And then she rushes me, gathering incredible speed as she dips her shoulder like a lineman coming in for a tackle, but I've already steeled myself on the decision to commit.
+
+The only thought on my mind is the mystery of her, and as she swiftly closes the space between us, I let the feeling of rage flood my muscles with every intention to resist her.
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Close-out, 2026-11-15. Four narrative items remain in this chapter. One: the genre promise before the door, by the cold open or by one early wrongness. Two: compress the argument after She's offended. Three: decide what Aryn does with what she saw, and give Ryder a reaction to just friends. Four: record the Kesgrisin order (Rayna the elder) and the ages (Cody twenty-six) in the bibles. The rules ledger for the act is at the end of Chapter Two. Everything else in this file is polishing.
+
+
+| @EOF
+

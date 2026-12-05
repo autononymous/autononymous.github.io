@@ -1,0 +1,1922 @@
+
+| @prosemark 	0.1
+| @strict 	true
+| @project 	Knightfall & Daybreak
+
+| @chapter 
+| @name Division
+| @brief 
+|    unset
+| @purpose 
+|    unset
+| @blurb 
+|    unset
+| @groups
+|    arc: unset
+|    relationship: unset
+| @todo unset
+| @question unset
+| @continuity unset
+| @note
+|    date: 26-11-17
+|    source: Claude-Opus
+> Pass of 26-11-17, after the generative revision. Changes since 11-15: the Scene Three aftermath is written, the wrong-house ending and the old flare draft are gone (the cut aftermath is kept as sawdust at the end), and the sigh typo is fixed. All feedback is now in the expanded form. Removed as resolved, withdrawn or superseded: the cat-ears, crowd-size, second-daughter, ages, Kei-apology and stranger-omission comments with their corrections, the first Eyr comment, the probation-clock pair, the timed-out comment (the phrase is gone), the four-beats aftermath plan, and two of my own 26-11-17 notes that misread the scene. Draft phase: narrative.
+
+| @feedback
+|    phase: narrative
+|    type: structure
+|    date: 26-11-17
+|    source: Claude-Opus
+> Chapter ledger. Calendar: Katiya's scenes are Saturday the 22nd, Cody's is Tuesday the 25th, so she ends the chapter three days behind him. Length: about 7,700 words (2,600, 2,800 and 2,300), the longest chapter in the act. Handoffs: keep only a survivor like you into only a lazy-ass bastard like me, and let ridiculous into unbelievable go quiet. Door story: Katiya touches it once, the magic box in her father's ritual, and Cody not at all. Still owed: Katiya's winter in her own terms. New in this draft: Erik is named in Scene Three's first line and arrives at its end, and the aftermath adds a second unplanted promise. See the comments at the scene opening and at Bertram's whisper.
+
+| @feedback
+|    phase: polishing
+|    type: metadata
+|    date: 26-11-15
+|    source: Claude
+> Every header in this file is unset: the chapter name, brief, purpose and continuity, and all three scene blocks. They parse under strict mode, but the ledger in Chapter Three is carrying this chapter's dates alone. Fill at least pov, characters and the setting lines before the narrative pass, so the filters and the continuity checks have something to read.
+
+| @scene
+| @name unset
+| @created unset
+| @pov Katiya
+| @characters 
+|    unset
+| @setting 
+|    Day: unset
+|    Date: unset
+|    Time: unset
+|    Region: unset
+|    Area: unset
+|    Location: unset
+| @groups
+|    SaveTheCat: 
+|        unset
+|    Campbell:
+|        unset
+| @brief unset
+| @summary
+|    unset 
+| @premise 
+|    unset
+
+| @ignore
+
+   P  A  R  A  G  A  T  E  
+   ACT 01  |  CHAPTER  04
+  ╓───────────────────────╖
+      :::::::      :::    
+     :+:   :+:   :+:+:    
+     +:+  :+:+     +:+    
+     +#+ + +:+     +#+    
+     +#+#  +#+     +#+    
+     #+#   #+#     #+#    
+      #######    #######  
+  ╙───────────────────────╜
+ >> KATIYA BREAKEY-HILDE <<
+
+| @endignore
+
+The next conscious moment, I'm pinned beneath the cabin's carved central column: the wastefully intricate serrations of my father's handiwork crushing my lower body as it crackles in the heat.
+
+| @note [Narrative-complete. Confirm it answers the Ch. 3 Archer line.]
+
+| @note
+|    date: 26-11-15
+|    source: Claude
+> Confirmed. Chapter Three now ends on Geoffrey Broderick: I need to check in on my son, tomorrow is a big day for him. This paragraph answers with a father who cannot reach his daughter. No word is shared. It is the quietest handoff in the act and the best.
+
+We are all stuck beneath the column in different positions: my father pinned at his chest without the motion to drive his arms, already weakened by the violence of a sharp edge that was meant for me. And as his blood stains the charred floorboards, my little sisters are too weak to even have the chance to fight, nor the voice left to scream as their coughs slowly fade.
+
+| @feedback
+|    phase: narrative
+|    type: continuity
+|    source: Claude
+> Lock what "a sharp edge that was meant for me" is: an attacker's blade (so Chymaerans were inside the cabin) or the falling column. Check it against the scar's origin and Erik's account before moving on.
+
+| @feedback
+|    phase: polishing
+|    type: redundancy
+|    source: Claude
+> "We are all stuck… in different positions" announces the blocking; let the positions show it. "Too weak to even have the chance" is wordy.
+
+| @feedback
+|    phase: narrative
+|    type: staging
+|    source: ChatGPT
+> Check the father's physical position against his subsequent ability to squeeze Katiya's leg. He is described as pinned across the chest without the movement to use his arms, yet his gesture is essential to the emotional and magical stakes. Establish just enough physical freedom for that action to be credible.
+
+I'm the only one cursed with a position to resist. I twist and thrash to get closer to them as every twitch of resistance scrapes my flesh, too short of breath to cry their names, and I feel a messy trail of blood that connects us all.
+
+| @note [Narrative-complete. "Cursed with a position to resist" is the scene's key line; protect it in polish.]
+
+| @feedback
+|    phase: polishing
+|    type: repetition
+|    source: Claude
+> "Resist" and "resistance" in consecutive sentences.
+
+I sense the fleeting Eyr that's left in their circuits with every shuddering breath, but I'm too weak to carry their weight; too powerless to send Essence to my muscles; too inexperienced to recirculate the energy of these flames into Essenced power that will free us from this hot box of crackling logs and scalding cinders.
+
+| @feedback
+|    phase: polishing
+|    type: terminology
+|    source: Claude
+> Cut the tricolon of named weakness down to the flame-recirculation clause. Watch the term discipline: Eyr is the substance, Essence the power. "Essenced power" doubles it.
+
+| @feedback
+|    phase: narrative
+|    type: worldbuilding
+|    date: 26-11-15
+|    source: Claude
+> Status of Eyr. Its first appearance is now K04 in Chapter Three, undefined, one letter away from the moon Eyris that Chapter Two names. Your definition (the dust of the crystalline moon in every living circuit; Eyr the substance, Essence the power) is clean and is on no page. Chapter Two already calls Eyris crystalline at the single-moon beat; one clause there or at the first naming of the moons teaches the word, and then K04 and this paragraph both read correctly.
+
+My father squeezes my leg with one of his trapped arms, using all his energy in a single wasteful gesture to beckon me to drain the last of his Essence, but I refuse, hoping the last fluid I have left in my body to sweat will be enough to reorient myself better.
+
+| @feedback
+|    phase: narrative
+|    type: character
+|    source: Claude
+> Two fixes close this beat. (1) Tie his offer explicitly to the "free us" chance above, so the reader feels she's refusing the way out. (2) "Reorient myself better" is too vague; aim it at them, toward a sister or toward him, so the refusal reads as choosing to die beside them.
+
+| @feedback
+|    phase: polishing
+|    type: terminology
+|    source: Claude
+> Under the Eyr/Essence rule, "drain the last of his Essence" may want to be Eyr.
+
+But I spent too much of it on my worthless tears. My arms are twigs compared to the thick central log: deprived of muscle when at eight years old, this body is only made to witness youth in absolute dependence.
+
+| @note [Narrative-complete. The conversion lands.]
+
+| @feedback
+|    phase: polishing
+|    type: render
+|    source: Claude
+> Keep "eight years old" as a plain fact; cut the essayist clause after it. "Worthless" names what "spent" already shows.
+
+The log walls close in like long fingers of a burning fist that clenches, and as I gasp for breaths, losing the strength of the precious, scalding air to drive my muscles, all I can do is cede my life to a desperate prayer.
+
+| @feedback
+|    phase: polishing
+|    type: imagery
+|    source: Claude
+> Simplify the burning fist to one image. Keep "precious, scalding air." Make the prayer ambiguous between rescue and release; "cede my life to" is stock phrasing.
+
+I never escaped this crumbling crypt of cinders. I never had the chance to spend the rest of my life in one long, exhaustive loop to get back to the very place that took everything from me. I never had the lust for power: the strength to bend steel and bash through walls; to crush the skulls of the Chymaeran arsonists; to dream of any act that might honor the ones I left behind.
+
+| @feedback
+|    phase: narrative
+|    type: continuity
+|    source: Claude
+> Confirm where "the very place that took everything" points, relative to Gaffesend (the cabin site, Hillfar, or the finale district). Confirm "honor the ones I left behind" still carries enough vengeance charge for the Chymaeran thread.
+
+| @feedback
+|    phase: polishing
+|    type: style
+|    source: Claude
+> Keep this as the only tense break in the scene. "Crumbling crypt of cinders" is heavy alliteration.
+
+But I'm just a child, and maybe it's a relief that nobody came.
+
+| @note [Narrative-complete. The "maybe" is the hinge; don't sharpen it.]
+
+The last segment of the wall collapses, entombing the four of us beneath a blanket of warm rubble that melts away all the anger and the vengeance.
+
+| @feedback
+|    phase: polishing
+|    type: render
+|    source: Claude
+> End the sentence at "warm rubble." The blanket image already carries the relief, and "melts away…" names it. Keep "the four of us"; it's the count the basement answers.
+
+And for just a moment, I feel the release of that oblivion that was stolen from me. But my lungs find another breath, and I'm thrust awake beneath the silken sheets of an unfamiliar bed.
+
+| @note
+|    date: 26-11-17
+|    source: Claude-Opus
+> Settled by the aftermath. Bertram's I know you were trying to get back in and you're never going back confirm the wish, so keep stolen. The basement finale is now about overruling the wish rather than revealing it.
+
+| @feedback
+|    phase: polishing
+|    type: word choice
+|    source: Claude
+> The blanket-to-silken-sheets handoff is strong; protect it. "Thrust awake" is passive, close to the earlier "dragged."
+
+| @waypoint [Katiya wakes and cools herself down from her panic.]
+
+My mind catches up on two decades of living history as I reach for something warm on the other side of the bed: the name loaded on my lips that I realize is no more than a wish. But the pillow is cold, and the bed feels so much bigger than it needs to be.
+
+| @feedback
+|    phase: narrative
+|    type: continuity
+|    source: ChatGPT
+> Check "two decades of living history" against Katiya's established age and the fire occurring when she was eight. If the phrase is meant to convey her entire life rather than twenty years elapsed since the fire, make that chronology unambiguous.
+
+My eyes are wet because I didn't have the conscious mind to resist this breach of weakness. These episodes were worse in the Barracks: so bad that they threw me in with all the other traumatized children of the war that tossed and turned too much in their sleep, given the abrasive, flame-resistant sheets that might resist their nightly visions of fire.
+
+But the sheets on this bed weren't woven for me. I must have kicked off the comforter during the night, and even with the cold night air recirculating through the open window, I still managed to flame several holes in the sweaty sheets.
+
+| @note
+|    source: ChatGPT
+> The scorched sheets externalize Katiya's trauma through her magic without requiring further explanation. Preserve the implication that involuntary Essence use has practical consequences, particularly if the later fire and examination depend on her inability to regulate herself under stress.
+
+| @note
+|    date: 26-11-15
+|    source: Claude
+> The window is open, and the owl that was carved to watch it is on Cody's counter with its wings glued back on. Nothing on this page needs to say so. The link depends on the owl having been established as the thing she sleeps by, which is the keepsake comment in Chapters Two and Three.
+
+| @note
+|    date: 26-11-17
+|    source: Claude-Opus
+> Planted without announcement: the fabric was woven for flame, at the end of Scene Three, answers weren't woven for me. The Barracks issued her flame-proof sheets, this bed did not, and the uniform is the first thing woven for her. Keep both wordings.
+
+My breaths are still shallow, my body still trapped in that never-ending sensation of endless freefall, leaving that feathering in my stomach that casts my fingers and toes in phantom static, waiting and waiting for when I'll crash against the end of this bottomless pit.
+
+| @feedback
+|    phase: polishing
+|    type: redundancy
+|    source: ChatGPT
+> The freefall image conveys panic effectively, but "never-ending sensation of endless freefall," "waiting and waiting," and "bottomless pit" repeat the same idea. Compress this passage during polishing; the grounding exercise that follows will communicate the duration and severity of her distress.
+
+But the end never comes, and all I can ever do is to distract myself from that infinite fall, so I listen for my father's words.
+
+*Katiya, my beautiful daughter,* he used to say, bracing me on his knee as I held tightly to him. *You have to focus now. Tell me. Where are you?*
+
+"I'm in the town of Gaffesend," I mutter, clutching my chest with numb fingers that still bend against my will. "We used to live there across the lake. This is my new home."
+
+*I need you to notice for me,* he said, rubbing my back as the cool outside air calmed my nerves. *And what do you see?*
+
+"My bedroom. In my new home," I whisper. "My own space. Plastered walls. A mirror. A magic box with pictures in it. And a fan." Every detail pulls me further from the fall, and I feel the cramp in all my joints lessen: the color flushing back into my body.
+
+I can feel his warm embrace before he sent me back to sleep, and the memory of touch gives me just enough to carry on.
+
+| @feedback
+|    phase: narrative
+|    type: continuity
+|    source: ChatGPT
+> Preserve the distinction between the father's original guidance and Katiya's present use of it. Since he died when she was eight, these must be memories of him soothing her during earlier childhood distress, not memories of him teaching her to cope with nightmares about his death. The technique also offers a valuable contrast with her later failure to maintain composure during the fire.
+
+| @note
+|    source: ChatGPT
+> This is an important counterweight to the nightmare: the father is not remembered only as a victim. He remains an active, loving influence on how Katiya survives the present.
+
+| @feedback
+|    phase: polishing
+|    type: tense
+|    source: Claude
+> Tense drift inside the memory: "used to say," then "he said", then "I can feel his warm embrace before he sent me." Pick one frame for the remembered father and hold it.
+
+| @waypoint [Brief moment of Katiya's observation of herself, insecurity/pain point and a little backstory.]
+
+The morning is still dark, but I've never been able to sleep a full night: so I decide to rise and strip the burnt sheets from the bed, cursing the expensive shopping I'll have to do later.
+
+| @feedback
+|    phase: narrative
+|    type: continuity
+|    source: Claude
+> Anchor the time of day in her terms. "Still dark" here, then a bustling Market Street, then morning sun on the lake at the door. The old draft's anchor works: merchants set up an hour after sunrise, so the stalls filling are the clock.
+
+There's a mirror at the other end of the bedroom, and I find the rare chance to see myself when the last three months has been spent sharing a communal space. 
+
+The person that looks back at me is carved as intentionally as the thousand sculptures my father whittled in the forest across Lake Gaffesend, carving all those trimmings and stumps from his work as a carpenter. But the difference is intention, and his comes from the sedentary softness of some semblance of inner peace, as if that could ever be a thing. 
+
+My intention lies in the realm of flesh and blood, not in the discarded shavings of wood that's already dead. Every part of my body that isn't soft by nature has been sculpted into something hard. My body is lashed with scars and burns because I can't excise my imperfections — I can only hope to work on what lies beneath them.
+
+| @feedback
+|    phase: narrative
+|    type: character
+|    source: ChatGPT
+> Decide whether Katiya's dismissal of her father's "sedentary softness" is intended as an unconscious rejection of the gentleness that once sustained her. The preceding grounding exercise establishes his tenderness as a source of strength; this passage seems to regard softness as weakness. That contradiction could be excellent characterization, but it should belong to Katiya's distorted self-image rather than accidentally undermine the father.
+
+| @feedback
+|    phase: polishing
+|    type: render
+|    source: ChatGPT
+> The sculpture comparison carries a meaningful contrast between her father's craft and her deliberate physical transformation, but the abstract explanation of intention occupies substantial space. Preserve the comparison while allowing the visible body, scars, and armor to carry more of the characterization.
+
+| @placeholder [Line here expressing how Katiya committed herself to combat and can't imagine how her scarred/rough body could be liked by anyone beyond Jullian, maybe how her friends in the Capital are already starting families. Quick line.]
+
+| @feedback
+|    phase: narrative
+|    type: character
+|    source: ChatGPT
+> Keep this addition brief and personally vulnerable. Its main purpose is to establish that Jullian represents a form of acceptance Katiya fears she cannot find elsewhere, preparing her discomfort when he praises Aryn. Avoid expanding it into a second retrospective account of her sacrifices or comparing her entire life with her former classmates.
+
+| @feedback
+|    phase: narrative
+|    type: render
+|    source: Claude
+> Tie the placeholder to the cold pillow from the waking rather than stating it. The empty side of the bed is already on the page; let the insecurity attach to that image.
+
+I try to wipe the exhaustion from my eyes: the worn crescent beneath my left eye forms a cross with the scar that severs my cheek and brow, and as a yawn creases my face further, I pull my uniform from the freshly furnished closet.
+
+I look once more in the mirror after all the labor of putting it on, wondering why they call it a breastplate when it's flatter than the capital fields — but beyond the inconvenience of clothes fitted from men's measurements, I realize that I spent more than a decade waiting for this exact moment.
+
+| @feedback
+|    phase: narrative
+|    type: structure
+|    source: Claude
+> She looks in the mirror three times (on rising, after dressing, and at "proud I should feel"). Fold the third look into this one and let the posters sit inside it. That saves a beat and keeps the pride moment single.
+
+So many nights I spent dreaming of the day I would get to wear it. I remember the fallen posters I pilfered from the streets of Northaven and hung in my quaint, shared bedroom: wondering if the bright crimson fabric and shimmering gold of the Royal Knight's uniform would be as majestic as the renderings, imagining the day I could be one of the heroes defending Valenseia.
+
+I look in the mirror, thinking how proud I should feel, even if there are no adornments of rank yet on the sleeve, or etched into the re-polished plating.
+
+| @note
+|    source: ChatGPT
+> Protect the childhood posters and the significance of wearing the uniform. They establish that Katiya genuinely wanted to be a Royal Knight, rather than pursuing the profession solely as a reaction to trauma. This makes Aryn's eventual admiration more complicated: Katiya's achievements are real even when she doubts her courage.
+
+| @feedback
+|    phase: polishing
+|    type: continuity
+|    source: Claude
+> "Royal Knight's uniform" on the posters against "Royal Guard" elsewhere. Confirm whether the posters advertise a different order or the same one under an older name.
+
+But it passes with the growing bustle of Market Street along the rear of the row house: a smell that fills the bedroom with a cool breeze, and I realize that one of the windows must still be open.
+
+| @feedback
+|    phase: polishing
+|    type: redundancy
+|    source: Claude
+> The open window is already established by the burnt sheets. Cut "I realize that one of the windows must still be open" and let the street noise simply arrive.
+
+| @note
+|    source: Claude
+> The pots-and-pans misdirection is good: her nerves go first to someone being inside her house. Keep it.
+
+It sounds as if pots and pans shuffle in my kitchen, and only when I get downstairs do I realize it's coming from outside.
+
+| @waypoint [Quick introduction of Derry and Carmen, stitched with another foreboding beat about the past resident.]
+
+"Hello?" A voice says. "Is that you still in there? It's been so long!"
+
+| @feedback
+|    phase: narrative
+|    type: setup
+|    source: Claude
+> "It's been so long!" spotlights the previous tenant's absence and invites the reader to ask where she went. Cut it, and let "You're not Rayna" pass as a mistake Katiya shrugs off. That keeps the plant buried for its payoff.
+
+I drag back the billowing curtains at the rear window, only to find a stout, bald man and a woman, unloading produce at one of the empty stalls.
+
+"You're not Rayna," he says. "But hey, I'd say you're a whole lot prettier."
+
+His wife slaps him, though a mischievous smile splits his face.
+
+He rubs the red from his cherubic cheeks. "My name's Derry, and this is my wife, Carmen. We thought the other girl was back since the window was open: she said she loved waking to the smell of fresh bread instead of waking to the knocker," he says.
+
+He holds a loaf to me, and I laugh nervously before raising my empty hands. "Haven't been paid yet: only rations in this house right now."
+
+"This is an investment," he says, before forcing the loaf into my hands. "Gods know that Gaffesend needs more Guards, and you need to be at your best," he says.
+
+"This is too much," I say.
+
+"Please," he insists. "I know you'll make a great customer."
+
+But before I can protest further, I hear two knocks at my door.
+
+Derry shrugs. "That's much earlier than I ever remember," he says, and I open the door to find I'm at eye level now with two men standing a step lower on my porch.
+
+| @feedback
+|    phase: narrative
+|    type: clarity
+|    source: ChatGPT
+> Clarify what Derry means by "That's much earlier than I ever remember." If it refers to a previous resident's visitors or customary morning routine, provide enough context for the remark to register as purposeful rather than arbitrary. The Rayna reference already supplies a subtle sense of the house's history; further foreboding should remain restrained.
+
+| @feedback
+|    phase: polishing
+|    type: character
+|    source: ChatGPT
+> Derry's wife is introduced but not given a distinct action beyond slapping him. This can remain economical, but check whether the physical comedy conveys their established relationship rather than making Carmen function only as a reaction to Derry's joke.
+
+Jullian and Bertram look to me, then the long loaf of bread, then back to me, as I tear off a large bite. Jullian holds another smaller loaf in his hands, broken in two, and behind me, I hear Derry's laugh when he peers through the window.
+
+Bertram's expression of annoyance is sated when he nabs the half Jullian saved for me. "Too slow," he says. "You had the whole night as a chance!"
+
+"I know, and I'm sorry," Jullian says, as Bertram nearly chokes on bread and a wry laugh. "I wanted to talk with you in private, but—" he looks to Bertram, who's already disappeared the entire half with crumbs all over his stubble.
+
+| @feedback
+|    phase: polishing
+|    type: staging
+|    source: ChatGPT
+> The bread exchange is effective physical comedy and establishes Bertram's familiarity with both characters. In revision, clarify whose annoyance is being satisfied and smooth "disappeared the entire half"; the blocking and joke are worth protecting.
+
+| @note
+|    source: Claude
+> The bread is the scene's engine: Derry's loaf, Jullian's broken half, Bertram eating it. Bertram's jealousy and Jullian's failure in one prop. Protect it.
+
+| @feedback
+|    phase: narrative
+|    type: continuity
+|    date: 26-11-17
+|    source: Claude-Opus
+> Bertram's jacket from Chapter Two, which he expects back and Jullian never noticed, is still unaccounted for on this doorstep. Scene Three now ends with Erik wrapping his own jacket around her, so the chapter has two borrowed jackets. Either let the pair mean something, the men who cover her and the one who does not, or settle Bertram's in one line here. It cannot simply vanish. The bread is already doing the triangle's work on this step, so the line must not compete with it.
+
+| @note [Katiya enjoys Bertram's response that she can't say, but also wants to hear Jullian out. So she doesn't particularly glare at Bertram, but expresses "let Jullian talk to me alone."]
+
+"No, go on." Bertram wipes his mouth, and waits until he notices that neither of us start talking. "Oh. Okay, then," he says, stepping across the street to lean against a tree, as the morning sun reflects across the lake.
+
+"I'm sorry," Jullian says. "But I'm told the beginning of all this is the only chance to make new friends."
+
+| @note [express Jullian's latent social disconnect]
+
+| @feedback
+|    phase: narrative
+|    type: character
+|    source: ChatGPT
+> Make Jullian's previous-night choice and apology legible without portraying him as selfish. His desire to establish friendships at the beginning of his appointment is understandable, but he has missed Katiya's need for intimacy and reassurance. Clarify enough of the tavern and overnight timeline that the reader knows exactly what he is apologizing for. This is a small incompatibility between two people who genuinely care about each other, not evidence that Jullian is uncaring.
+
+I restrain a sigh, then press my palm to his cheek and trace my fingers through his long strands of blonde hair. With my touch, he stops hunching his body, and we're back at eye level again. "But I really missed you last night, you know."
+
+"And I missed you," he says. 
+
+And he kisses me.
+
+| @note
+|    source: ChatGPT
+> Katiya initiating tenderness is an important counterweight to her self-image in the mirror. Preserve her capacity for affection, but consider whether forgiving Jullian immediately should leave a trace of unresolved disappointment. Her outward affection need not completely erase what she wanted from him.
+
+| @feedback
+|    phase: polishing
+|    type: staging
+|    source: ChatGPT
+> Check the physical description of Jullian straightening from his hunch so the height relationship remains easy to picture. The sigh typo is fixed.
+
+"Let's get going," Bertram says. "The first ones are going to take all the easy work!"
+
+Jullian takes my hand, and the three of us depart for the posting boards, as the rest of the city slowly wakes.
+
+"But really, though: there's someone I want you to meet," Jullian insists. "She's really cool."
+
+"She?" I ask. "It's another girl?" I tense my fingers, but chuckle when he recoils.
+
+"No. It's because she said she wanted to meet you," Jullian says. "She was the top of our class. Said she never got the chance to talk to you back in the Academy because she lived in the other direction."
+
+"So her family had a motor car, or a carriage," I say. "She never had to use the train or walk like the rest of us?"
+
+"I guess," Jullian says. "But anyways — just don't mistake her coldness for a lack of interest."
+
+| @feedback
+|    phase: narrative
+|    type: character
+|    source: ChatGPT
+> Jullian's reassurance that Aryn's coldness does not indicate disinterest partially explains the intended fake-out before Katiya and the reader experience it. Consider preserving greater uncertainty about Aryn's motives: she wants to meet Katiya, but that could signify admiration, scrutiny, or professional curiosity. Katiya's assumption about privileged transportation is a useful Reed parallel, provided the deeper grievance eventually becomes Aryn's apparent freedom from traumatic fear rather than class resentment.
+
+| @note
+|    source: ChatGPT
+> Jullian's enthusiasm for Aryn carries two pressures for Katiya: admiration of a professionally superior woman and the uncomfortable attention her boyfriend gives that woman's abilities. His praise should remain sincerely professional; Katiya's insecurity can supply the personal interpretation.
+
+We pass through the gates a couple minutes later, to hear the sound of metal clashing against metal. This is even earlier than I get up to run every other morning, and I let out a long yawn, opening my eyes again to find two figures dueling in the practice lawn, right in front of the posting board.
+
+There's that unsettling sense of entropy that itches my circuits — like the feeling near my home in the dodgier parts of Northaven, where Ahkvasans twist time to pilfer pockets — and when I look closer, I see the two dark peaks of cat ears.
+
+From the hulking form, I find her adversary is Paxton, and his face flushes with sweat and anger when none of his strikes seem to hit. "Are you going to strike or what?" He shouts. "You can't defend forever!"
+
+Yet as I approach, she doesn't even seem to sweat. A modest crowd of ten-or-so early risers looks on, and I stand next to Naya and Ryder as they give their appraisal.
+
+"Don't let him fool you," Ryder says. "Aryn's struck him three times already."
+
+Her face doesn't grimace with labor or exhaustion. Her motions are fitted with such intention and grace that it seems effortless, and when Paxton strikes with a punishing downward slice, she parries his weight instead of the blade.
+
+| @feedback
+|    phase: narrative
+|    type: staging
+|    source: ChatGPT
+> The duel should make Aryn impressive through composure and technique before she uses Essence. Preserve that distinction. "Parries his weight instead of the blade" suggests excellent leverage and timing but does not yet establish a clear physical maneuver. Give the reader enough blocking to understand how she redirects Paxton's attack. Also establish whether these are blunted training swords or live weapons; Paxton's aggressive strikes and Aryn's subsequent disarm have different implications depending on the danger involved.
+
+| @note
+|    source: ChatGPT
+> Paxton's escalating frustration usefully contrasts with Aryn's patience. She does not need to prove that she is stronger by attacking, whereas Katiya has spent years trying to overcome helplessness through greater strength. Preserve the contrast without making Paxton incompetent merely to showcase Aryn.
+
+| @note [Naya's presentation of Ahkvasan Essence is an introduction to a payoff later, when Jade uses this.]
+
+"Watch," Naya says, and I feel that sickening sense of entropy race my circuits again, but it isn't weaponized against me. For just a moment, time slows around us, and I witness the precision with which Aryn leverages his weight against him: but never on the offense. I can feel Pax's anger rise with every failed strike like a mutt that's been teased too many times with a bone.
+
+And when time restores, and the feeling of entropy entirely subsides, I realize that Aryn has gone the entire time without even drawing on her Essence.
+
+| @feedback
+|    phase: narrative
+|    type: worldbuilding
+|    source: ChatGPT
+> Clarify the observer-relative mechanics of Naya's time distortion. Is Naya slowing the duelists relative to the spectators, accelerating the spectators' perception, or affecting a localized field? Katiya must be able to observe Aryn's technique without the narration inadvertently implying that Naya enabled Aryn's performance. This distinction is especially important because Naya's demonstration establishes rules needed for Jade's later payoff.
+
+Aryn's eyes dart to Naya when her circuits resonate with Naya's distortion of time. And then she looks at me, flushed with the slightest sense of surprise. 
+
+"You should save your energy for patrol, Paxton," Aryn says, challenging him to strike her one last time, and he huffs a couple breaths before trying to fake her out with a vicious side-swipe.
+
+And then I feel the entropy twist again this time, but not from Naya — and faster than my mind can catch up, Paxton continues twisting without a sword in his hands, crumpling to the ground as Aryn finishes her parry with two swords in her hands.
+
+| @feedback
+|    phase: narrative
+|    type: worldbuilding
+|    source: ChatGPT
+> Distinguish Aryn's distortion from Naya's through an observable magical or perceptual cue, while preserving the surprise that Aryn possesses the same category of ability. Check whether Aryn could detect Naya's earlier interference under the established rules. Also make the final disarm reconstructible: Paxton's momentum continues, Aryn acquires his sword, and he falls, but the underlying physical action is presently obscured by the time effect. The reader should understand enough to appreciate Aryn's skill rather than attributing the entire victory to magic.
+
+| @note
+|    source: ChatGPT
+> The escalation from unaided defensive excellence to a decisive Essence-assisted disarm is structurally effective. It establishes that Aryn has been withholding capabilities rather than relying on them throughout, making her composure the more important source of Katiya's envy.
+
+"That's Aryn," Jullian says. "The Frost Laurel. Second daughter of Commander Kesgrisin: the only ranking half-blood in the Royal Guard."
+
+| @feedback
+|    phase: narrative
+|    type: clarity
+|    source: ChatGPT
+> This introduction delivers Aryn's moniker, parentage, birth order, and exceptional institutional status simultaneously. Decide which facts Katiya needs immediately. The Frost Laurel and the commander connection are enough to reinforce her intimidating reputation and possible privilege. Clarify whether "the only ranking half-blood" refers to Aryn or Commander Kesgrisin, and define what "ranking" means in relation to Aryn's recent graduation and the Guard's hierarchy.
+
+| @note
+|    source: Claude
+> "The Frost Laurel" is a good moniker if it pays off: in 4.3 Aryn draws the heat out of the fire to make the save. Frost as her signature turns the name into a setup.
+
+| @note
+|    date: 26-11-15
+|    source: Claude
+> Second daughter agrees with Chapter One, where Aryn calls herself the youngest daughter of House Kesgrisin, and with the key in Chapter Two, where Rayna is the elder and held the cottage first. The bible is what should change. The surname-and-Rayna decision is recorded at the key in Chapter Two.
+
+| @feedback
+|    phase: polishing
+|    type: continuity
+|    date: 26-11-15
+|    source: Claude
+> Commander is still open. The commander the reader met in Chapter Two is Aldrin, a different man. This line needs one clause placing Kesgrisin's command so the two are not merged.
+
+Paxton pants as Aryn gives him a hand, wiping his forehead. "Water," he begs, retreating towards the old Guild Hall building behind the posting boards.
+
+But then Aryn approaches me. 
+
+Her icy, azure glare pierces me as if I'm her next victim, but she drops the two swords before taking my hands.
+
+| @feedback
+|    phase: polishing
+|    type: staging
+|    source: ChatGPT
+> The sudden two-handed greeting is a strong reversal of Katiya's expectation of hostility. However, "drops the two swords" may suggest careless weapon handling inconsistent with Aryn's discipline. Check where the weapons are placed and what happened to Katiya's large loaf of bread before Aryn takes both hands. The physical continuity should not distract from the emotional reveal.
+
+She looks at the scar across my eye, and I almost think I feel her shiver. "I heard your story," Aryn says, "and truly, it's an honor to meet the bravest one of all of us."
+
+| @feedback
+|    phase: narrative
+|    type: character
+|    source: ChatGPT
+> The first compliment should read as sincere hero worship expressed through extreme restraint, not pity for Katiya's disfigurement. Her reaction to the scar could be interpreted as revulsion unless the surrounding behavior supports admiration. Preserve the central misunderstanding: Aryn regards Katiya's survival as evidence of exceptional courage, while the reader has just witnessed the fear that continues to haunt her. She may be right that Katiya is brave, but wrong to assume bravery means overcoming fear.
+
+| @note
+|    source: ChatGPT
+> This is the first half of the Reed–Aryn parallel: Reed will underestimate Cody's experience because of his Engineer I designation; Aryn overestimates what Katiya's experience has equipped her to do. Both judgments are friendly and sincere, but strike the protagonists' central insecurities.
+
+I swallow as the others look on, finding it hard to meet her intensity, but then she recoils back to indifference.
+
+"I've looked forward to meeting you for a while," she says. "The festivities at the tavern never seemed to proffer a fair time," and I remember her standing there next to Jullian for the entire night.
+
+| @feedback
+|    phase: narrative
+|    type: continuity
+|    source: ChatGPT
+> Clarify the tavern continuity: Katiya remembers seeing Aryn beside Jullian throughout the previous night, but Jullian has just explained that Aryn wanted to meet her. Why did they not speak then? Aryn's unwillingness to interrupt or her unusually formal understanding of a proper introduction could characterize her well, but the reason must feel intentional. Also check that Katiya's recollection aligns with Jullian's apology about spending the evening making friends.
+
+| @feedback
+|    phase: polishing
+|    type: voice
+|    source: ChatGPT
+> Aryn's formal diction can reinforce her almost comically serious personality, but "proffer a fair time" sounds conspicuously ornate. Decide whether this is characteristic of her established voice or an isolated flourish. "Recoils back to indifference" also risks making her seem abruptly dismissive when the intended change may simply be a return to her habitual reserve.
+
+| @feedback
+|    phase: narrative
+|    type: character
+|    date: 26-11-15
+|    source: Claude
+> Aryn says the tavern never offered a fair time. Chapter One shows what she leaves out: later that night she stood outside this woman's house, healed a man with no Essence at all, and looked back at the window as she left. Jullian has reasons to keep quiet. Aryn, as drawn, has none, and she is about to spend a whole day at Katiya's side. Decide whether she asks. If she does, here or on the patrol, Katiya has to lie about the door to the person whose respect she most wants, and that is the cheapest door touch available to her thread in this chapter. If she does not, give the silence a reason the reader can see.
+
+Bertram rests his arm on my shoulder, and Jullian approaches from the other side, holding up four duplicate quest forms for a patrol quest.
+
+"What do you say we all go together?" Jullian says, and he rests his arm on Aryn to mirror Bertram. "Waking up early means you get the best work."
+
+| @feedback
+|    phase: narrative
+|    type: worldbuilding
+|    source: ChatGPT
+> Verify how the posting system operates. Jullian already possesses four identical patrol forms before the group formally selects or receives an assignment. Establish whether individual Knights can claim duplicate forms, whether a patrol needs four members, and whether choosing the assignment is voluntary. The mechanics can remain brief, but the audience should understand how the group comes together without an unseen administrative step.
+
+| @note
+|    source: ChatGPT
+> The mirrored arms create a compact visual of the emerging four-person team. Preserve this as the social payoff to the morning's introductions; Bertram and Jullian connect the two women before either understands the other's expectations.
+
+| @feedback
+|    phase: narrative
+|    type: character
+|    date: 26-11-15
+|    source: Claude
+> Katiya never answers. Jullian holds up four patrol forms, Aryn accepts, and the next time we see Katiya she is on the patrol. In Chapter Two she marked the safe quests as the ones she would take and felt her stomach drop at the scouting kind. Saying yes to this one, under Aryn's praise and with Jullian's arm on Aryn, is the decision of the scene, and at present nobody makes it. It does not need a speech. It needs to be visible that she chose, because the fire in Scene Three can only take away something she first reached for.
+
+"I would be delighted," Aryn says: yet her expressionless face almost tinges the words with disbelief. "Only a survivor like *you* knows how to respond to chaos."
+
+| @feedback
+|    phase: narrative
+|    type: character
+|    source: ChatGPT
+> The closing compliment advances Aryn's first mistake from admiration of Katiya's courage to reliance on her presumed crisis competence. This should be a genuine judgment arising from Aryn's idealization, not merely a second conveniently targeted insult. Her later behavior should demonstrate that she sincerely trusts Katiya's judgment, making the fire and examination consequences of an established misunderstanding. Be mindful that both compliments rely on the same assumption; preserve the escalation from personal admiration to professional expectation.
+
+| @feedback
+|    phase: polishing
+|    type: word choice
+|    source: ChatGPT
+> Check whether "expressionless face almost tinges the words with disbelief" accurately conveys Aryn's restrained enthusiasm. It may suggest sarcasm or skepticism rather than disbelief at the privilege of working alongside Katiya. Her diction should remain precise and severe without losing the earnestness that makes the unintended insult effective.
+
+| @note
+|    source: ChatGPT
+> Strong intended scene endpoint. Katiya begins the morning recalling her inability to save her family and ends it hearing the Academy's most composed graduate declare her uniquely qualified to respond to catastrophe. Cutting directly to Cody after this line preserves the irony without explaining Katiya's reaction. The following Cody opening can invert Aryn's "Only a survivor like you" through his self-directed "only a lazy-ass bastard like me," linking the protagonists through opposite judgments of their competence.
+
+
+
+| @scene
+| @name unset
+| @created unset
+| @pov Cody
+| @characters 
+|    unset
+| @setting 
+|    Day: unset
+|    Date: unset
+|    Time: unset
+|    Region: unset
+|    Area: unset
+|    Location: unset
+| @groups
+|    SaveTheCat: 
+|        unset
+|    Campbell:
+|        unset
+| @brief unset
+| @summary
+|    unset 
+| @premise 
+|    unset
+
+| @ignore
+
+   P  A  R  A  G  A  T  E  
+   ACT 01  |  CHAPTER  04
+  ╓───────────────────────╖
+     :::::::    ::::::::  
+    :+:   :+:  :+:    :+: 
+    +:+  :+:+        +:+  
+    +#+ + +:+      +#+    
+    +#+#  +#+    +#+      
+    #+#   #+#   #+#       
+     #######   ########## 
+  ╙───────────────────────╜
+     >> CODY DUNSMORE <<
+
+| @endignore
+
+
+And only a lazy-ass bastard like *me* knows how hard he's screwed himself, when I hogged a whole ten hours of sleep.
+
+| @note
+|    source: ChatGPT
+> Protect the direct handoff from Aryn's "Only a survivor like you knows how to respond to chaos." Aryn overestimates Katiya's competence while Cody immediately condemns his own. Katiya's sleeplessness and Cody's oversleeping extend the contrast. The repeated "only" makes the connection sufficiently explicit; avoid adding further explanation.
+
+| @feedback
+|    phase: polishing
+|    type: grammar
+|    source: ChatGPT
+> The shift from third-person self-reference ("he's screwed himself") to first person ("I hogged") is grammatically conspicuous. Decide whether the self-distancing is intentional. Preserve the bitter, self-deprecating voice without allowing the construction to distract from the scene transition.
+
+Waking up late means getting the worst of it, and I punish myself by skipping the drive-thru breakfast after sleeping through three alarms again. My left hand death-grips the steering wheel as my other hand buttons the rest of my second-favorite work shirt. I race fifteen over the speed limit, wondering whether if it was bad math, I shut them off in succession, or I just forgot to set the first two.
+
+| @feedback
+|    phase: narrative
+|    type: setup
+|    date: 26-11-15
+|    source: Claude
+> Door touch: this is still the only scene in the chapter without one. Three debts from Chapter Three could each carry it: the commute without the iPod, the next step after the car in C04 and the redline in C05, which costs a clause and fits this paragraph; the result of his parents' Monday visit; or his answer to crowbar or seal.
+
+| @feedback
+|    phase: polishing
+|    type: clarity
+|    source: Claude
+> "wondering whether if it was bad math, I shut them off in succession, or I just forgot to set the first two" is garbled. Split it into its options.
+
+I started setting bonus alarms early in college, when I thought I figured out a shortcut to make every morning easier. You know the feeling of waking up on a snow day, realizing you can sleep in? So I thought if I set an early alarm every day, it tricks me into thinking that I'm sleeping in, getting an extra hour when really I'm just robbing myself to get it back as a bonus.
+
+| @note
+|    source: ChatGPT
+> The alarm-clock scheme is useful characterization: Cody approaches an ordinary behavioral problem as something he can game or engineer, only to produce an increasingly dysfunctional routine. Protect the absurd reasoning. It establishes his technical mentality more naturally than exposition about his profession.
+
+But it doesn't matter. My mind watches the seven-segment clock on the dashboard of the Subaru I've had since high school, knowing it's about half a minute fast, reading eight forty-nine when I passed beneath the ten minute bridge about ninety seconds ago.
+
+Meaning my split's about two minutes fast.
+
+| @feedback
+|    phase: narrative
+|    type: logic
+|    source: ChatGPT
+> Verify the commute arithmetic and define the reference behind "my split's about two minutes fast." If the ten-minute bridge normally marks ten minutes remaining, explain whether Cody is measuring elapsed travel time, predicted arrival, or time gained against his usual commute. The dashboard being thirty seconds fast and the ninety seconds since the bridge do not independently establish a two-minute advantage. Cody's calculations should be internally consistent even when his judgment is poor.
+
+| @feedback
+|    phase: polishing
+|    type: clarity
+|    source: ChatGPT
+> Consider whether "the ten minute bridge" is sufficiently self-explanatory as Cody's personal landmark. The specificity is appealing, but the reader needs to understand its function without stopping to reconstruct the commute.
+
+I pull into the last roadway snaking up into the canyon, taking tight turns that jostle my backpack against the back seat, nearly screeching my tires when I pull up to the front gate.
+
+Eight fifty-three on the dashboard.
+
+The gate guard waves me through. Apparently two years is long enough for him to remember my face, and I clip the badge to my wrinkled work shirt and gather my bag when my car fits in the last spot available, sneaking in the back door.
+
+Eight fifty-eight.
+
+I sneak in with the technicians finishing their first union-mandated break. The ones I worked with make fun of me for being lazy, calling me an “eighter-skater”.
+
+Eight fifty-nine.
+
+I climb the stairs. The rows of cubes are empty, and the sinking feeling deepens. What room is the meeting in? Was it thirty minutes earlier? I’ll have to guess since I didn’t check mail or Teams.
+
+Nine o’clock.
+
+| @note
+|    source: ChatGPT
+> The minute-by-minute countdown gives the opening an effective accelerating rhythm. Preserve the increasingly short paragraphs and the absence of a reassuring arrival. Cody reaches the building but still does not know whether he has actually made the meeting.
+
+| @feedback
+|    phase: polishing
+|    type: clarity
+|    source: ChatGPT
+> Check the intended workplace meaning of "eighter-skater." The nickname is plausible as shop-floor teasing, but Cody's habitual arrival around nine may not intuitively explain it. If it is an established in-group insult, a little contextual clarity will prevent the phrase from reading as arbitrary.
+
+I try to calm my breathing or else I’ll embarass myself further. I open the door with a pad and paper in my other hand, meeting six sets of eyes as I retreat to the back, not a chair left for me to sit in.
+
+| @feedback
+|    phase: polishing
+|    type: typo
+|    source: Claude
+> Typos: "embarass," "ligthen," "willl," "flourescent," "He's right. and," "two years,"I tell him" (missing space), "the gentle sound of keystrokes cease" (sound … ceases).
+
+| @feedback
+|    phase: narrative
+|    type: continuity
+|    source: ChatGPT
+> Audit the meeting headcount against Nav's later statement that the department has six people. Cody encounters six sets of eyes before Reed and Geoffrey enter; determine whether Nav is included and whether Cody makes the team six or seven. The size matters because layoffs of one or two employees represent a substantial portion of the group.
+
+“Barely on time, Cody,” Nav says. In the dark room, his face is only lit by the computer, and the window of emails is up on the projector.
+
+“I’m sorry. I—“ don’t add kindling to the fire by using an excuse: I find I’m mostly out after this many years.
+
+But then Scott interjects for me, resuming the unheard conversation before. “So when are we looking at here? For the . . . reduction of staff.”
+
+Even the lifers are afraid, tenured with all their tribal knowledge. Wilbur says, “How many per group? Did you hear from Mahogany Row since yesterday? I mean, we have a small team.”
+
+| @feedback
+|    phase: narrative
+|    type: character
+|    source: Claude
+> The named crowd: Nav, Scott, Wilbur, Mike, Kei, Reed and Geoffrey mirror the crowd at Katiya's board. That's fine if each lifer has one tag. Scott and Wilbur both exist here only to ask layoff questions, so merge or tag them.
+
+Nav predicates his next words with a warning. “Now, I’m not sure about any of this because they refuse to tell it straight. We’re looking at one to two people, maybe. And we’re looking at just before Christmas.”
+
+| @feedback
+|    phase: narrative
+|    type: structure
+|    source: Claude
+> Layoff meeting: make sure it escalates C05 rather than repeating it. New information here: a ranked list, one or two people, before Christmas. If C05 already gave the season, cut the repeat.
+
+| @feedback
+|    phase: narrative
+|    type: continuity
+|    source: ChatGPT
+> Check the layoff date against the revised Act One calendar. If this scene still takes place in spring, cuts just before Christmas are many months away. The department's immediate anxiety can still be credible, but distinguish an announced long-range reduction from an imminent decision. The urgency of Nav's subsequent warning depends on how close the deadline actually is.
+
+“Just in time to get gifts for my kids,” I say, before realizing I’ve spoken.
+
+“You don’t have kids,” Kei says.
+
+A nervous chuckle circles the room. Nav looks relieved that I tried to ligthen things: it feels like the first time I’ve been really useful to this team in a month.
+
+| @note
+|    source: ChatGPT
+> This is a valuable reminder that Cody can still make people laugh and read a tense room. His disengagement has not erased his social intelligence. Kei's immediate correction also demonstrates their familiarity without requiring explanation.
+
+“They’re probably going to ask me to make a list again, just like I did three years ago, some of you willl remember that. They’re going to force me to rank you. And I’m sure you all know generally where you stand.” I feel him staring at me through the back of his head: he doesn’t have to turn around.
+
+“A team of six is already pretty damn small,” Mike says, mumbling into his folded hands. “We’re probably the smallest in the company already.”
+
+“Which might mean we’re fine. But it’s not just six of us anymore,” Nav says. I can see the notification come across his computer: someone important is waiting to enter the meeting.
+
+| @feedback
+|    phase: narrative
+|    type: logic
+|    source: ChatGPT
+> Clarify whether the incoming hire is already counted in the team's projected staffing and reduction. Management discussing one or two layoffs while simultaneously adding an executive-connected newcomer is a deliberately provocative situation. Preserve that contradiction, but make the corporate sequence credible: is Reed replacing an existing vacancy, transferring into the team, or increasing headcount despite a potential reduction? The answer affects how justified Cody's suspicion is.
+
+The same executive from before walks in. Behind him is a blonde-haired, clean-cut guy dressed like any of us used to: slacks, a belt, and a tucked-in collared shirt, and even a tie.
+
+| @feedback
+|    phase: narrative
+|    type: setup
+|    source: Claude
+> "The same executive from before walks in." Name Geoffrey on entry, not on exit. Cody met him in C05 ("How's your father's C5 running?"), so give one beat of recognition here, a glance or a nod in front of his son. That loads "I only matter if I know someone": the grievance is half right, because Cody does know someone. It also sets up the C07 reveal.
+
+It feels like we should stand at attention for such seniority, but I’m already up — and the new recruit isn’t nervous at all in introducing himself.
+
+| @waypoint [Reed's introduction.]
+
+“Nice to meet you all. I’m Reed Broderick." The executive hands him two dozen donuts, and he puts them on the table. “I’ve heard this is how you make an impression.”
+
+| @note
+|    source: ChatGPT
+> Preserve Geoffrey physically handing Reed the donuts. The gift is friendly, but even Reed's introductory gesture has been supplied through an executive connection. This quietly substantiates Cody's resentment without requiring Reed to behave badly.
+
+“You heard right,” Kei says. The animals all reach their hands for the box, but I lean further against the wall.
+
+“So where are you from, Reed?” Michael asks, nearly coughing up sprinkles. “And how old are you? We’ve got a lot of young ones on this team now.”
+
+“Twenty-seven. I graduated last year with a Mechanical degree, but I haven’t found much of anywhere to work until now,” he says.
+
+*A year older than I am,* I think. *Kei's age.*
+
+| @note
+|    date: 26-11-15
+|    source: Claude
+> Ages are consistent within Draft Two: Cody twenty-six, Kei and Reed twenty-seven, which fits the iPod in Chapter Three as a 2010 gift. The bible is stale. The one figure that needs correcting is in Chapter One, where high school is seven years ago.
+
+“So the legacy continues,” Navesh says. "Your father and I worked together before they made me the captain of this ship.”
+
+| @feedback
+|    phase: narrative
+|    type: clarity
+|    source: Claude
+> "So the legacy continues," Navesh says. "Your father and I worked together…" Make it unmistakable that he's addressing Reed. Check "worked together" against the canon, where Geoff trained Nav.
+
+| @feedback
+|    phase: polishing
+|    type: continuity
+|    source: Claude
+> Name sweep: "Navesh" three times (the bible has Naveen "Nav" Pradesh); Mike, then Michael; Wilbur vs. Wilford (already flagged in the payload).
+
+Reed exudes the rest of his confidence. “I know I didn’t formally interview, but I’m really excited to be a part of this team. Let my work speak for me,” he insists, walking around the table to join me in the back.
+
+| @feedback
+|    phase: narrative
+|    type: character
+|    source: ChatGPT
+> Reed acknowledging that he bypassed the formal interview process is the strongest evidence for Cody's initial nepotism judgment. Decide whether Reed would volunteer this fact in a room of employees facing layoffs. His candor can be endearing, but combined with the executive escort and later seating-chart mistake, it risks making him implausibly oblivious to professional sensitivities. Preserve his earnestness while checking that his social judgment remains believable.
+
+| @feedback
+|    phase: polishing
+|    type: render
+|    source: ChatGPT
+> "Reed exudes the rest of his confidence" describes an impression rather than an observable action. His speech and unhesitating approach already communicate confidence; consider whether the introductory clause is necessary.
+
+Navesh squeezes words out under the executive’s hopeful gaze: “Well, we certainly have fresh energy with all these young people here.”
+
+Reed extends his hand, and I shake it. “Nice to meet you, bro,” Reed says, and despite the added tension, I find myself relieved to make another possible friend.
+
+| @idea self [Potential here to have Reed recognize Cody's project news report here: shared from his dad, or he did some research on some of the people working in the division. Reduces nepotism, makes him more sincere, and mirrors Aryn's recognition of Katiya from a different angle.]
+
+“Cody Dunsmore,” I say. 
+
+I’d compliment his firm handshake if it didn’t make me feel like I was becoming my father.
+
+| @note
+|    source: Claude
+> "I'd compliment his firm handshake if it didn't make me feel like I was becoming my father." Protect it: it's the Alan seed.
+
+| @note
+|    source: ChatGPT
+> Keep Cody's momentary relief at the possibility of friendship. It prevents his prejudice against Reed from reading as immediate hostility and makes their later relationship credible. Cody is predisposed to resentment, not incapable of liking someone.
+
+Kei sets her donut on a napkin. “And I’m Kei. Kei Ozaki.”
+
+She extends her hand. The others rise to introduce themselves like it’s the start of a church service.
+
+“Then I guess I’ll leave y’all to it,” Geoffrey says, before returning to the glass tower.
+
+As the others swarm our unexpected colleague, I try to remember my own first day here, but it was really like any other. It was five hours before IT could get my email working, and although Navesh was warm with his welcome, nobody stood from their cubes to do so much as introduce themselves. 
+
+*I had to bring my own ‘new guy donuts’ the next day to get the rest of the bean-counters and nerds to acknowledge my presence!*
+
+| @note
+|    source: ChatGPT
+> This is the point where Cody's resentment becomes materially understandable. Reed's welcome is not merely more enthusiastic; it exposes the difference between an ordinary hire and someone escorted by management. Cody's memory of buying his own donuts is a strong, concrete comparison. Retain the distinction between Reed's real advantages and Cody's unsupported assumptions about his character.
+
+We leave the room as soon as everyone gets their introduction. Nav looks like he wants to say something to me again about my timeliness, but is intercepted by Scott, and as we walk back, Reed takes a particular interest in Kei and I.
+
+“Designated seating, I was told,” Reed says. He looks at the new edict from HR, a paper map atop his Bankers box of stuff. “Says I’m right next to you, Kei. Hope you’re patient enough for all my questions.”
+
+I curse the corporate gods of fate that put me in the empty row, with only Wilbur to talk to.
+
+“That shouldn’t be a problem,” Kei replies. “Cody’s bothered me since day one, and he’s still doing it.”
+
+“How long have you both been here?” Reed asks.
+
+“Three years and some change,” Kei says.
+
+“Oh. And are you also new?” Reed asks me.
+
+“No. I’ve been here for two years,”I tell him.
+
+“Oh.” His eyes turn from my box on the map, which still reads SUPPORT ENGINEER, and I know I’ve been asking the same question.
+
+| @feedback
+|    phase: polishing
+|    type: grammar
+|    source: Claude
+> "I know I've been asking the same question" should be "asking myself the same question."
+
+| @note
+|    source: Claude
+> "Oh." His eyes turn from my box on the map, which still reads SUPPORT ENGINEER. Protect it: it's Reed's true-fact insult delivered without malice, exactly as planned.
+
+| @feedback
+|    phase: narrative
+|    type: clarity
+|    source: ChatGPT
+> Make Reed's inference visibly originate with the seating chart before he asks whether Cody is new. If his glance at SUPPORT ENGINEER comes only afterward, readers may interpret the question as ordinary small talk rather than an accidental judgment about Cody's lack of advancement. Also verify that SUPPORT ENGINEER is a recognizable junior rank in this company's hierarchy; otherwise a new employee would have little reason to equate it with inexperience. The Reed–Aryn parallel depends on the question being an understandable mistake based on truthful information.
+
+| @note
+|    source: ChatGPT
+> Preserve the difference between Cody's immediate interpretation and Reed's actual intent. Reed has not insulted him deliberately. The sting comes from the fact that an innocent newcomer can identify Cody's stagnation from a designation Cody has spent years trying to escape.
+
+I feel a finger tap my shoulder after the others pass us. “Can I talk to you for a second?” Nav says.
+
+“Uh, yeah, sure,” I tell him. My stomach drops further, realizing I have no idea if there’s a bottom. We walk a couple steps to the row with vacant cubes.
+
+I try to take the fire from him by calling myself out first, stumbling over the first words that come to me. “I’m sorry I barely made it on time. Moving shouldn’t be an excuse, and—“
+
+“I get it,” he says. “But if you were any later, that would have been a reflection on me in front of my boss, and the kind of things that I allow here. I’m not safe here either. But, look. I don’t know if you’re just burned-out or something: you’ve been on the threshold of the next level for ages, and I get you’re feeling restless, but . . .” He pauses because the next words are uncomfortable. “If I’m forced to make a list, I want you to be ready.”
+
+| @feedback
+|    phase: narrative
+|    type: continuity
+|    date: 26-11-15
+|    source: Claude
+> Tenure. On the threshold of the next level for ages and mostly out after this many years sit against two years here and in Chapter One, while Chapter Three says eighteen months, twice. Pick one figure, then either let Cody's thought notice Nav exaggerating or lengthen the timeline.
+
+| @note
+|    source: ChatGPT
+> Nav works best as a sympathetic but institutionally constrained manager. He understands Cody may be burned out and cares enough to warn him, but still frames Cody's difficulties partly as a reflection on his own authority. Preserve both sides; making Nav either entirely supportive or overtly malicious would weaken the workplace conflict.
+
+“What do you mean?”
+
+“I mean that you’re going to be near the bottom,” he says, and then clarifies, “by rank.”
+
+“Me and the newer . . . guy?” I ask, hushing my voice so no one can overhear me. Asking about seniority is totally my right, but I’m too damn nervous to bring it up.
+
+“You are, roughly.”
+
+| @feedback
+|    phase: narrative
+|    type: logic
+|    source: ChatGPT
+> Distinguish the proposed performance-ranking list from formal employment rank or seniority. Nav says management may force him to rank employees, but then tells Cody he is near the bottom "by rank." Is the likely reduction based on job classification, tenure, relative contribution, or a discretionary manager evaluation? Cody's low designation can make him vulnerable without guaranteeing a poor performance ranking. Clarifying this determines whether the threat is structurally fair, arbitrary, or politically influenced by Reed's arrival.
+
+The rising feeling makes me ball my fists behind my back.
+
+*I guess I only matter if I fucking know someone,* I think.
+
+| @note
+|    source: ChatGPT
+> This conclusion is emotionally credible but should remain Cody's biased interpretation. Reed does have connections; however, Cody also has a relationship with Geoffrey through his father, as established elsewhere. That partial blindness is valuable: Cody sees an advantage he resents in others while discounting a related advantage available to himself.
+
+I hold back the strain in my eyes, and I find myself thinking that if my dream wasn’t to work in that glass building a little higher in the valley, and if the fears of that mortgage weren’t so punishing, I’d be actively out looking for something else.
+
+Looking out the window at that building calms me down just enough to pedal a false face of humility. “I understand. I haven’t been that great,” I say.
+
+| @feedback
+|    phase: polishing
+|    type: word choice
+|    source: Claude
+> Word choice: "Nav predicates his next words" → prefaces; "pedal a false face of humility" → peddle; "Reed takes a particular interest in Kei and I" → Kei and me.
+
+| @note
+|    source: ChatGPT
+> The glass Space Division building is an effective visual anchor for Cody's unrealized ambition. Its physical proximity makes the desired career feel attainable while his actual professional position keeps it out of reach. Preserve this image because the scene's ending returns Reed and Kei to the same building.
+
+“No, I like you, Cody,” he reassures me, but I don’t feel it. “I don’t pull the strings or drive the gears. I’m just a pinion between the executives and my team.” An idler gear, he means: only transferring the force it’s given by the others.
+
+| @note
+|    source: ChatGPT
+> Cody silently correcting Nav's mechanical analogy is efficient characterization. Even during an emotionally difficult conversation, he continues evaluating statements as an engineer. It also creates a revealing contrast between his intellectual competence and his diminished professional confidence.
+
+It takes a couple breaths before I can bring myself to respond. “I’ll do better, then, whether it means something or not,” I tell him.
+
+“Well, with all this idle time we’re gonna have, we’ll have a couple projects to improve stuff. Make stuff the customers don’t know they want yet. For me, it was redesigning the battery enclosure that made me prove myself enough to move up. So maybe . . .”
+
+“It’s a chance, you’re saying.”
+
+“But not a promise.”
+
+| @feedback
+|    phase: narrative
+|    type: character
+|    source: ChatGPT
+> This offer complicates Cody's later complaint that he never gets to design anything. Nav has just described a possible opportunity for original work, although it is tied to insecurity about advancement and layoffs. Preserve that contradiction deliberately: Cody may be too exhausted or distrustful to perceive an opportunity as something worth pursuing. If the dialogue presents him as objectively denied all design opportunities, his subsequent frustration will conflict with what the reader just witnessed.
+
+| @note
+|    source: ChatGPT
+> Nav's own promotion through a battery-enclosure redesign is useful career-worldbuilding and a credible model for what Cody might eventually attempt. It gives Nav a practical reason to recommend the path rather than offering generic encouragement.
+
+*I know that shit already, Nav,* I think to myself, as I feel the whole path to my future rearranging itself in front of me. It takes all the strength I have to refuse to show it in my expression.
+
+A breath. 
+
+And then another.
+
+“I appreciate you telling me this,” I manage, enough to get him to go away. As the first tear crests my eye, I take a deep breath and return to my cubicle, leaning back in the chair as I reach to wake my computer: the only thing in this building that's slept longer than I did.
+
+| @feedback
+|    phase: narrative
+|    type: repetition
+|    source: Claude
+> Tears: "the first tear crests my eye," then "trying not to wet my palms with my eyes," then "quick to wipe my eyes." Three tear beats in one stretch. Keep the one that's tied to an action, probably wiping his eyes as Kei approaches.
+
+But first I stare at the reflection in the screen, struggling to reconcile what I see. A silhouette of overgrown, short brown hair glares back at me, his stubble long past five-o’clock, roughly combed into a corporate shape. His expression is sunken like melted wax, crescents etched beneath his sockets, and melting further every day.
+
+| @feedback
+|    phase: polishing
+|    type: repetition
+|    source: Claude
+> "His expression is sunken like melted wax… and melting further every day." Melted, then melting. Keep one form.
+
+| @note
+|    source: ChatGPT
+> The reflection creates a deliberate counterpart to Katiya examining herself in her bedroom mirror. Both protagonists see the physical evidence of lives they believe have gone wrong before encountering someone who challenges their self-image. Preserve the structural rhyme without explicitly calling attention to it in the narration.
+
+Below the monitor, a hefty pile of work is bottomless. I couldn't bring myself to touch the rest of it yesterday, so I hide my head in my hands, trying not to wet my palms with my eyes. 
+
+| @feedback
+|    phase: narrative
+|    type: character
+|    date: 26-11-15
+|    source: Claude
+> Yesterday he promised Nav and Kei, in front of each other, that the redlines would be done by end of day. This clause is the only place the page admits he did not do them. Nav's warning is about lateness and the list. Kei apologises to him. He then asks when he gets to design something, and she tells him he is a good worker. Nobody presents the bill. It is his fourth empty promise in four chapters and the first with a deadline and two witnesses, and it is exactly what a ranking would be built from. Let one of them name it. Otherwise the scene asks the reader to side with a grievance the previous scene undercut, and Kei's kindness reads as the author's.
+
+Another row away, the gentle sound of keystrokes cease their clatter. Then my screen lights with something in the lower-right corner.
+
+| @feedback
+|    phase: narrative
+|    type: logic
+|    source: ChatGPT
+> Check the computer's state against the incoming Teams notification. Cody has only reached to wake the machine and subsequently fumbles the login twice. If his workstation is still locked, establish whether messages can appear on its lock screen under the company's configuration. This is a small technical continuity issue, but the scene relies on workplace software behaving plausibly.
+
+| @message
+|    direction: from
+|    sender: OZAKI_KEI
+|    recipient: DUNSMO_COD
+|    time: 09:37
+|    service: Teams
+|    thread: kei-cody
+|    status: delivered
+> Got a minute?
+
+I fumble the login twice before I send the reply.
+
+| @feedback
+|    phase: narrative
+|    type: setup
+|    source: Claude
+> "Got a minute?" This is the first private conversation with Kei since her Ch. 1 offer, which Cody accepted and ignored. One line from her asking whether he followed up turns Nav's warning into the bill for his own choice. It starts his own push toward the Ch. 6 turn instead of leaving it all to Katiya's cry for help.
+
+| @message
+|    direction: to
+|    sender: DUNSMO_COD
+|    recipient: OZAKI_KEI
+|    time: 09:38
+|    service: Teams
+|    thread: kei-cody
+|    status: delivered
+> &#128077;
+
+I can hear her heels in the linoleum crossway before she reaches the flourescent-bleached carpet, and I’m quick to wipe my eyes.
+
+"Hey, Cody. About the stuff late yesterday, well — I'm really sorry I caused all that. I know Nav can be pretty direct about things," Kei says.
+
+"No, it's fine."
+
+"You sure about that? I mean—"
+
+"He’s right. and it doesn't bother me, really ... but,” I say.
+
+“But what?” She asks.
+
+I perk my ears to the rest of the office. It comes out as a raucous whisper. “But I'm just so tired, you know?”
+
+“Of course,” she says.
+
+| @note
+|    source: ChatGPT
+> This admission is important because it distinguishes Cody's problem from simple laziness or entitlement. He can recognize that Nav has legitimate complaints while still being unable to summon the energy to correct them. Preserve the gap between his intellectual agreement and his emotional exhaustion.
+
+| @feedback
+|    phase: polishing
+|    type: word choice
+|    date: 26-11-17
+|    source: Claude-Opus
+> First half of the verbatim echo that closes Scene Three; change both together. Raucous means loud and harsh: hoarse or rasping. Lowercase she asks. Perk my ears is figurative for a human and reads oddly here; the echo, where her ears are literal, is what justifies it.
+
+The sadness crystallizes to anger, and I pull a restrained splinter of it out of me. “So when do I get to design something? Where’s the industry life that University sold to me? All those senior projects that let us play pretend, tossing us three hundred bucks a team to think up inventions that might change the world. It’s no wonder that none of our professors tried living in the real world.”
+
+She nods. “No kidding.”
+
+“I thought every day in industry would be fun. Hell, I was like one of those graduating preschoolers, you know, saying he wants to be a cop so he can ‘shoot bad guys’ . . . or whatever it is that Paw Patrol tells your little brothers the criminal justice system is about.”
+
+She laughs hard enough to snort. It’s too late to cover her mouth. “They’re in middle school now, so I don’t think they watch that stuff anymore. They’re into anime now.”
+
+“But all we get to do is fix mistakes. Everything that exists in this company has already been designed, and we’re just left with the paperwork.”
+
+| @feedback
+|    phase: narrative
+|    type: character
+|    source: ChatGPT
+> Keep Cody's complaints recognizably subjective rather than treating them as an objective diagnosis of engineering work. He has legitimate reasons to be disappointed by support work, but "everything" being designed and the profession consisting only of paperwork are sweeping claims made in anger. The scene is strongest when readers understand his frustration without having to endorse all his conclusions.
+
+| @note
+|    source: ChatGPT
+> The Paw Patrol exchange gives the conversation a welcome moment of shared humor and demonstrates how long Kei and Cody have known each other. His familiarity with her younger brothers also helps the later romantic subtext feel grounded in an established relationship.
+
+“I thought you loved paperwork,” Kei says. “You were so good at it during our campaign in Student Gov.”
+
+“Because you made me do it. That’s all a Vice President is good for.”
+
+“Please, Cody. You were good at more than that,” she says.
+
+My heart almost skips a beat. But she’s talking about the work.
+
+| @note
+|    source: ChatGPT
+> Protect Cody's immediate romantic interpretation followed by self-correction. It establishes unresolved attraction without making Kei's ordinary reassurance an explicit invitation. His restraint also contrasts with his willingness to assume the worst about his professional standing.
+
+“Tell me,” I ask. “How long have you been here?"
+
+She counts the seasons on her fingers.
+
+“What I told Reed. About three years. Roughly one more than you’ve been here — because I got out of college a quarter early."
+
+| @feedback
+|    phase: narrative
+|    type: continuity
+|    source: ChatGPT
+> Check the tenure explanation. Kei completing college one quarter earlier does not by itself account for approximately an additional year at the company. If the remaining difference comes from Cody taking longer to find employment, a later start date, or another circumstance, establish it consistently with the revised chronology.
+
+"And when did you move up?"
+
+She seems reluctant, as if it will hurt me.
+
+“Please, just tell me,” I ask.
+
+"After . . . a year and two months, but we were busy, you know, and projects kept flowing. They could afford it."
+
+| @note
+|    source: ChatGPT
+> Kei's advancement is a third comparison after Reed's apparent privilege and Nav's assessment. The progression works if each comparison adds something different: Reed exposes Cody's status, Nav establishes the consequences, and Kei demonstrates how far a comparable peer has advanced. Avoid repeating Cody's full humiliation after every instance; the accumulation should do the work.
+
+I turn away from the monitor and look out the window, fortunate enough to at least be *near* a window seat. My eyes settle on the shadow cast by the Space Division building. "I'll get there. And to the next thing, I know. It’s just going to be a while."
+
+| @feedback
+|    phase: polishing
+|    type: continuity
+|    date: 26-11-15
+|    source: Claude
+> The building he wants has four names across two chapters: the R&D Division and the Aerospace guys in C05, the glass tower and the Space Division here. Reed and Kei walk to the glass tower at the end, so the names need to resolve to one place, or clearly to two, before the reader can feel that walk.
+
+"You're a good worker. And you're doing fine," she says. I can feel her hand on my shoulder, sending sparks through my nerves. "There's a reason I picked you to run with me."
+
+| @feedback
+|    phase: narrative
+|    type: character
+|    source: ChatGPT
+> Kei's reassurance should remain emotionally sincere without necessarily being professionally accurate. Cody's recent performance problems are real, and Nav has just warned him about his standing. Kei can believe in his abilities and potential while understating the seriousness of his present difficulties. That distinction makes her supportive rather than an unquestioned authority on Cody's performance.
+
+"So it wasn't just looks," I say. "Or my cultural background. I know I tested well with the Lacrosse Bro demographic."
+
+"You were one of them. But, no, that’s not why.” She shares a genuine smile. “You should know you're more than any of that," she says, looking at me the same way she used to — but I know better now than to read any further.
+
+| @note
+|    source: ChatGPT
+> This is a strong emotional endpoint for the private conversation. Kei affirms a version of Cody that predates his workplace stagnation, while Cody refuses to interpret her attention romantically. The exchange reveals what he believes he has lost without requiring a retrospective explanation of their relationship.
+
+*I'll take her at her word,* I think, just as Reed approaches behind her.
+
+| @feedback
+|    phase: narrative
+|    type: redundancy
+|    source: Claude
+> "I'll take her at her word." It restates "I know better now than to read any further." Keep one; the earlier line is the better Archer seed.
+
+"You guys know how to contact IT?" Reed asks, wringing his hands. "I think I made a mistake."
+
+"This fast?" Kei exclaims. "You pour a coffee on your machine?"
+
+"No. It was a cup of tea," he says, waiting just long enough for the joke to land. "No. But it's my password. I think I tried logging in too many times," and extends a sticky note with shabby IT guy scrawl on it. "Is that a one or an 'I'?"
+
+"No. It's last name, one two three four at the end," Kei says. 
+
+"But I tried that," Reed says. "It — oh, they misspelled Broderick."
+
+"Really?" I laugh. "Wow."
+
+"See? Look," Reed says, holding it up to me. "BROAD rick."
+
+| @feedback
+|    phase: narrative
+|    type: character
+|    source: ChatGPT
+> The IT problem is a useful small-scale test of Reed's personality after the more politically charged introduction. His willingness to joke about an embarrassing mistake and show Cody the misspelling makes him approachable. However, his explicit reminder that IT has his father's information repeats the nepotism signal. Decide whether Reed is intentionally oblivious to the implication or whether this is one clue too many after the executive escort, interview admission, and seating-chart mistake.
+
+| @feedback
+|    phase: polishing
+|    type: clarity
+|    source: ChatGPT
+> Make the login problem technically clear. The exchange begins with uncertainty between "1" and "I," then reveals a misspelled surname. If the standard initial password is the surname plus four digits, establish why the ambiguous handwritten character matters and why a corrected spelling would resolve the login. Also check whether Reed is merely using the wrong credentials or whether repeated failures have already locked the account.
+
+| @note
+|    source: ChatGPT
+> The misspelled name is a useful comic reversal. Reed arrives with privileged access but immediately encounters the same mundane IT incompetence that Cody remembers from his own first day. It humanizes Reed without erasing his advantages.
+
+"We'll be taking a trip to the glass tower then," Kei tells Reed. "I don't usually bug them in person, but you can't send a ticket without a login. But either way — this is ridiculous."
+
+| @note [Potential foreshadowing of their forthcoming relationship.]
+
+| @feedback
+|    phase: narrative
+|    type: structure
+|    source: ChatGPT
+> The comic interruption usefully prevents Cody and Kei's intimate conversation from becoming a definitive romantic development. Still, the final image should return emotional ownership of the scene to Cody. Reed's innocent access to the glass tower, particularly alongside Kei, is a stronger closing wound than the password joke alone. A brief final observation from Cody could let the comedy and resentment coexist without another explanatory monologue.
+
+| @note
+|    source: ChatGPT
+> The scene's dramatic progression is complete: Cody arrives believing himself incompetent, Reed inadvertently exposes his stalled rank, Nav confirms its consequences, Kei reminds Cody of his unrealized potential, and Reed returns to draw attention toward the very building Cody wants to enter. The combined scene does not require another major structural division; resolve continuity and technical causality before polishing.
+
+| @feedback
+|    phase: narrative
+|    type: structure
+|    date: 26-11-15
+|    source: Claude
+> The scene ends on Kei's line so that Bertram can answer it. That costs this scene its ending: the last words are about a password and they are not Cody's. Agreeing with ChatGPT above that the close should come back to him, with Reed and Kei leaving for the building he wants. If the handoff into Scene Three goes quiet, as suggested there, nothing holds this line in last place.
+
+| @scene
+| @name unset
+| @created unset
+| @pov Katiya
+| @characters 
+|    unset
+| @setting 
+|    Day: unset
+|    Date: unset
+|    Time: unset
+|    Region: unset
+|    Area: unset
+|    Location: unset
+| @groups
+|    SaveTheCat: 
+|        unset
+|    Campbell:
+|        unset
+| @brief unset
+| @summary
+|    unset 
+| @premise 
+|    unset
+
+| @ignore
+ 
+   P  A  R  A  G  A  T  E  
+   ACT 01  |  CHAPTER  04
+  ╓───────────────────────╖
+    :::::::     ::::::::   
+   :+:   :+:   :+:    :+:  
+   +:+  :+:+          +:+  
+   +#+ + +:+       +#++:   
+   +#+#  +#+          +#+  
+   #+#   #+#   #+#    #+#  
+    #######     ########   
+  ╙───────────────────────╜
+ >> KATIYA BREAKEY-HILDE <<
+
+| @endignore
+
+
+"Really? I don't think it's that unbelievable," Bertram says. "Katiya's brother Erik says that most patrols pass without any action."
+
+| @feedback
+|    phase: narrative
+|    type: structure
+|    date: 26-11-17
+|    source: Claude-Opus
+> Opening. Bertram's first line answers Kei's this is ridiculous from the scene before, and inside its own scene it answers nothing: the reader waits two lines for Aryn's complaint to learn what was unbelievable, and has no place, hour or formation until the fifth paragraph. Give the first line back to this scene; the two scenes already rhyme by situation. One part of this line is now load-bearing and must survive the change: Katiya's brother Erik says that most patrols pass without any action. It is the reminder, after Aldrin's mention in Chapter Two, that Erik is her brother, and it is the prediction his arrival at the end of the scene answers. Also owed while they circle the lake: Katiya's winter. The probation year and the crossing season are both in Chapter Two; the sentence that joins them, that the count closes when the lake does, is in neither. Aryn's complaint about easy work is where it fits.
+
+"And besides, isn't that what you want?" Jullian adds, but Aryn looks up at the sky, as the sun paces well past its azimuth. 
+
+| @feedback
+|    phase: polishing
+|    type: typo
+|    date: 26-11-15
+|    source: Claude
+> Azimuth is a compass bearing; the high point is the zenith. Other slips in this scene, gathered once: the same it was (as it was); no longer hold (holds); forehadow; beneath this hands; we go together with no comma before the closing quotation mark; a double space in find a small library; combusing; a hyphen standing in for a dash in wasted all my breath. Yet opens two consecutive sentences in the paragraph that follows the banter. American spellings in her narration: colorless, colors, armor twice, and honor in the nightmare. The British sweep from Chapter Two now covers this file.
+
+"We spent the better half of a decade training to exhaustion," Aryn says. "And yet we received the easiest work out of all the graduates." She looks to me as if I agree with her, and I nod with hesitation.
+
+| @note
+|    date: 26-11-15
+|    source: Claude
+> The easiest work out of all the graduates, from a woman whose sister, in the bible, failed out and was sent to the front. If that is under this line it is well buried and should stay unexplained. It also means Aryn wants this patrol to be harder, which makes the turn south her choice as well as her senses.
+
+"I think we have the top skill when it matters," I tell her, then I smile. "Do you know how much stamina it takes to walk around the whole lake three times?"
+
+"And we were only supposed to protect the western fields," Bertram says. "I'd say we're overachieving at this rate."
+
+Yet my stomach still twists every time we split off the caravan trails; every time the forest canopy runs dark. Yet we're so far from the Purgatory line that Chymaeran scouts have no reason to wander this far.
+
+But that doesn't mean the experience doesn't rhyme. The foliage is the same it was all those years ago, lashing at me at the same height as it did during our fateful escape. The thorns and burrs now scratch against the steel plates instead of tearing my flesh, yet I still feel just as vulnerable.
+
+| @feedback
+|    phase: polishing
+|    type: logic
+|    date: 26-11-15
+|    source: Claude
+> At the same height as it did: she was eight then and is grown now, so the same branches would strike lower on her. If the point is that she feels child-sized again, the sentence has to put that in her and not in the foliage.
+
+*This is what I wanted,* I tell myself, as we approach another thicket, the furthest from Gaffesend I've ever been since coming here three months ago, and as the sun slips behind the western peaks, casting the lands in a premature sunset, the solace of those radiant patches of light no longer hold between the trees.
+
+Something disturbs Aryn though, as Bertram and Jullian ramble on over local ales, as if they didn't hate each other's guts only hours earlier. She changes our direction to head dead south — bringing us further away from the village, instead of sweeping around for one last long lap around the lake.
+
+| @feedback
+|    phase: narrative
+|    type: continuity
+|    date: 26-11-17
+|    source: Claude-Opus
+> Use Chapter Two here. Aldrin's rule was that scouting beyond the lines goes out with a mentor. These are four first-day probationers assigned to the western fields, and Aryn takes them south on her own judgment. The aftermath does not touch it yet, and it now has the right witness: Erik arrives in a scouting jacket, a guard who has just passed his own probation, and he is the natural person to ask why four probationers were this far south. Then K07's inquiry has its first question before Aldrin asks it.
+
+"Where are we going?" I ask her, but she looks to the sky: usually a light sprinkling of the brightest stars would forehadow the night, but the sky is overcast, and the air feels thinner.
+
+A nostalgic sense assaults my lungs, and when I rasp with a familiar cough, I can tell that Aryn's heightened senses are approaching the same conclusion.
+
+The wind blows directly at us through the trees. Dark flecks of black fill the air like small, inverted stars on a hot breeze, and before a single word can identify the threat that awaits us, we find firebrands that float past before fizzling to ash.
+
+| @feedback
+|    phase: narrative
+|    type: worldbuilding
+|    date: 26-11-15
+|    source: Claude
+> What started it? Chapter Two has the lake shore still thawing, and a wildfire at snowmelt is not a natural accident. The nightmare names Chymaeran arsonists. If this is the war arriving on her first day, one tell that Aryn or Katiya can read (where it started, how fast it runs, what it smells of) turns a disaster into an attack and sets the terms of the aftermath. If the cause is meant to stay unknown, someone should ask the question on the page.
+
+I wasn't expecting that the day would come this fast — let alone on the first day — but the weight of the promise I made to myself is enough conviction to get me moving, knowing the colorless sky lacks any tell of this disaster.
+
+| @feedback
+|    phase: narrative
+|    type: render
+|    date: 26-11-15
+|    source: Claude
+> The promise I made to myself has no earlier page. The nightmare and the mirror in Scene One are where a vow would live, and neither states one; the closest is to dream of any act that might honor the ones I left behind. Either plant it there in her own terms or cut it here. This is also the first of four places where the scene names her motive: this promise, the twenty years of longing, the longing of my dream, and I'm going to save us this time. The last is the only one rendered, because us gives her away without her noticing. The third earns its place through maybe, which keeps open whether she is running to save someone or to finish the dream. The first two explain. Keep the last two.
+
+When I remember the first step, I shout to Bertram since he carries all our provisions. "We need a signal!"
+
+He tears the rucksack off as Jullian unholsters the flare gun from his belt: the two rounds carried there aren't enough for a special case. Bertram futzes inside the large partition, cursing as items launch left and right, until he finds the box with the spare gun and all the extra rounds.
+
+I feel our chance of rescue slip away with the panic: pulled so strongly by the approaching line of fire that once repelled me. Bertram opens the box violently when it refuses to give, and the rounds scatter across the rough podzol, losing their distinction as the night closes.
+
+"Nice going, Bertram," Jullian says, but his hands tremble no less as he holds the flare gun. "What was the order? I don't remember the order! It's two, isn't it? Three seconds between?"
+
+"You need to calm down," Aryn says. She casts fire in her palm as the distant glow between the trees gets sharper.
+
+"Red then yellow," I tell him, though I'm already three paces away from them. "And don't mix them, because orange doesn't mean anything. But we need to go: Meadowdream is just past the trees!"
+
+| @note
+|    date: 26-11-15
+|    source: Claude
+> Protect the flare sequence: the box that will not open, the rounds losing their colours in the dusk, Jullian asking for the order, and Katiya giving it from three paces away with her back already turned. She is the only one who knows the procedure and the only one who abandons it. That is the scene's argument in one image.
+
+| @feedback
+|    phase: narrative
+|    type: setup
+|    date: 26-11-17
+|    source: Claude-Opus
+> The sequence sets two traps that never spring. The rounds scatter and cannot be told apart in the dark, and she warns that mixing them makes orange, which means nothing; then Jullian fires red, then yellow, correctly. He also fires low after Aryn warns him he will start another fire, and nothing catches. The aftermath's third flare is a second yellow under the Guard's acknowledgement flares, so it reads as procedure and does not spring either. Let one trap cost something, or trim the setup to what pays.
+
+"Just a moment longer. Information comes first, and we go together" Aryn says, but the twenty years of longing for that single moment overpowers my convictions.
+
+| @feedback
+|    phase: narrative
+|    type: continuity
+|    date: 26-11-17
+|    source: Claude-Opus
+> Twenty years of longing against a fire at eight, more than a decade waiting in the mirror scene, and the better half of a decade training. Unless Katiya is about twenty-eight, the figure is wrong; two decades of living history at the waking has the same problem. Settle her age once and sweep.
+
+I start, "There are people—"
+
+"Just wait, Katiya! It's not safe," Aryn says, watching as Jullian loads the first shell, aiming no higher than the treeline as his hands tremble. "Stop, Jullian!" She leaps to get beneath this hands, forcing them upwards before he fires. "Are you stupid? You're going to start another fire!"
+
+But he pulls the trigger, and the crimson glow launches only a little higher than the treeline, casting the entire field into the colors of peril.
+
+The explosion rings in our ears as the radiant powder disperses higher in the sky, and when Bertram reads my expression in the waning light, he tries to grab me.
+
+"Not like this, Katiya," he shouts, but I'm already gone, bracing my burning lungs and eyes for the searing headwinds as I feel embers sizzle against my flesh.
+
+| @note
+|    date: 26-11-17
+|    source: Claude-Opus
+> Not like this carries more than any other line of dialogue in the scene: Bertram is the only one who understands what she is running toward, and he follows her in while Jullian stays with the flare gun. The aftermath now answers it with I know you were trying to get back in. Draft One kills him at the All Is Lost while she sleeps through his knocking, and everything that makes that death matter is seeded here.
+
+I hear them give chase, but the sound of their wasted breath in cries soon fades beneath the crackling of massive trees. A different volume of light radiates ahead, and from my past, I know how resilient people are when they value their home and heritage over their lives.
+
+I trip several times over rocks and roots, but the adrenaline brings me back to my feet, feeling my entire body radiate with pain that I haven't the time to check, using my circuits to withdraw the energy of the flames, to draw them in as Essence to run even faster.
+
+| @feedback
+|    phase: narrative
+|    type: worldbuilding
+|    date: 26-11-15
+|    source: Claude
+> She is doing here what the child in the nightmare could not: recirculating the energy of the flames into power. That is a payoff inside one chapter, and it goes by unmarked. It also needs a rule, because Aryn does the same thing at the end of the scene and the fire slows. Give each a visible signature. Katiya takes heat in and the fire around her does not change, and the price arrives as the headache and the failing legs: she is flaming out, the limit K04 named. Aryn takes heat out and the logs go quiet. Then the Frost Laurel is explained by contrast, and Katiya's collapse has a cause that is hers and not only the smoke.
+
+The soot adheres to my skin, whether by sweat or blood, and I can see Meadowdream's logging grounds on the outskirts of the small village: lying in stacks as the only felled logs left uncharred. I break with the head of the fire, using whatever's left in my lungs to shout with admonition, astonished at how quickly the fire races when there's so much fuel for it to grow. Jullian's second flare casts the landscape in brighter yellow than the fire, and I pray to Khiras that all their eyes watch the windows.
+
+| @note
+|    date: 26-11-15
+|    source: Claude
+> I pray to Khiras that all their eyes watch the windows: keep. The owl's inscription asked someone to watch her window so that she could sleep. Here she asks a village to watch theirs so that they wake.
+
+A mass exodus begins to flee south, hearing a generational echo of all the same shouts and screams. The outermost buildings begin to burn: the thatch caving inwards as someone identifies my glistening armor as a first responder.
+
+| @feedback
+|    phase: narrative
+|    type: logic
+|    date: 26-11-17
+|    source: Claude-Opus
+> Compass. The patrol turns dead south, the wind is in their faces, and the embers reach them, so the fire is south of them and moving north. Meadowdream is just past the trees, between the patrol and the fire, with spot fires landing ahead of the front. All of that holds. Then the village flees south, toward the fire, and I break with the head of the fire cannot be placed: the head is the leading edge, and she is running at it. Fix the direction of the exodus and say where she is relative to the front when she shouts. Her shout starts the evacuation, and the aftermath does not count it: the mother credits the house and Aryn credits bravery. Leaving it uncounted is right; let someone count it later, at the inquiry or in Act Two.
+
+| @feedback
+|    phase: polishing
+|    type: voice
+|    date: 26-11-15
+|    source: Claude
+> First responder is Cody's idiom (he uses it in Chapter One) and has no place in her narration; futzes, earlier, is in the same register. Shout with admonition wants warning. Resilient, in how resilient people are when they value their home over their lives, means stubborn. Hearing a generational echo has no subject.
+
+"Upstairs, my son, he—" she says, pointing towards one of the few two-story cabins lit like a candle by a spot fire on the roof, but I feel my legs begin to relent. The crackling logs look so much like melting flesh, and the last image of my father's face returns to the front of my mind, until she finally says, "he's going to burn!"
+
+Maybe it's the longing of my dream that crashes me through the front door, blasting the wood from the hinges into a sheen of smoke as familiar voices call behind me. I cover my mouth as purpose and terror fight for control, misplacing my steps at times, and when I ascend the stairs, drawing as much of the fire's energy into my circuits as I can, I call for the nameless child.
+
+But I never asked where he was.
+
+| @note
+|    date: 26-11-15
+|    source: Claude
+> But I never asked where he was. Protect it, alone on its line. It is the scene's hinge, and it is funny for half a second before it is not. The freeze just before it (the logs like melting flesh, her father's face, and the mother's he's going to burn breaking it) is the truest rendering of her fear in the act: she does not overcome it, a stranger's voice knocks her through it.
+
+A scream reverberates across the second floor. I bash through the first door as I listen for the cries, only to find the sheets of an adult-sized bed burning with fallen thatch. The second room is missing its floor: splinters of tiny tables and chairs and small toys scattered across the kitchen in the first story with a yawning gap, and when I kick in a third door, I find a storage room full of combustible things, cursing how the scream loses its sense of direction as the young child's breath wanes.
+
+| @note
+|    date: 26-11-19
+|    source: Claude-Opus
+> The nursery's toys falling into the kitchen while the scream continues fixes the old crib problem: the reader no longer believes the child is dead for a sentence. The earlier crib comment can be retired.
+
+There is only one door left, and I rush inside to find a small library: fragments of combusing pages floating in the air, and several shelves too heavy for the weakened floor.
+
+| @feedback
+|    phase: polishing
+|    type: typo
+|    date: 26-11-19
+|    source: Claude-Opus
+> "Combusing" should be "combusting."
+
+One of the bookcases crashes to the floor, kicking up embers as it tears a hole before vanishing into the smoke, and to the left, a vented closet door bangs against an overturned side table.
+
+Across the gaping hole in the floor, a small voice cries out before it sputters into violent coughs. Two legs of a side table are wedged into the floor, bearing the weight of all the fallen debris. The chance at egress wanes with the collapsing walls that narrow the cabin's hallways, but I'm overtaken by the sight of that ruinous rash of the red, glowing heat in the logs: like the sores of burning flesh.
+
+| @note
+|    date: 26-11-19
+|    source: Claude-Opus
+> The freeze is the chapter's new hinge. It is triggered by an image and a sound rather than by danger, which is how trauma works, and nobody sees it. Aryn's praise and Bertram's death-wish reading are now both wrong in ways only Katiya knows. This sets up the private freeze here and the public freeze at the carriage.
+
+| @feedback
+|    phase: polishing
+|    type: repetition
+|    date: 26-11-19
+|    source: Claude-Opus
+> "Wanes" appears twice in this stretch (the chance at egress, the voice), on top of "wanes" in the paragraph above and "waning cries" just below. Keep one.
+
+The voice weakens, but I'm unable to move. *Jump the gap! Bash the door,* I think, but my body feels so heavy when the waning cries hold the same shattered innocence of the brothers I lost.
+
+| @feedback
+|    phase: narrative
+|    type: continuity
+|    date: 26-11-19
+|    source: Claude-Opus
+> "The brothers I lost" conflicts with the nightmare in Scene One, where her little sisters die. Erik's "my sister never left that cabin" works either way, since he has only one sister left, but the dead siblings must match. Decide sisters or brothers and sweep the nightmare, this line and Raph below.
+
+"I hear you! Please," the boy pleads, and after a few desperate pounds against the door, I no longer hear his cough.
+
+| @feedback
+|    phase: narrative
+|    type: logic
+|    date: 26-11-19
+|    source: Claude-Opus
+> "I hear you!" from the boy answers nothing: Katiya has not spoken yet, and her first words come in the next paragraph. Either she calls out before he answers, or he cries something that does not presume he has heard her.
+
+| @note
+|    date: 26-11-19
+|    source: Claude-Opus
+> "I no longer hear his cough" is the worst moment in the chapter and the reason it should stay unstated afterward. Let the freeze stay hers alone.
+
+"Gods damn it," I say, straining my voice when nothing else will cooperate. There are familiar voices outside now, and as if prompted by Mother Khiras' name I held in vein, the central beam creaks, coughing embers into the air.
+
+| @feedback
+|    phase: polishing
+|    type: typo
+|    date: 26-11-19
+|    source: Claude-Opus
+> "In vein" should be "in vain." Also check the logic: she said "Gods," not Khiras's name. If Khiras is the god being cursed, one word of setup makes it read.
+
+And behind me I find the only unblocked window, leading down a slanted roof to the ground where Jullian fires a crimson flare, watching Aryn and Bertram rush to the mother that points again at her cabin.
+
+| @feedback
+|    phase: polishing
+|    type: continuity
+|    date: 26-11-19
+|    source: Claude-Opus
+> "Crimson" is the color the Firebrand chronology lock reserves for the column's signal grammar. Use "red" for the Guard's flare so the two never blur.
+
+| @feedback
+|    phase: narrative
+|    type: staging
+|    date: 26-11-19
+|    source: Claude-Opus
+> She sees the only unblocked window, her own way out, and still goes for the closet. That choice is the scene's best piece of characterization, but right now it is buried in the next paragraph's collapse. Make sure the reader registers that the window was available and she did not take it.
+
+But ruin catches up to me when the collapses above my head, and I make my move. The log scrapes against the back of my armor as I launch myself towards the closet.
+
+| @feedback
+|    phase: polishing
+|    type: grammar
+|    date: 26-11-19
+|    source: Claude-Opus
+> "When the collapses above my head" is missing its noun: the ceiling, the beam.
+
+| @note
+|    date: 26-11-19
+|    source: Claude-Opus
+> The collapse is what moves her, not courage: danger to herself unlocks the freeze, and the only direction she leaps is toward the child. It keeps the act sincere without letting her credit herself for it.
+
+My body crashes through the thin vented door, and I find the boy unconscious: unable to tell whether the breath is still in him as my own lungs strain, trying not to think of all of my own breath I've wasted. And through the splintered gap, I'm barely able to lift the child in my arms.
+
+| @note
+|    date: 26-11-19
+|    source: Claude-Opus
+> The breath chain: "all of my own breath I've wasted," then "when I wasted all my breath," then Jullian's "save your breath" in the aftermath. Three uses, each changing meaning. Keep all three.
+
+"I can still save us," I say: repeating the same hollow promise before my legs begin to fail.
+
+| @feedback
+|    phase: narrative
+|    type: render
+|    date: 26-11-19
+|    source: Claude-Opus
+> "The same hollow promise" has no antecedent on the page: nothing earlier in the chapter says she has promised this before. "Hollow" also delivers the verdict the falling legs already show. Either plant the promise (the nightmare is its natural home) or let the line stand alone and cut the tag.
+
+The thatch roof and the attic hold on by nothing: our egress procrastinated, and in one last decisive act I put the last strength in my arms to hug the boy to my chest, just as I held Raph all those years ago. 
+
+| @feedback
+|    phase: polishing
+|    type: word choice
+|    date: 26-11-19
+|    source: Claude-Opus
+> "Procrastinated" needs an agent who delays; an egress cannot procrastinate. "Last decisive act" and "last strength" repeat "last."
+
+| @feedback
+|    phase: narrative
+|    type: continuity
+|    date: 26-11-19
+|    source: Claude-Opus
+> Raph is a Draft One name, one of the neighbor's twins in the field flashback, not her sibling. If he is now a lost brother, the nightmare must say so; if he is still a neighbor, this line points the reader at the wrong loss. See the sisters/brothers comment above.
+
+The limp boy and I fall together. My back hits the floor first, and our two bodies pass through, weightless for fleeting moments before my plate armor collides with a table that barely breaks our fall.
+
+The boy's head slams against my nose, and stunned with pain, I can feel my consciousness slip away as my grasp weakens. The entrance is crowded with the charred remains of the bones of the house: the shutters covering the windows, and with such pain inside my lungs, I realize I haven't the strength to finish the job.
+
+| @feedback
+|    phase: polishing
+|    type: clarity
+|    date: 26-11-19
+|    source: Claude-Opus
+> "The entrance is crowded with the charred remains of the bones of the house: the shutters covering the windows" stacks two metaphors and a list that does not follow the colon. Say what blocks the way out in one image.
+
+"I'm sorry," I try to tell him, but there's no voice left when I wasted all my breath - not until Aryn bashes through the shutters, followed by Bertram, letting the slightest rush of fresh air into the hot box of cinders.
+
+| @feedback
+|    phase: polishing
+|    type: mechanics
+|    date: 26-11-19
+|    source: Claude-Opus
+> Hyphen used as a dash ("breath - not"). Use an em dash, as elsewhere in the manuscript.
+
+They aren't looking up like I am, and I can barely lift my arm to point at the last sliding bookshelf as Bertram grabs the child, finishing the work I failed. Aryn looks down on me as the rain of books batters her, with only the slightest moment to follow my eyes.
+
+| @feedback
+|    phase: narrative
+|    type: render
+|    date: 26-11-19
+|    source: Claude-Opus
+> "I haven't the strength to finish the job" and "finishing the work I failed" name the same verdict twice in four lines. Bertram carrying the boy out is the image; keep one statement at most, and let the aftermath's "two chances failed" decision cover it.
+
+Her tail straightens but never frays as I hear the logs crackle slower and the air become thinner. She takes me in her arms, aware without looking of the danger looming above us, drawing on her human half to pull strength from the fire and propel both of us out the window.
+
+| @note
+|    date: 26-11-19
+|    source: Claude-Opus
+> Aryn drawing the heat out of the fire pays off the Frost Laurel moniker from Scene One without naming it. "Aryn and I crash to the ground outside" in the aftermath now follows directly.
+
+| @feedback
+|    phase: polishing
+|    type: worldbuilding
+|    date: 26-11-19
+|    source: Claude-Opus
+> Check "drawing on her human half": if her Essence draw comes from human blood, establish that once earlier (the duel is the natural place); otherwise it reads as a new rule introduced mid-rescue.
+
+
+| @sawdust
+|    date: 26-11-18
+|    note: [Too much of a save for Katiya: needs more failure to be insecure about.]
+
+"Help," a weakened voice cries, and I race to the closet door, trying to pull the heavy side table that's wedged itself in a hole in the floor, trying to censor my curses as the smoke burns my lungs, using everything I have to try to pull it out.
+
+"I'm going to save us this time," I groan, but the anguish of a headache overwhelms my body.
+
+"Break it," the child cries, and I try slamming the table, only for the closet door to rattle harder, and I realize what he's been trying to do.
+
+I slam my fist against the shutters of the vented closet door as my vision begins to wane, trying not to think of all the breath I've wasted, and through the splintered gap, I'm barely able to lift the child in my arms before my legs begin to fail.
+
+I put the last strength in my arms to hug the boy to my chest, just as I shielded Raven in the pit all those years ago. My back hits the floor first, and our two bodies pass through, weightless for fleeting moments before my plate armor collides with a table that barely breaks our fall.
+| @endsawdust
+
+| @feedback
+|    phase: narrative
+|    type: continuity
+|    date: 26-11-15
+|    source: Claude
+> Two problems in one clause. Draft One's flashback has her shielding Raph in the pit while Raven waits at the rope, so either the name is wrong or the canon has changed. And the pit has no earlier page in this draft: the only version of the fire the reader holds is the nightmare, where she is pinned and can reach no one. A second, unplanted account at the peak of the rescue stops the reader to ask who Raven is. Either seed the pit in Scene One, where the nightmare and the waking could disagree in a line, or let the gesture stand without the comparison. See the three-accounts comment in Chapter Two.
+
+| @sawdust
+|    date: 26-11-28 
+
+The boy's head slams against my nose, and stunned with pain, I can feel my consciousness slip away as my grasp weakens. The entrance is crowded with the charred remains of the bones of the house: the shutters covering the windows, and with such pain inside my lungs, I realize I haven't the strength to finish the job.
+
+My arms fall to the side as I choke, and the boy finds the throat to scream again, unaware of a teetering bookcase that threatens to follow us to the bottom floor: losing its volumes as they fall like heavy rain.
+
+"I'm sorry," I try to say, but there's no voice left when I wasted all my breath - not until Aryn bashes through the shutters, followed by Bertram, letting the slightest rush of fresh air into the hot box of cinders.
+
+They aren't looking up like I am, and I can barely lift my arm to point as Bertram grabs the child, finishing the work I failed. Aryn looks down on me as the scholastic rain batters her, with only the slightest moment to follow my eyes.
+| @endsawdust
+
+The bookshelf eviscerates the floor, crunching itself to splinters with its own weight.
+
+| @feedback
+|    phase: polishing
+|    type: word choice
+|    date: 26-11-15
+|    source: Claude
+> Three small things in the rescue. Drawing on her half of Human blood explains the mechanism from outside, at the moment Katiya is least able to analyse anything; she can feel the heat leave the room, and the logs crackling slower already says so. Scholastic rain is a writer's phrase in the eyes of a woman losing consciousness. My skull was moments from being crushed steps out of the present tense for one clause, and eviscerates is the wrong verb for a floor. The tail that straightens but never frays is the right kind of detail and pays off the tavern in Chapter Two.
+
+Aryn and I crash to the ground outside as Jullian fires another yellow flare into the air, and I retch to vomit nothing in the tall grass, coughing up mucus as dark as the soot that sticks to my arms with sweat and blood.
+
+| @feedback
+|    phase: polishing
+|    type: redundancy
+|    date: 26-11-17
+|    source: Claude-Opus
+> "Retch to vomit nothing" is redundant: retching already means heaving with nothing coming up. Keep the black mucus, an accurate smoke-inhalation detail.
+
+"He wouldn't," Aryn says.
+
+I cough. "What?"
+
+"Wouldn't, have made it," she huffs. "Without you."
+
+| @feedback
+|    phase: polishing
+|    type: mechanics
+|    date: 26-11-17
+|    source: Claude-Opus
+> The comma in "Wouldn't, have" reads as a typo, not breathlessness. Use a dash or a beat.
+
+"And *you* wouldn't make it if we didn't see you run in there," Bertram says: his scowl fades along with the light of the acknowledgement flares.
+
+| @feedback
+|    phase: polishing
+|    type: tense
+|    date: 26-11-17
+|    source: Claude-Opus
+> "Wouldn't have made it if we hadn't seen you."
+
+| @feedback
+|    phase: polishing
+|    type: mechanics
+|    date: 26-11-17
+|    source: Claude-Opus
+> The colon after "says" joins two unrelated clauses. This happens throughout the manuscript and is worth a search pass.
+
+Jullian holsters the flare gun, then gently leans me upright. "Well, she didn't. And no more words, Katiya — you save your breath, alright?" He checks my skin for burns in the light of the fire, but nothing sticks to my skin: the fabric was woven for flame.
+
+| @feedback
+|    phase: narrative
+|    type: clarity
+|    date: 26-11-17
+|    source: Claude-Opus
+> "Well, she didn't." answers Bertram's "you wouldn't make it," so it reads as "she didn't make it": Jullian's first line sounds like a death announcement. Probably "But she did." This is a story problem, not a polishing one.
+
+| @feedback
+|    phase: narrative
+|    type: continuity
+|    date: 26-11-17
+|    source: Claude-Opus
+> The fabric is planted; the skin is the problem. The scene has embers sizzling against my flesh, pain she has no time to check, and soot that sticks to her arms with sweat and blood, and then Jullian finds no burns at all. Decide what is exposed, face, hands or neck, and let him find a burn there, or cut the flesh beats. Visible burns also keep the healer irony from Chapter One.
+
+| @feedback
+|    phase: polishing
+|    type: repetition
+|    date: 26-11-17
+|    source: Claude-Opus
+> "Skin" twice in one sentence.
+
+In the distance, between the charred houses, the real Royal Guards run towards the front of the fire. Several others approach us from behind as my adrenaline begins to wane.
+
+| @feedback
+|    phase: polishing
+|    type: word choice
+|    date: 26-11-17
+|    source: Claude-Opus
+> "The real Royal Guards" implies the patrol is fake. Keep it if the point is that they are cadets; otherwise, "the Guard."
+
+"What are you doing here?" A familiar voice says. I open my mouth to respond, yet nothing leaves. 
+
+But the question wasn't for me. 
+
+| @note
+|    date: 26-11-17
+|    source: Claude-Opus
+> "Nothing leaves" works: the smoke takes her voice, which sets up the whisper at the end and makes her silence physical as well as emotional.
+
+| @feedback
+|    phase: polishing
+|    type: mechanics
+|    date: 26-11-17
+|    source: Claude-Opus
+> Lowercase: "a familiar voice says." "Wasn't" slips out of present tense; use "isn't."
+
+"This is no space for civilians," Erik tells the mother and son.  "Where we're all coming from, that's the way you need to go."
+
+| @feedback
+|    phase: polishing
+|    type: dialogue
+|    date: 26-11-17
+|    source: Claude-Opus
+> "No place for civilians" echoes Aldrin's Act Three line, "This is no place for them," a free family and command echo. "Where we're all coming from, that's the way you need to go" is clumsy as directions.
+
+"My son's alive thanks to them," she cries.
+
+"It was Katiya," Aryn says.
+
+"Katiya?" Erik rushes over to me, removing Jullian from his light embrace. "Katiya! What the Res were you thinking?" My eyes refuse his, feeling like he can already see all the way through me.
+
+| @feedback
+|    phase: polishing
+|    type: staging
+|    date: 26-11-17
+|    source: Claude-Opus
+> "Removing Jullian from his light embrace": "his" is ambiguous and the staging is mechanical.
+
+| @feedback
+|    phase: polishing
+|    type: grammar
+|    date: 26-11-17
+|    source: Claude-Opus
+> "My eyes refuse his, feeling like" is a dangling modifier: the eyes are doing the feeling.
+
+"Katiya's bravery gave us the chance," Aryn says. "She's the survivor from Hillfar—"
+
+"And I'm a survivor, too," Erik says. "The only difference is that my sister never left that cabin."
+
+| @note
+|    date: 26-11-17
+|    source: Claude-Opus
+> My earlier worry that this line misreads was wrong. Aldrin names Erik as her brother in Chapter Two, Bertram repeats it in this scene's first line, and the nightmare kills two little sisters, so a singular sister can only mean Katiya. The line says she died in that cabin and is still walking around. BREAKEY on the collar confirms it a beat later. Protect it.
+
+Erik wraps his scouting jacket around me as I shiver — with only the name BREAKEY embroidered across the collar — and when Bertram leans close, Jullian scowls. 
+
+| @note
+|    date: 26-11-17
+|    source: Claude-Opus
+> Jullian's scowl delivers the jealousy waypoint and pays off two setups: the bread triangle in Scene One, and Chapter Two, where Katiya wears Bertram's jacket and Jullian does not even notice. Now he notices.
+
+| @feedback
+|    phase: polishing
+|    type: word choice
+|    date: 26-11-17
+|    source: Claude-Opus
+> "With only the name BREAKEY": what does "only" leave out? Rank? Either say it or drop "only."
+
+"I know you were trying to get back in, Katiya," he whispers, "is that what you wanted? We promised to protect each other. To depend on each other. After what we—"
+
+| @feedback
+|    phase: narrative
+|    type: dialogue
+|    date: 26-11-17
+|    source: Claude-Opus
+> Keep the cut and the interruption; drop the middle. Is that what you wanted? makes her answer, and the promise sentences turn the cut into a lecture. After what we, cut off by the collapse, is a good hint at the first fire and a seed for Erik's reveal. The promise is also unplanted: the chapter now has two, her promise I made to myself at the fire and his we promised to protect each other, and neither has an earlier page. If his dates from childhood, the line can reveal it here, but then it should arrive as a reminder in one clause and not as an explanation.
+
+| @feedback
+|    phase: narrative
+|    type: character
+|    date: 26-11-17
+|    source: Claude-Opus
+> Decide whether Bertram knows she once ran in for his family. If he does, choosing the death-wish reading is a kindness that is also a lie, because the hero reading is the one she cannot hear.
+
+The house collapses inwards, shooting sparks into the air, reduced to nothing than a funeral pyre without bodies this time. *Two chances failed,* I think to myself, as Erik waves over the medics.
+
+| @note
+|    date: 26-11-17
+|    source: Claude-Opus
+> A funeral pyre without bodies this time is the best image in the chapter. It answers the nightmare's last wall, which entombed the four of us: the same collapse, nobody under it, and she is outside it again, so the only thing being mourned is her. Keep the four of us in Scene One exactly as written.
+
+| @feedback
+|    phase: narrative
+|    type: render
+|    date: 26-11-17
+|    source: Claude-Opus
+> "Two chances failed" names what the image already showed, and it is ambiguous against her: she saved the boy, so "failed to save" makes her look illogical rather than devastated. Cut it, or keep the ambiguity on purpose.
+
+| @feedback
+|    phase: polishing
+|    type: grammar
+|    date: 26-11-17
+|    source: Claude-Opus
+> "Reduced to nothing than" is missing "more."
+
+"I'm sorry," I tell Bertram, but it doesn't quell his anger. "But..."
+
+| @feedback
+|    phase: narrative
+|    type: character
+|    date: 26-11-17
+|    source: Claude-Opus
+> Bertram has not seemed angry since his scowl faded. Show the anger in his whisper, or name what is there, which reads as fear.
+
+“But what?” He asks, leaning closer.
+
+I perk my ears to the rest of the group. It comes out as a raucous whisper. “But I'm just so tired, you know?”
+
+| @note
+|    date: 26-11-17
+|    source: Claude-Opus
+> A verbatim Archer transition with Cody and Kei earlier in the chapter: the "but," "But what?", perked ears, whisper, and "so tired." It is earned, because this is the hinge of her Act One wound. The ears are literal here and figurative for Cody, so the echo gains force in the direction it runs.
+
+| @feedback
+|    phase: polishing
+|    type: word choice
+|    date: 26-11-17
+|    source: Claude-Opus
+> "Raucous" means loud and harsh; a whisper should be hoarse or rasping. Change it in both scenes together.
+
+| @feedback
+|    phase: polishing
+|    type: mechanics
+|    date: 26-11-17
+|    source: Claude-Opus
+> Lowercase "he asks," and "she asks" in Cody's scene.
+
+"I know," he says. "But you made it out. And as long as I'm alive, I'll make sure that you're never going back."
+
+| @note
+|    date: 26-11-17
+|    source: Claude-Opus
+> Keep the replies different: Kei's automatic "Of course" against Bertram's "I know" and a promise sorts the two support systems without comment.
+
+| @feedback
+|    phase: narrative
+|    type: structure
+|    date: 26-11-17
+|    source: Claude-Opus
+> The scene now closes on comfort. In Cody's scene, sadness turns to anger after the reply, so Katiya's mirror should diverge at the same point: one beat showing she cannot take the promise in. Then the reader carries both her hopelessness and the promise Act Three breaks.
+
+| @feedback
+|    phase: narrative
+|    type: leitmotif
+|    date: 26-11-17
+|    source: Claude-Opus
+> Decide whether this refrain gets a third use. The basement finale is the strongest candidate.
+
+| @sawdust
+|    date: 26-11-17
+
+Bertram's exhaustion doesn't withhold his anger. "Don't you remember from the old village that . . . that you, running away," he says, "is what gets people killed?"
+
+"The difference is that she's alive, Bertram," Jullian says, holstering the flare gun as the first Royal Guards arrive on the scene. "And so is the boy. What we need to get away from the fire," he says, and bends down to help lift me to my feet.
+
+My chest still burns, and any act of exertion scorches my lungs, so Aryn grabs my other shoulder.
+
+"Thank you," the mother tells the three of them: I don't look to see whether her eyes meet mine.
+
+"It was nothing without Miss Katiya," Aryn says, and turns to me. "Brave but reckless, you are."
+
+"It was nothing *with* me," I begin to say, until my voice rasps into a cough and I collapse again.
+
+But Bertram takes the chance to lean closer. "Impulsivity is a single action. Bravery is playing things smart so you can run it again: didn't we promise we'd lean on each other? I'm not going to die on you, so why can't you trust me to help you?"
+| @endsawdust

@@ -1280,13 +1280,19 @@ class ChapterBinder {
             .replace(/'/g, "&#39;");
     }
 
-    private renderProseMarkBlock(block:any): string {
+    private safeProseMarkClass(value:any, fallback:string): string {
+        const token = String(value ?? "")
+            .replace(/[^A-Za-z0-9_-]+/g, "")
+            .replace(/^[^A-Za-z_]+/, "");
+        return token || fallback;
+    }
+
+    private renderProseMarkBlock(block:any, preserveBreaks:boolean = false): string {
         const markdown = String(block?.markdown ?? "");
         // A malformed or accidentally exposed directive is never public prose.
         if (/^\s*\|\s*@/m.test(markdown)) return "";
         const spans = Array.isArray(block?.spans) ? block.spans : [];
-        if (!spans.length) return this.escapeProseMarkText(markdown);
-        return spans.map((span:any) => {
+        const rendered = (spans.length ? spans : [{text:markdown, marks:[]}]).map((span:any) => {
             let value = this.escapeProseMarkText(String(span?.text ?? ""));
             const marks = Array.isArray(span?.marks) ? span.marks : [];
             marks.forEach((mark:string) => {
@@ -1297,8 +1303,54 @@ class ChapterBinder {
                     case "code": value = `<code>${value}</code>`; break;
                 }
             });
+            if (preserveBreaks) value = value.replace(/\r?\n/g, "<br>");
             return value;
         }).join("");
+        return rendered;
+    }
+
+    private renderProseMarkSemanticBlock(block:any): {style:string, html:string} {
+        const kind = String(block?.kind ?? "paragraph").toLowerCase();
+        const metadata = block?.metadata ?? {};
+
+        if (kind === "message") {
+            const direction = String(metadata.direction ?? "from").toLowerCase();
+            const style = direction === "to" ? "MessageTo" : "MessageFrom";
+            const sender = String(metadata.sender ?? "").trim();
+            const senderClass = this.safeProseMarkClass(this.WhoIsSender(sender), "Anon");
+            const details = [
+                sender,
+                metadata.recipient ? `to ${String(metadata.recipient)}` : "",
+                metadata.time ? String(metadata.time) : "",
+                metadata.service ? String(metadata.service) : "",
+            ].filter(Boolean).map(value => this.escapeProseMarkText(value)).join(" · ");
+            const detailMarkup = details
+                ? `<span class="MessageMeta by${senderClass}">${details}</span><br>`
+                : "";
+            return {style: `${style} by${senderClass}`, html: detailMarkup + this.renderProseMarkBlock(block, true)};
+        }
+
+        if (kind === "artifact") {
+            const artifactTypeToken = this.safeProseMarkClass(metadata.type, "Document");
+            const artifactType = artifactTypeToken.charAt(0).toUpperCase() + artifactTypeToken.slice(1);
+            const styleClass = metadata.style ? ` Artifact${this.safeProseMarkClass(metadata.style, "")}` : "";
+            const heading = [metadata.title, metadata.author, metadata.date]
+                .filter(Boolean)
+                .map(value => this.escapeProseMarkText(value))
+                .join(" · ");
+            const headingMarkup = heading ? `<div class="ArtifactHeader">${heading}</div>` : "";
+            return {
+                style: `Artifact${artifactType}${styleClass}`,
+                html: headingMarkup + this.renderProseMarkBlock(block, true),
+            };
+        }
+
+        if (["display", "epigraph", "verse", "transcript"].includes(kind)) {
+            const style = `ProseMark${this.safeProseMarkClass(kind, "Block")}`;
+            return {style, html: this.renderProseMarkBlock(block, true)};
+        }
+
+        return {style: "", html: this.renderProseMarkBlock(block)};
     }
 
     private normalizeProseMarkPartition(payload:any, requestedChapter:number): any[] {
@@ -1316,10 +1368,11 @@ class ChapterBinder {
                 : (chapterInfo.Character?.[index] ?? "Default");
             const blocks = Array.isArray(scene.blocks) ? scene.blocks : [];
             return blocks
-                .filter((block:any) => block?.kind !== "artifact")
                 .map((block:any) => {
-                    const rendered = this.renderProseMarkBlock(block);
-                    return rendered ? [`Body${sectionStyle}`, rendered, true, false, false] : null;
+                    const renderedBlock = this.renderProseMarkSemanticBlock(block);
+                    const rendered = renderedBlock.html;
+                    const style = renderedBlock.style || `Body${sectionStyle}`;
+                    return rendered ? [style, rendered, true, false, false] : null;
                 })
                 .filter((feedline:any) => feedline !== null);
         });
@@ -1462,7 +1515,9 @@ class ChapterBinder {
             let sectionContent : string = "";
             let lineContent : any[] = [];
             // Get tag metadata for this chaacter type.
-            let TAGCONFIG = this.Config.TagConfig[sceneStyle] ?? this.Config.TagConfig["Default"]
+            let TAGCONFIG = this.Config.TagConfig[sceneStyle]
+                ?? this.Config.TagConfig["Default"]
+                ?? {doName:false, doDate:false, doTime:false, doSetting:false, TimeZone:"Earth"};
             // Handle story starter tags.
             if (this.SHOW_STARTER_TAGS) {
                 let sceneDate = sceneSetting.ISO ?? ""
@@ -1686,6 +1741,12 @@ class ChapterBinder {
             ParagraphStyle = style;
         } else if ( style.includes("Note") && (!isSpecial) ) {     
             //console.warn(style) 
+            isSpecial = true
+            ParagraphStyle = style
+        } else if (
+            (style.includes("Artifact") || style.includes("ProseMark"))
+            && (!isSpecial)
+        ) {
             isSpecial = true
             ParagraphStyle = style
         } else if ( !style.includes("Note") && !style.includes("Message")) {

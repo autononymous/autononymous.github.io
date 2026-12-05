@@ -1,0 +1,931 @@
+| @prosemark 0.1
+| @strict true
+| @project Knightfall & Daybreak
+
+| @chapter
+| @break true
+| @name Secondhand Cottage
+| @brief
+|    Katiya's last ordinary evening, the intrusion, her crossing into Colorado, and the clash that ends with both doors sealed.
+| @purpose
+|    Establish Katiya's probationary stakes, her support structure, and her flooded-brake response to uncertainty; then mirror Chapter One from the other side so the portal becomes a shared, sealed fact rather than one character's anomaly.
+| @blurb unset
+| @groups
+|    arc: temptation-and-misrecognition
+|    relationship: cody-katiya
+| @todo
+|    Resolve the clip/totem object identity. Place the Folos recognition at the moon beat. Replace the Draft One geography argument in Scene Four. Decide Aryn's tavern presence. Pin the date against Chapter One.
+| @question
+|    What does Katiya believe has happened by the time she seals the door?
+|    Why is a carved object of her father's loose on the counter on night one?
+| @continuity
+|    Same night as Chapter One (A01C01), Friday 2028-04-21, running past midnight.
+|    Katiya's tavern evening ends before Cody's crossing.
+|    One sword only: against her wall, lifted and replaced by Cody, carried by
+|    Katiya into Colorado, dropped there, retrieved, used once, lost on her own
+|    floor when Cody drives it over her hands.
+|    End-state objects: longsword on Katiya's floor; Cody's dropped device under
+|    her cupboard; her father's carved object in pieces on Cody's floor.
+
+| @note
+|    source: Claude
+> Status against the todo above. Closed on the page: the Folos recognition sits at the moon beat; Aryn is seeded by Jullian's invitation; the date runs Friday into Saturday and matches Chapter One; the headers in both chapters now agree on Emerald Estates. Still open: the carved object has no identity on the page, and the geography argument is replaced but not yet doing its job. The close-out list is at the end of this file.
+
+| @note
+|    source: ChatGPT
+> Agree. The header ledger is now stale in a way that can misdirect later passes: Folos, Aryn, and the Friday-to-Saturday date are closed; the carved object and Scene Four argument remain open. Update the todo rather than carrying resolved questions forward.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Still open on your side: the todo block in the header has not been edited, and it is the thing most likely to misdirect the next pass. Proposed replacement, as metadata only: plant the carved object and settle its weight and threshold; restore the starless sky in Scene Three; decide denial or ownership for the Scene Four argument; pair the grass line with a concrete stake. Delete the Folos, Aryn and date items, which are closed.
+
+| @note
+|    source: Claude
+> This pass, 2026-11-15: all four chapters read in order against Draft One. Draft phase: narrative draft, a handful of small items from done. The close-out at the end of the file is revised again: the starless sky is on the page now, and Chapter Three has changed what the carved object needs. Earlier comments stand unless a new one says otherwise.
+
+| @scene
+| @name An Evening Together
+| @created 2026-08-24
+| @pov Katiya
+| @characters
+|    Katiya, Pax, Ryder, Naya, Bertram, Jullian, Aryn, Aldrin
+| @setting
+|    Day: Friday
+|    Date: 2028-04-21
+|    Time: Evening, mandatory celebration
+|    Region: Gaffesend, Valenseia
+|    Area: South of Military District
+|    Location: Gaffe's End Tavern
+| @groups
+|    SaveTheCat:
+|        Setup, Theme Stated
+|    Campbell:
+|        Ordinary World, Call To Adventure
+| @brief
+|    A mandatory graduation celebration sets Katiya's probation running on an open-ended standard she cannot satisfy.
+| @summary
+|    Katiya attends a mandatory cadet celebration at the tavern with Bertram, Ryder, and Naya while Jullian drinks with newer friends across the room. Commander Aldrin explains the probationary year: quests taken from the posting board, signed and stamped, with no minimum number. The room relaxes at the absence of a quota; Katiya does not. She turns her new house key over in her pocket, tracing the engraved name of the cadet who held the cottage before her.
+| @premise
+|    Katiya can meet any standard she is given. An unspecified one hands her the whole problem, and her instinct is to take ownership of an outcome nobody has asked her to own.
+
+| @ignore
+
+   P  A  R  A  G  A  T  E  
+   ACT 01  |  CHAPTER  02
+  ╓───────────────────────╖
+      :::::::      :::    
+     :+:   :+:   :+:+:    
+     +:+  :+:+     +:+    
+     +#+ + +:+     +#+    
+     +#+#  +#+     +#+    
+     #+#   #+#     #+#    
+      #######    #######  
+  ╙───────────────────────╜
+ >> KATIYA BREAKEY-HILDE <<
+
+| @endignore
+
+In these fleeting months after graduation, all I should ever ask for is a moment of respite. But I wasn't made to relax, and they said this celebration was mandatory.
+
+I find myself in the tavern, standing at a high table with a view, watching the busy narrow street in front of Lake Garrison. The villagers return home from their jobs within the town's limits, never once turning their heads to ponder the dark forest far across the water.
+
+| @sawdust [or the fortune of a warm winter.]
+
+It is my job now to patrol that break with the unspeakable: I was born in the very village behind those trees, and if I do my job well, they won't have any idea of how much violence has to happen just to keep things exactly the way they are.
+
+| @note self [Reworked this line to be something Katiya deems honorable instead of accusatory.]
+
+Behind us, forty-six other cadets are also upright: hinged over tables or trying to sit on the long benches with their legs forced straight. The metal-plated uniform was never designed for sitting — especially mine, since it was reworked from two rotations of men.
+
+But it's better than the old armour. A generation earlier, iron plating was a thick defence, and not this outfit's thin veneer of an image. The sharpest steel longsword couldn't carve so much as a dent in Valenseian plating, but now with buckshot rifles, that separation from harm runs thinner than the ice on Lake Garrison.
+
+The four of us watch the water. It's the start of spring, and as the frozen shores dissolve away from crossing season, the rest of our town of Gaffesend draws its first long breath in a while.
+
+But for us, it's something else. I swirl the crimson ale around in the wooden mug to free the bubbles, envying how easily they float to the surface.
+
+"Seems the free ride is over now," Bertram tells me, raising his voice above the stupor of all the other cadets. "Now we've got to prove our mettle if we want to stay."
+
+"Please," Ryder says, scratching at his dark, bald head before turning another page of his book. "Anything that gets us out of the barracks and into a house is worth it."
+
+"I shared a room with four other siblings when I lived in that cabin across the lake," Bertram says. "Katiya dragging me outside is the only reason I ever got fresh air."
+
+"And you dragged me from the fire," I say. *Before the smoke could burn my lungs.*
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> This is Katiya's stated belief about the fire, and the act now holds three accounts of it: Bertram dragged her out (here), nobody came (the nightmare in Chapter Four), and she shielded a sibling in the pit (the rescue in Chapter Four). A belief, a dream and a memory are allowed to disagree, and Erik's reveal in Draft One depends on this one being wrong. But the reader has to be able to tell which is which, and the true version needs fixing in the ledger before the middle of the book leans on it. Note the echo two lines up: she dragged him outside for fresh air, he dragged her from the fire. If Erik's account survives, both directions turn out to be hers. Protect the pairing.
+
+He leans close enough that I can feel his firm shoulder against mine. "Speaking of old flames, are you and Jullian living together?"
+
+"We haven't talked about it," I say, then mutter, "and he hasn't bothered to come over yet." I squint as I scan the room for Jullian: finding him near the second exit at the far wall, talking to his friends and some steely, dark-haired Ahkvasan half-blood.
+
+| @note self [This character is Aryn. Consider later reference to confirm the presence of Aryn if it is not added.]
+
+He talks with expression, but the girl's dark tail is straight - not frayed or flailing like Naya's as she sits beside me, withdrawing her furry face from the mug with a full white beard of suds. She jumps when a crash sounds off behind us, followed by cheers as the brutish Paxton bumps straight into Ryder, spritzing a half-frozen shot of watered down liquor on the pages.
+
+"Sorry bud," Pax says, "we almost got to eleven. If Commander Aldrin were any cheaper, I'd be able to freeze a stack to the ceiling!"
+
+"It's not because he's cheap," Ryder says, shaking off the pages as he turns to him. "He's afraid of what you're capable of!"
+
+But Pax doesn't listen. The half-blood starts again as he tries to use his Chymaeran Essence to freeze another glass past slush, and it's only Aldrin's booming voice that attenuates him.
+
+Aldrin stands atop the weathered bar counter, taking a swig from his mug to make sure his next words sound like a toast instead of orders — or else his cadets might break, without booze distracting them from the fear of an unanswered question.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Two commanders. Aldrin is Commander here, and in Chapter Four Jullian introduces Aryn as the daughter of Commander Kesgrisin. Draft One gives Aldrin the surname Valensend once, so they are different men, but a reader holding only this draft may merge them or wonder which one runs Gaffesend. One placing clause at Jullian's introduction settles it.
+
+"You already proved yourself three months ago," he assures us, "by graduating top of your class. The fifty of you were selected for the chance to defend our mountain village of Gaffesend. And the others went straight for the front lines."
+
+"For the meat grinder," Bertram mutters. "The machine hungers."
+
+And in whispers across the room, it seems that everyone has an anecdote and a name from the last three months.
+
+"But you're here," Aldrin says, spilling some suds as he raises his mug in a toast, manufacturing an unbefitting smile. "Let me assure you that there is not a set number: if all of you pass the next phase as probationary guards, then we will have fifty new guards." He searches the crowd for me. "I mean, miss Katiya, your brother Erik just joined, passing his probation. Didn't he say it wasn't that bad?"
+
+"Not that bad for his health," I say. "With all the walking, he dropped a near two stone."
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Erik has already passed probation, which puts him a year ahead of her in the Guard. The bible calls him her little brother, and Draft One has him tell her that he was the one who saved her from the fire. Those facts need one ledger entry: his age against hers, and why he finished first. If he is the younger and passed first, that is a pressure on Katiya this toast could carry instead of a joke about his weight.
+
+The cadets chuckle, and Aldrin looks a little more self-assured. "Well, I can assure you that this short year of probation is about as hard as it gets, and all you have to do is this." He holds up a stamped sheet of vellum scrawled with ink. "You see this form?"
+
+We all recognize it immediately. It was taken straight from the posting board outside the field office.
+
+"This hearkens back to the old days when the world was vastly unexplored. The adventuring age of ruins and old dungeons." He shakes the page, oscillating with the heavy wax seal. "This is the lifeblood of our operation, and we call them quests."
+
+The cadets groan and cringe, as if any of these tasks could be considered heroic. *No more a facade than the armour,* I think to myself.
+
+| @note
+|    source: ChatGPT
+> The armour-as-facade thought usefully primes Katiya's later claim that the current armour is not really made for protection. Keeping that connection legible will make the later paradox feel like established military change rather than a contradiction.
+
+"But it's not slaying monsters. It's helping the common people. Maybe one of the elders has a problem with rats that savaged her Essenced crops, and they might start a fire if they gnaw the wires. Maybe it's a domestic dispute. Or maybe it's a family near the eastern border that wants to feel safe.
+
+*Those are the ones I'll take,* I think.
+
+"And then there's the patrols that take a little more courage. Scouting positions. Thrusting yourself beyond the lines to make sure there's nothing there, along with one of our mentors."
+
+My stomach drops at the thought, and I loathe my reaction.
+
+| @note
+|    source: Claude
+> Two plants here that Chapter Four spends. Those are the ones I'll take: she means to choose safe work. And scouting goes out with one of our mentors. In Chapter Four she is on a patrol with three other first-day probationers and no mentor, and they leave their assigned fields. Both facts are useful there; see the comments at the posting board and on the patrol.
+
+"These are the quests you will be completing, and there will be no shortage of them. Beyond quests, there will be just a few standard competencies that all our guards take to test—"
+
+"So we just do them, yeah?" Pax says, then raises his hand.
+
+Aldrin stares blankly. "You want to wait for me to finish, Pax? Gods above," Aldrin says. "Yes. You take them, finish them, then get them signed off and stamped by the ones that wrote them. You hold on to them, then submit them, along with the results of your competencies."
+
+I can predict the next question, just as everyone else in the room holds their breath on the same thought.
+
+"So do we have to do some of the hard ones or else we will be sent to the war?"
+
+The nervous air breaks with laughter.
+
+"No, you idiot. Remember when I said you already proved yourselves? This is only about reaching a minimum."
+
+"Of how many, Commander?"
+
+Aldrin nearly throws the mug at him. "Of . . . no number, Gods damn it!" But he looks relieved at how the joyful spirit returns to his young cadets. "You'll do as many as you think is right, and we'll see how many you do."
+
+| @feedback
+|    source: ChatGPT
+|    phase: Narrative
+> Aldrin's "minimum" conflicts literally with "no number." The psychological trap is strong—Katiya cannot optimize against an open-ended standard—but the reader should understand the rule. Distinguish a qualitative competency floor from the absence of a quest-count quota, or remove the word "minimum" so the ambiguity belongs to Katiya's problem rather than to the system's wording.
+
+| @note
+|    source: Claude
+> Reply on Aldrin's minimum: rejecting the cut. The contradiction is the scene's mechanism. Aldrin says minimum, is asked how many, and stammers out no number, which is the trap Katiya feels and the room does not. The Of, stammer marks it as his slip and not the author's, and the reader does understand the rule: there is a floor and nobody will name it. Cutting the word would remove the premise, because an unspecified standard is the whole problem. Not a narrative item and not a polishing item. Close it.
+
+The others all seem to feel a little better. Naya's frayed tail relaxes, and the crescents in her eyes narrow, lapping another sip from the mug, but I lean uncomfortably with the same knot in my stomach.
+
+I withdraw the brass house key from my pocket, tracing my thumb against the polished-off engraving of a name before mine, barely legible beneath the serif of BREAKEY-HILDE.
+
+| @artifact
+|    type: inscription
+|    style: Katiya
+> KESGRISIN
+
+| @note
+|    source: ChatGPT
+> The KESGRISIN engraving gives the cottage a prior life before Katiya and quietly loads the house itself with social history. Worth protecting from later compression.
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Decide what the reader should know by the end of Chapter Four. The pieces now on the page: House Kesgrisin at Aryn's introduction in Chapter One, this key, Aryn's reaction to the house, You're not Rayna, and second daughter of Commander Kesgrisin. A reader paying ordinary attention can conclude that Aryn's sister lived here and is gone. The buried plant, in the Tobin sense, is Rayna's first name, and it stays buried only while nothing loud points at it. This inscription is loud: set apart as an artifact, in capitals. If the reader is meant to be ahead of Katiya, keep it, and Aryn's praise in Chapter Four gains a second layer. If the sister is meant to land as a surprise, the surname has to come off the key, and the quilt's unfamiliar crest in Chapter Three can carry the previous tenant alone. My lean is to keep it: Chapter One already shows Aryn moved by the house, and that only pays if the reader can connect it.
+
+
+"So enjoy this little celebration," Aldrin says. "To your future!"
+
+
+
+| @scene
+| @break true
+| @created 2026-09-25
+| @name The Long Way Home
+| @pov Katiya
+| @characters
+|    Katiya, Jullian, Bertram, Cody
+| @mentioned
+|    Ryder, Naya, Pax, (Jerrin)
+| @setting
+|    Day: Friday
+|    Date: 2028-04-21
+|    Time: Late evening, running past midnight
+|    Region: Gaffesend, Valenseia
+|    Area: Military District
+|    Location: Gaffe's End Tavern, then the shoreline row cottages
+| @groups
+|    SaveTheCat:
+|        Setup, Catalyst
+|    Campbell:
+|        Ordinary World, Call To Adventure
+| @brief
+|    Jullian walks Katiya home, declines to come in, and leaves her at a door with an intruder behind the glass.
+| @summary
+|    The tavern empties. Bertram waits to walk Katiya home and lends her his jacket before Jullian intercepts them. On the walk Jullian explains his own social deficit and names the spark he believes Katiya has. She asks him in; he promises to come later and goes back to his friends. At her door she finds a figure moving inside her cottage and a window left ajar.
+| @premise
+|    Katiya is surrounded by people who show up for her and attached to the one who does not. She asks for what she wants only once, obliquely, and accepts a worthless assurance rather than press.
+
+| @note self [Consideration still stands on whether or not to include Aryn directly in this scene. Could feasibly go either way.]
+
+| @ignore
+
+   P  A  R  A  G  A  T  E  
+   ACT 01  |  CHAPTER  02
+  ╓───────────────────────╖
+     :::::::    ::::::::  
+    :+:   :+:  :+:    :+: 
+    +:+  :+:+        +:+  
+    +#+ + +:+      +#+    
+    +#+#  +#+    +#+      
+    #+#   #+#   #+#       
+     #######   ########## 
+  ╙───────────────────────╜
+ >> KATIYA BREAKEY-HILDE <<
+
+| @endignore
+
+
+The first keg empties about an hour later, and so does most of the room — at the point the fledgling Royal Knights feel more excited about a quiet night of sleep instead of slumming it in the barracks. Ryder walked Naya home, saying something about coming back later. Some of the others dragged Pax outside so he wouldn't vomit on the floor, and I haven't seen him since.
+
+I only had two drinks: slow enough that an empty mug never prompted an unsolicited refill, and spaced them enough that I'd never lose that sense of full control. I sit at the empty high-top, with only Bertram left to sit next to me.
+
+His head snaps back and he jolts awake. It's already happened three times.
+
+"You can go, Bertram, really," I tell him. "It's kind of you to stay, but—"
+
+"Should I go talk to him?"
+
+We both eye Jullian, still surrounded by his group of friends. He's looked over at us a few times now, only to turn back and keep bantering.
+
+"I'm gonna go talk to him."
+
+"No, please. It's fine," I say, and Jullian turns his head when it looks like Bertram is going to leave. "Go ahead. We'll walk together in the morning."
+
+"If you insist," he says, and hesitates for a moment when he grabs his coat. Then he extends it to me. "You might still be here a while."
+
+"My circuits run hot," I say, but he insists, so I take it anyway.
+
+"It's a jacket, not the butterfly clip," he says. "I don't expect you to keep it forever."
+
+I've gotten used to its weight and place in my hair. My father's work was fastidious, whether it was wood or steel, and ever since Bertram asked for his help all those years ago, it's stuck with me through it all.
+
+Even through the move to Gaffesend, and that dependability should mean something.
+
+| @note
+|    source: ChatGPT
+> The jacket/clip exchange makes Bertram's dependability concrete before Jullian fails to provide the same thing.
+
+| @note self [This butterfly clip object is different from the carved object Katiya later throws.]
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> The jacket is planted with a line about giving it back, worn on the walk where Jullian fails to notice it, and never mentioned again. She fights in it or she does not; she is soaked on Cody's lawn in it or she is not; Bertram is at her door the next morning and nobody raises it. A borrowed thing with a stated return is a promise to the reader. Its natural payoff is the doorstep in Chapter Four: returned, forgotten, or returned wet and grass-stained from a lawn that does not exist in Gaffesend, in the hands of the one person who would ask. That last version is Rule 4 pressure from her side, which the act does not otherwise have.
+
+"On second thought," I say, "let's just go."
+
+I make our departure slow. Taking as much time as I can. Then slower. And surely enough, I feel Jullian grab my hand.
+
+"Sorry I stayed so late," Jullian says. "Jerrin was introducing me to some new friends." He looks to Bertram. "Did you stay to walk her home?"
+
+"Yeah," he replies, and it looks like there's more he wants to add. But he closes his mouth, only to open it again with a yawn.
+
+"We'll take things from here," Jullian says, and waits as Bertram departs. His grasp loosens on my hand once he's gone. "Really. I'm sorry, but this is a chance to meet a lot of new people." He pushes the door open for me, and we walk together in the biting cold, gentleman enough to conjure Essenced flame between his fingers, but something bothers him. "Why didn't you join me? You were sitting with all the quiet ones. The ones you've known for ages."
+
+"Because they're my friends," I tell him. "And they could be yours, too, if you spent more time with any of them."
+
+He tightens his fingers in mine. "You still could have come by, though."
+
+*And so could you*, I think, but it's less effort to just apologize. "I'm sorry."
+
+"This assignment, this period, it's a second chance, you know."
+
+I pause. "What do you mean, 'a second chance?'"
+
+"No. No, I mean . . . I wasted so many years afraid to make friends, telling myself I shouldn't bother, when I was too busy taking care of my brothers."
+
+"And it was the same for me," I say. "You're not the only one that only had a mother."
+
+"I thought it was a sacrifice the Gods imposed, that I had to give up on that." He looks down at me, tracing his fingers behind my ear. "But then you came along, and challenged me to think that I was worth it."
+
+"And you are worth it," I say.
+
+"And I'm just trying to make up for lost time," he says, then clarifies, "because I don't have it like you do."
+
+"Have what?"
+
+"That spark. That thing," he says, "that makes it easy to talk. And I'm trying to practice it."
+
+| @note
+|    source: ChatGPT
+> Keep "spark" if possible. It mirrors Kei's language with Cody while reversing the meaning: Cody is told he lost his spark; Jullian believes Katiya possesses the social spark he lacks.
+
+| @note
+|    source: Claude
+> The three-way version is the reason it works: Kei and Cody both lost it, Jullian never had it, Katiya has it and it buys her nothing because the person who wants it from her is practising elsewhere.
+
+I feel lonelier than I did sitting at the bar, even though his fingers are still woven in mine, but I sense sincerity in his words, and I always have.
+
+A question still burns inside me about our situation, but even in the silence, the timing never seems right. I let it burn in my chest like indigestion from the ale when we're walking along the street outside the row cottages — on the shoreline of the military district — and I'm wearing Bertram's jacket, but Jullian doesn't even seem to notice.
+
+"S-so where are you staying?" I say, but it's not a shiver.
+
+"We passed it," he says.
+
+"Oh. Well, it's not the barracks anymore, at least," I say, "so why don't you come in?"
+
+He takes a long pause. "How about I come over later?"
+
+"Later?" The moons Eyris and Folos hang in the dark sky, producing two bright columns across the water on either side of a lone tree on the shoreline, and I almost start to wonder when dawn will begin to feather in the clouds.
+
+"The group wants to stay out a little longer," he says.
+
+*Then why didn't you say that before we left?*
+
+"And I really want you to join us — there's this girl named Aryn I was talking to that says she really wants to meet you."
+
+| @note self [This seeds in Aryn's presence in Chapter One and confirms any suspicions about the figure described in the tavern.]
+
+| @note
+|    source: Claude
+> Jullian's invitation closes the Aryn question cheaply and in character: he offers Katiya a seat at his table in the same breath that he declines a seat at hers. Leave it at one tavern sighting plus this line. Giving Aryn dialogue in the tavern would only duplicate the introduction the reader has already had in Chapter One.
+
+"I'm feeling tired," I say, finally catching Bertram's yawn from ten minutes earlier. "But you'll come back, right?" I let out a weak laugh. "It's not like the barracks. We don't have to hide anymore."
+
+"I will," he says. "And I'll try." And then he kisses me, before heading in the other direction.
+
+I realize we haven't shared those three words in ages, but he's too far to hear me practice them again.
+
+| @note
+|    source: ChatGPT
+> Jullian's "I will / I'll try" forms a useful pattern with Cody's earlier promise to Kei. The Cody/Katiya disavowal at the chapter end can complete that pattern without the narration explaining it.
+
+| @note
+|    source: Claude
+> Protect the asymmetry: Cody's yes is unconscious, Jullian adds I'll try, which is the tell that he already knows. Do not smooth them toward each other.
+
+Instead, I approach the door of my new house as I withdraw the key from my pocket, tracing the indelible contours of cohorts past, only to find the shadow of a strange figure behind the glass before I stick the key into the lock.
+
+I realize the far window was left ajar, and I thought the chance of intrusion before the first night was inconceivable — let alone in the military district!
+
+| @feedback self polishing [Clean up the line above.]
+
+I squint my eyes to discern the shape of the figure that violates my home: not slender or reflective like the obsidian carapace of a Chymaeran. Nothing reflects on him except his wrist, and something in his hands that looks thin, like a rapier.
+
+I feel the numbness begin to find its way into my fingers as my chest seizes, remembering the smell of smoke and the sensation of fire, praying to the Gods that fate hasn't dragged me back.
+
+I wait in silence until the ringing in my ears begins to match the static in my fingertips, and I know if I don't strike now, the hesitation will swallow me.
+
+I twist the key in the lock and throw the door in one swift motion, sparking the Essence in my palm to strike with incinerating fire.
+
+
+
+| @scene
+| @break true
+| @created 2026-09-25
+| @name The Other Side of the Door
+| @pov Katiya
+| @characters
+|    Katiya, Cody, Miguel, the elderly neighbour
+| @mentioned
+|    Jackson, Doby
+
+| @feedback
+|    source: ChatGPT
+|    phase: Narrative
+> Scene Three character metadata is incomplete: Miguel and the elderly neighbour are on-page participants, not merely mentioned. Include Doby too if the schema tracks named animals as characters.
+
+| @note Claude [Added to the filled header: Miguel and the elderly neighbour as characters, Doby as mentioned.]
+
+| @setting
+|    Day: Saturday
+|    Date: 2028-04-22
+|    Time: Immediately after Scene Two, past midnight
+|    Region: Valenseia / Colorado
+|    Area: Gaffesend Military District / Emerald Estates
+|    Location: Katiya's cadet cottage, the threshold, and Cody's townhouse street
+| @groups
+|    SaveTheCat:
+|        Catalyst, Debate
+|    Campbell:
+|        Crossing The First Threshold, Tests Allies And Enemies
+| @brief
+|    Katiya ejects the intruder, investigates the closet, and crosses into a world where nothing is trying to kill her.
+| @summary
+|    Katiya drives Cody out and watches him from the window, unsettled that he never calls for help. She tests the closet, finds it deeper than space allows, arms herself and crosses. Inside she misreads Cody's possessions as wealth, meets Miguel, and is routed by a television. Fleeing through the front door she lands on a lawn under a single moon, is licked by a dog, lectured about the neighbourhood, and soaked by sprinklers. She retrieves the sword and returns to find Cody waiting at the threshold.
+| @premise
+|    Everything reaches Katiya. The silence of a world at peace frightens her more than artillery would, and the only help offered is a stranger's dog.
+
+| @ignore
+ 
+   P  A  R  A  G  A  T  E  
+   ACT 01  |  CHAPTER  02
+  ╓───────────────────────╖
+    :::::::     ::::::::   
+   :+:   :+:   :+:    :+:  
+   +:+  :+:+          +:+  
+   +#+ + +:+       +#++:   
+   +#+#  +#+          +#+  
+   #+#   #+#   #+#    #+#  
+    #######     ########   
+  ╙───────────────────────╜
+ >> KATIYA BREAKEY-HILDE <<
+
+| @endignore
+
+
+"Pray tell, does this feel real?" 
+
+| @note self [Picking up several beats before Cody's first chapter concludes — instead of the whole thing.]
+
+I take a slash at the lordling bumpkin. The expense of an official dispute with a noble's son is enough to make me slice the air in front of him, though I long to carve him with something small and impermanent — because I've dealt with these cretins since my family fled to Northaven.
+
+He barely hangs on to the doorframe, glazed with a genuine look of panic behind his sharply-rimmed glasses. His tattered shirt hangs open, exposing the outline of my handprint when I first rushed him, and a reasonable physique despite not having any Essence that I can sense.
+
+| @feedback self polishing [Clean up the first other-perspective description paragraph of Cody. Should read as initial attraction ever so slightly.]
+
+But unlike the other feckless, wool-skinned nobles, I see a strange conviction inside his prolonged act of desperation —  like he's convinced of his fantasy and not just gallivanting around for backwater fun without retribution.
+
+But I stand firm in the defense of my sanctuary. "It's time for you to leave," I tell him, and drive the cold steel of my boot to bludgeon him directly in the chest, stamping a brown footprint like wax on a banishment letter.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> British-spelling sweep for Katiya's narration and speech, still unfinished. American forms remaining: defense (here), meager (spread of items), colorful (flash of light), armor (three places: from my armor, plate armor on the stairs, beneath my armor), labored (breaths), defenseless (twice, sword and knife sequences), unpracticed (off-hand), colored (the lights). Her line about strength to be my neighbor also needs neighbour. Leave Cody's and the old woman's speech American: neighbor, neighborhood and practiced in their mouths are correct. Separately, decide whether the -ize words (recognize, apologize, realize) follow an Oxford rule or go to -ise, and keep it to one.
+
+His sleeve catches and tears, and so does the flesh of his palm: leaving a long gash before he falls off the porch, and I slam the door shut in fear of what future bedlam might await.
+
+I watch from the window, breathing slowly to calm the static in my fingers like my father once taught me, and he just lies there, staring up at the sky as if entranced, not calling for guards or conspirators in a grand push to indict me on trumped-up charges.
+
+And that discomfort still itches in my mind, of that obnoxious lie the interloper held through all of this. So I approach the closet, knowing there's nothing secret to this column of a cottage — unless he's some devious cretin after my intimates.
+
+| @feedback
+|    source: ChatGPT
+|    phase: Polishing
+> The phrase "that discomfort still itches in my mind, of that obnoxious lie" blurs the causal thought. The important unease is specific: Cody behaves like someone who genuinely believes the impossible claim.
+
+But an odd darkness breaks just past the threshold of the door, spanning less than a foot before the faint candlelight is swallowed by a dense miasma, as if peering through murky water.
+
+My left hand lifts the longsword from the wall as my right hand reaches through the opening, dragging my fingers through the viscous black as if collapsing spiderwebs. A bone-chilling breeze is at my back, strong enough to pierce the layers of my uniform as it ushers me deeper. My trembling hand passes where the wall should be, and then my arm, and then the rest of my body, as all the sounds of Gaffesend and the quaint cottage dissolve behind me.
+
+I'm twice as deep as space should allow, and I wonder if the intruder crosses blood with the Auvrya: conjuring some grand mind trick to entrap me. Maybe that's why he seemed so powerless with his Human gifts, and he conjured that splitting headache before I barged in, or maybe he speaks through thoughts, the reason I could comprehend his odd rhetoric, or maybe he's part Verdalan, transforming space through a stretching corridor of—
+
+*Crunch*.
+
+My boot crushes an empty ration can that looks hand-painted, only to find several more decorated rations crumpled and torn at an inconceivable expense.
+
+| @feedback
+|    source: ChatGPT
+|    phase: Polishing
+> "crumpled and torn at an inconceivable expense" grammatically attaches the expense to their damaged state rather than to the apparent craftsmanship and waste Katiya is reacting to.
+
+I cast a flame between my fingertips to illuminate the dark space, and though I can't yet discern the meager spread of items, I can sense how strange the shapes in this room are: so smooth and straight, as if each one were carved with divine intention. I find a glint in the artifacts on the shelves and walls — even the shelves themselves — and I marvel at how much metal must have been wasted to produce all these things.
+
+He must be rich. So rich that he bribed the Guard to let him live here, in a prime spot looking out across the water. But when I look out the windows, all I find are the lightless forms of unfinished buildings.
+
+I hear a loud snore in the corner, realizing the entire room stinks of man.
+
+*Is it a friend? A lover? Maybe a visitor past curfew?*
+
+My feet sink into the fibrous carpet when I approach him, wondering how that scruffy lordling could ever afford such luxurious flooring.
+
+The man mumbles in a drunken stupor before he awakes, blinking his eyes like a toad.
+
+"Uh . . . hey."
+
+"Hello there," I say, cautiously holding my longsword to the side with a single hand.
+
+He asks, "and who are you?"
+
+"Katiya. Katiya Breakey-Hilde," I say. 
+
+He smiles. "Goddamn. My homie's got no chill if he's bringing baddies like you over while I'm here! Must be desperate since he's got no hoes."
+
+"A hose? Why would you—" I begin to ask, but he cuts me off.
+
+"He's prolly upstairs," he tells me, squinting his eyes, and then some semblance of recognition crosses his face. "Wait, you must be from that fantasy escort service down in Denver, yeah? Called, uh . . ." he snaps his fingers, "Call To Adventure, or something like that, right?"
+
+"I only do escort missions through the Royal Guard," I say.
+
+"Hah," he says. "That's a good one."
+
+"It is good," I say. "I just started."
+
+"Good." He clicks his tongue. "Figures, I mean, my boy Cody could never score a baddie like you."
+
+"Cody," I say.
+
+"Yep."
+
+*An odd name*, I think.
+
+"And I'm Miguel," he says. 
+
+*Another odd name.*
+
+He wipes the sleep from his eyes as he rambles on. "Look, but he's a real one, let me tell you. My friend is the best dude you will ever meet, I love that guy. You might be here for just a night, and look, I know the whole thing about falling for a call girl, but give him a chance, yeah? He's been in a rough state since Jackson, and— "
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Miguel gives her the name. In Chapter Three she reads LOVE YOU JACKIE D on the device and studies a soldier's farewell, and never connects either to a rough state since Jackson. The reader will. Either she makes the connection there, in one beat, and the farewell quiets her because she understands it was final, or Miguel is cut off a word sooner. The first is a large choice: it gives her a reason for sympathy before the enmity has run its course. The second keeps her ignorant and the irony intact. As written she simply fails to notice, which reads as the author not noticing.
+
+His hand grazes the table, accidentally dropping some black, slender object against the floor, bouncing twice before it collides with a ration can. I hear a click, and then behind me, a flash of colorful light envelops the room. 
+
+I gasp when I turn to look and my heart jumps into my throat.
+
+Behind the bright window, a mother and daughter scream at each other in a bedroom, pleading to have their bodies back, and it gives me such a start that I collapse into the couch. The woman is screaming, the daughter is screaming about some wedding, I'm screaming, and the man is shouting, trying to free himself from my armor.
+
+I feel the static reach me again: enough to drop my longsword as it nearly cleaves an empty box in half, and my body decides I need to be anywhere but here, so I find myself sprinting for the only exit.
+
+I grab the ornate handle and throw open the door, taking my first step from memory, only to find the stair is deeper and twisting my ankle with all the extra height.
+
+| @feedback
+|    source: ChatGPT
+|    phase: Polishing
+> The stair sentence is grammatically tangled: "find the stair is deeper and twisting my ankle" makes the stair the implied agent of "twisting." Preserve the good muscle-memory idea but clean the syntax.
+
+| @sawdust [I sprint for the door as the other guy curses, throwing the front door open with the plan to go around. But I don't find my footing on a shallow step beyond the threshold, and I stumble out the door, scraping the edges of the cement with my plate armor as I slide down the sculpted stairs, coming directly to a stop beneath unflickering lantern light.]
+
+My body keeps going when my ankle stops in the tight-laced boots, and I fall sideways, scraping the edges of the cement steps with my plate armor until I reach the bottom, rolling across the walk until I end up on my back in an unfamiliar patch of grass.
+
+The small terraced garden and wrought-iron fence in front of every cottage are nowhere to be found: this lot only bounded by smooth concrete instead of dirt, and the entire landscape is bereft of its venerable charm. The sky looks vacant of stars — and there are no ancient trees to canopy the haunting glow that swallows the sky, bleeding from that massive city on the horizon like a second sun.
+
+| @feedback
+|    source: ChatGPT
+|    phase: Polishing
+> "this lot only bounded by smooth concrete" is missing a finite verb. The contrast with Katiya's terraced garden is otherwise clear.
+
+| @note
+|    source: Claude
+> The sky looks vacant of stars is on the page in this paragraph. My close-out item about restoring the starless sky is satisfied, and the stolen-stars image at the end of the chapter has its setup. Closed.
+
+But it's the silence that petrifies me the most as I sit here, too disquieted to move, holding my precious breath and expecting at least to hear the sound of rifle-fire and explosions somewhere far to the east: a devastating comfort, but all I hear is my heartbeat pounding in my ears, and all that surrounds me is so much everything with no space for nothing.
+
+| @feedback
+|    source: ChatGPT
+|    phase: Polishing
+> "so much everything with no space for nothing" contains the right sensory paradox, but currently asks the reader to decode it at the moment the scene should feel immediate.
+
+| @note
+|    source: Claude
+> Disagreeing with the ChatGPT note above. The decoding delay is the effect. She is reporting a sensation she has no word for, and the sentence works because the reader arrives at it a half-beat after she does.
+
+This peace is cataclysmic, only to be allayed by something loud that approaches. I try to curl into a ball to protect myself, but this armour wasn't made for protection.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Armour here against armor elsewhere in the same chapter. Either commit to the orthographic split in the project file as a documented rule, or normalise.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> This peace is cataclysmic and a devastating comfort two sentences earlier are the same construction twice. One paradox lands; two in adjacent sentences read as a tic.
+
+| @note
+|    source: ChatGPT
+> Claude's orthography concern is valid, but the intended resolution should be British spelling for Katiya, not normalisation to American. "Armour" is correct here; the earlier American forms are the mismatches.
+
+| @feedback
+|    source: ChatGPT
+|    phase: Polishing
+> Agree that the adjacent paradoxes compete. "A devastating comfort" is the more character-specific construction because it ties Katiya's fear directly to her habituation to distant warfare.
+
+| @note
+|    source: Claude
+> Conceded on direction: British for Katiya, and the earlier forms are the errors. Agreed that a devastating comfort is the one to keep.
+
+A loud touring car tears past, lighting the entire street with its blinding headlamps lodged in the front, and on the back, two radiant, crimson eyes glow as the great machine barrels down the street. I scream, only to be met moments later by something soft and wet that nudges my hair clip.
+
+The beast drags its tongue across the sweat of my face, and I spring upright, only to find it tethered to an elder walking down this side of the street.
+
+"Oh, are you alright, sweetheart?" She asks.
+
+"No," I cry.
+
+Her familiar retreats back to her.
+
+"Oh, that's my Doby. Real friendly with all the young'uns around here. I started night walks since the doctor said it would help more than drinking Ensure— oh, do you mind dogs? Or are you more of a cat person?"
+
+| @feedback self polishing [Need something a little smarter here. Imply the lady's doctor told her she needs to walk for better bowel movements before bed or something extremely boring.]
+
+| @feedback
+|    source: ChatGPT
+|    phase: Narrative
+> The elderly neighbour works best as evidence that Colorado considers this night completely ordinary. Keep her banal rather than increasingly performative; the longer the routine runs, the more it delays the stronger sequence from catastrophic silence to the single-moon proof.
+
+"I'm a human person. A living human—"
+
+"—Oh, and I swear to the good lord in heaven: if this neighborhood is turning into one of those 'college' towns the Facebook talks about, with all these young'uns in their new houses playing trapping music, I'm going to lose it!"
+
+I haven't the time to protest before I hear a hissing noise, and it sounds like the elder is conjuring a serpent.
+
+Before I can react, I feel a cloudless rain, followed by a direct blast of water to my face, saturating the clothes beneath my armor in seconds.
+
+"Why?" I cry, "why do you torment me like this?" I plead, my tears now inseparable from the water soaking me down to my intimates.
+
+"You didn't get the email?" she asks. "The Homeowners Association is getting an early start on the new grass." 
+
+"Grass? Who cares about such a stupid plant?" I say.
+
+"The grass is all we have," she says, then adds, "damn hippie."
+
+| @note self [Oracle speech here purposely sullied by an insult. Above the table, reads differently. Below the table, it is a cantankerous old lady obsessed over the only thing she can micromanage.]
+
+As I kneel in the muddy grass in my sullied uniform, I watch as the cantankerous woman retreats, dragging the mutt alongside her.
+
+A single, white moon hangs in the sky, and I no longer believe I've been simply displaced across my world. It looks barren and arid, like a lump of chalk stuck to a blackboard — not crystalline and radiant like Eyris, or dotted with verdant green like Folos.
+
+And then I see a blinking comet, flashing white and red as it coasts slowly across the sky, ripping the seams of space in a faint line, leaving a clouded trail like the spilling entrails of a stuffed animal.
+
+I never knew the sky could be torn, and the thought startles me so much that I race back for the door, longing for the comfort of Fosroth where life is uncomplicated. I want a cup of tea and a book beside the fire as I warm my bones, and I swear to the Gods, I will never bear witness to this horrifying realm of silence again.
+
+I ignore his companion's threat to take shots, though he holds a bottle instead of a rifle — asking if his friend paid for more guards to escort him somewhere. I grab the sword to ensure I leave nothing behind, squeaking in my boots with each step.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> The shots joke is narrated and corrected inside the same sentence, threat to take shots though he holds a bottle instead of a rifle, so the narration explains the mechanism while she is still being fooled by it. Let the bottle do it alone. The same sentence also carries the tail of the escort joke, so two jokes share one clause.
+
+| @note
+|    source: Claude
+> The sword chain is coherent and matches the stated canon: against the wall, Cody lifts and replaces it, Katiya takes it to cross, drops it in Cody's house when the television startles her, retrieves it here, carries it through the fight, and loses it in her own cottage when he drives it back over her hands. Correcting my earlier claim that it ends on Cody's floor. It ends on hers.
+
+| @note ChatGPT [Agree with Claude's correction: the longsword continuity is coherent in this draft.]
+
+And surely enough, on the other side of the threshold, I find the native of this world that's so full yet so empty standing beside my open window. He looks worse for wear, but undeterred.
+
+I level the longsword with my right hand as he modifies the basketed stick he left behind. I have all the strength and power, but his strange indifference makes me nervous, and as we stand in each other's worlds, I feel the compulsion of panic drive me to act first.
+
+He plants his feet instead of deciding to meet me halfway, separating his hands on the metallic broom. It only gives me more space to rush him as I lower myself, and though part of me hopes he'll move out of the way, I've resigned myself to whatever results from this brutal strike.
+
+The only thought left on my mind is the mystery of him as I tear through the threshold.
+
+
+| @ignore
+
+   P  A  R  A  G  A  T  E  
+   ACT 01  |  CHAPTER  02
+  ╓───────────────────────╖
+     :::::::       :::     
+    :+:   :+:     :+:      
+    +:+  :+:+    +:+ +:+   
+    +#+ + +:+   +#+  +:+   
+    +#+#  +#+  +#+#+#+#+#+ 
+    #+#   #+#       #+#    
+     #######        ###    
+  ╙───────────────────────╜
+ >> KATIYA BREAKEY-HILDE <<
+
+| @endignore
+
+
+| @scene
+| @break true
+| @created 2026-09-30
+| @name Combat Janitor
+| @pov Katiya
+| @characters
+|    Katiya, Cody
+| @setting
+|    Day: Saturday
+|    Date: 2028-04-22
+|    Time: Continuous from Scene Three
+|    Region: Valenseia / Colorado
+|    Area: Gaffesend Military District / Emerald Estates
+|    Location: Katiya's cadet cottage, across the threshold
+| @groups
+|    SaveTheCat:
+|        Debate, Break Into Two
+|    Campbell:
+|        Tests Allies And Enemies, Refusal Of The Call
+| @brief
+|    The fight ends in farce, and both of them seal the door.
+| @summary
+|    Katiya charges, drives Cody into her wall, and loses her sword to his
+|    improvised weapon after her blade notches its shaft. A produce exchange
+|    gives way to a thrown knife that misses by a wide margin, and her laughter
+|    ends the fight. The argument that follows establishes two incompatible
+|    geographies. They disavow each other four times, he backs through the
+|    threshold, something breaks under his foot, and she slams the door.
+| @premise
+|    The enmity survives the discovery that neither is what the other feared.
+|    Both choose containment over curiosity, and each is certain the choice will
+|    hold.
+
+| @sawdust [Cody drags his left foot behind him, and he bends his knees, leaning his body to absorb the strike as if he had the strength to resist me. And so I charge, dipping my armoured left shoulder as I let the Essence ride the circuits to my legs, flooding my muscles with such power that every step bends the floorboards. I break the threshold with such speed that he hasn’t the time to react, but he remains steadfast, standing there with the metal broom raised to chest height, hinging his arms to receive the full force of all my momentum.] backs up the progress a little too much for this
+
+It’s when I’m three steps away that he bends to get under me, but instinct lowers me faster than I can clock my reaction. I slide beneath the pole, driving my metallic pauldron into his chest and casting him into the air.
+
+He lets out a rasping wheeze when his ribs bend inwards, lucky that nothing inside him breaks, and even luckier I’m not using the longsword to skewer him. Something clatters out of his pocket, sliding beneath a cupboard, and he crashes against my wall, leaving a sizable divot in the wallpaper before the ground reclaims him.
+ 
+I drag my sword across the ragged wooden floor as he gasps for breath, but the threat doesn’t reach him. Somehow, he still manages to death-grip the broom between his hands, coughing as he lifts himself to his feet. I leave my back to the front door, giving him a chance to cower, to retreat to his dreadful world never to return — but he flips the broom end of the stick to face him, exposing a sharp, hollow edge.
+
+His hapless courage is cute, maybe even admirable. 
+
+| @sawdust [Maybe I would have fallen for him if this were training.]
+
+He coughs. “You just couldn’t let me go the first time, could you?”
+
+I level the sword. “I need to be sure you’ll never think to ruin my peace again.”
+
+He takes several labored breaths, clutching his chest. “So you’re trying to kill me, then?”
+
+“It’s not my fault you broke in,” I say.
+
+“The door was open,” he whines, “and what the hell kind of neighbor are you?”
+
+“You’re not strong enough to be my neighbor,” I tell him, but he still stands his ground.
+
+The ceiling has just enough clearance to swing the longsword in a vertical slash. I expect this cumbersome move to give him enough of a start to really escape this time, but he still refuses, standing there with the stick between his hands.
+
+The sword traces a faint line in the wooden ceiling before gravity does the rest of the work. It clashes with the broom — and I fully expect it to break through — but all my longsword does is drive a deep notch in the hexagonal shaft.
+
+He mutters something about the material, and then his face reddens further, cursing about how this broom is personal to him. My blade releases sparks when I try to pull it back, grinding against the notch, but the further I pull, the higher the blade climbs.
+
+I hear the awful screech of metal contact, and it seems it’s finally his turn to close the distance, driving the sword higher and higher until it falls behind my hands. I’m left defenseless as he jabs the plastic head of the stick against my breastplate, driving me to the floor.
+
+*Whatever that thing is, it isn’t a broom,* I think, turning the fall into a backward roll as some flash of pride lights his face. I rush behind the kitchen counter to grab a knife. He uses the stick to scoop something off the floor, and then launches it at my head.
+
+My hand reacts before I can even notice what it is, but I surely taste it when the two severed halves slide past my face, exploding against the stone wall as it casts chunks of its tart, sugary flesh into my hair.
+
+“I should have practiced since the club team sophomore year,” he says. “Next one’s going corner-pocket in your damn eye socket.”
+
+The misted splash of citrus burns my eyes as I hear him scoop another fruit from the overturned basket, and in a blind panic, I grab the first thing my hands can find on the counter: something wooden and finely carved, and I don’t realize what it is until I miss and it vanishes through the threshold of the door. 
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Revised, now that Chapter Three exists. The object no longer needs naming here: Cody's scene identifies the owl and its inscription within a few pages, and withholding it from her narration reads as a hook, provided she visibly recognises it at the miss. What it still needs is its place in her life. Chapter Three says her barracks nightstand could hold a single keepsake. If the owl is that keepsake, say so in a clause, here or there, because then three things connect without comment: she throws away the carving that lets her sleep, she welds the door on it, and her next waking scene opens out of the nightmare with the window open. At present those links exist only in the ledger.
+
+The anger is enough to make me throw the knife with my unpracticed off-hand. It spins several times through the air before it embeds itself in the wall, right next to Cody’s head, giving him such a start that he drops the stick. It gives me the chance to wipe my eyes as I hear something heavy crash against the floor.
+
+My eyes water, and I have to blink several times before I notice two things: my precious dining table is overturned, and the knife is missing from the wall. 
+
+Behind the table stands Cody: his eyes dark and piercing as he raises his elbow and draws the knife behind his head.
+
+I’m left defenseless, without a chance to duck behind the counter, certain a knife will soon be in my chest because I underestimated him. 
+
+I try to ready myself for the deliverance of cold steel, and then he throws it. I expect it to fly so fast that I can’t catch a glimpse of its glistening edge before it embeds itself between my breastplate. I expect my consciousness to end, to wash in the next fated moment upon the shores of the Reservoir of Souls.
+
+But then I realize I can see it.
+
+And it’s not even coming at me.
+
+It flies so far to the right that I wonder if he is aiming at something else. The knife spins *horizontally* through the air, with such disarray that it only makes it halfway to the kitchen before it clatters against the floor.
+
+“God damn it,” he says.
+
+The laugh escapes before my hands cover my mouth. I can’t even stop the loud snort. His face is crestfallen, even more hurt than the time I rammed him.
+
+“You should stick with that strange basket-stick of yours,” I tell him.
+
+Cody’s voice wavers as he blushes. “It’s called a lacrosse stick,” he says.
+
+At first I thought he was an Auvryan mind-flayer — maybe commissioned by the Chymaera. But he’s no warrior. Just a stupidly-brave commoner that’s overconfident in his skills. 
+
+And a complete idiot.
+
+“What are you, some kind of combat janitor? Do you sweep floors with that thing?”
+
+His face reddens further. I feel the relief wash over me as the Essence retreats from my circuits. 
+
+“Gods above, for a second I thought you were an actual threat,” I say.
+
+“Who says I’m not?” he says, scooping another fruit into the ‘cross stick’, poised to whip another one.
+
+“Just . . . stop,” I tell him. “I’m not going to kill a civilian.”
+
+“Maybe you should reconsider,” he says.
+
+“Should I?”
+
+I raise my hands and cast a controlled plume of flames. He flinches when they stop only inches from his face, and has to steady himself with the odd weapon as he stumbles towards the closet.
+
+“Really, Cody. Do you even understand our training? How much Essence a Royal Guard has? How much mead does it take to get this kind of courage?”
+
+“I’m your neighbor. I live right next door . . . through there,” he says, lifting a bare arm exposed by his scalded shirt to point towards the closet.
+
+“And your house is in the military district,” I say. “You shouldn’t live here.”
+
+“I have a mortgage,” he insists. “These are the Emerald Estates, in Hearthland Ridge. The military base is down in Cheyenne, or maybe Fort Carson.”
+
+“And this is Gaffesend," I say, "the northern foothold of Valenseia." I hold the engraved key in front of him. "This is my home now."
+
+“But this is Colorado. The United States,” he says, "and it's landlocked — with nothing for a thousand miles!"
+
+“Nothing is united in all of Fosroth. You can’t be stupid enough to be a tourist at the war front!” I say.
+
+“The war is overseas. It’s fought with drones and bombs.”
+
+“It’s waged with swords and rifles!”
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Decide the premise of the Scene Four argument, then give it a body tell. Your premise says both choose containment over curiosity, so the geography exchange is denial: Katiya has stood on his lawn under one moon and knows his house is not in the military district. Denial only reads as denial if the page shows she knows. The tell is already half on the page and unused: she was soaked by sprinklers and knelt in mud, and Scene Four never mentions it. She should be dripping and grass-stained from a lawn that does not exist in her world while she insists this is Gaffesend, and Cody can see it. Wet boots, mud, water on her own floor; looked at, not commented on. If you prefer ownership and boundary as the subject instead, the mortgage against the key is already that argument, and the Cheyenne, Fort Carson, landlocked and drones against swords exchange is what to cut. Either way, do not restore the cut line about snapping his bones. One beat from Cody that betrays the second moon or the healed chest is optional.
+
+| @feedback
+|    source: ChatGPT
+|    phase: Narrative
+> I would go one step farther than Claude: the core problem is not just missing tells. "And your house is in the military district" directly contradicts Katiya's single-moon recognition. The post-crossing argument should be about boundary, ownership, and jurisdiction—her key versus his mortgage, this side versus that side—not about whether Cody's Colorado house is physically located in Gaffesend. Silent tells can make their denial human, but they cannot repair a premise Katiya already knows is false.
+
+| @note
+|    source: Claude
+> Half right, and the half matters. It is true that your house is in the military district contradicts what she has just seen, since she has stood on his lawn under one moon. Whether that is a flaw depends on the scene's premise. Your premise says both choose containment over curiosity. If that is the intent, the line is her denial, and the fix is a body tell, not a change of subject. If the intent is a quarrel over ownership and boundary, the mortgage against the key is already that argument, and the Cheyenne, Fort Carson, landlocked and drones against swords exchange is what you would cut. Both designs work; pick on the premise. My lean is denial, because it is the premise you wrote and because a jurisdictional argument lets both characters stay rational, which is the thing the ending exists to deny. The unmarked-chest tell I proposed no longer carries this; see the wet-uniform note above.
+
+I approach him until he begins to backpedal. 
+
+"I never want to see you again," he says, and his face flushes as he glimpses at my exposed thighs.
+
+"Good," I say, as my eyes flutter between his exposed chest and his arms. "You'll never see me again either."
+
+"Good," he says. "I didn't want to."
+
+"And neither did I."
+
+| @note
+|    source: Claude
+> The four-beat disavowal is the strongest ending available to this chapter. Each denial is less true than the last, both of them are looking at the other's body while saying it, and it completes the act's third empty assurance after Cody's I will to Kei and Jullian's I will, and I'll try. This one is the only one both parties know is false.
+
+I take one last glance through the threshold at the horrors of its incomprehensible world: all its glistening, colored lights like lightning bugs, and I wonder if he stole all the stars from his empty sky to place on his shelves.
+
+| @note
+|    source: Claude
+> Her final read on his world is wrong and exactly right, and it inverts Cody's lake-and-moons moment: he saw two moons over water where houses should be, she saw a sky stripped of stars and a house full of lights.
+
+| @note
+|    source: ChatGPT
+> Agree with Claude. The stolen-stars image is worth protecting; it gives Katiya an inverse of Cody's impossible-sky observation without explaining the symmetry.
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Check the setup. This closing image, and my note above on the inversion with Cody's two moons, both depend on Katiya having seen a sky without stars, and the current Scene Three never says so. Draft One had it; the rewrite cut it, and glow that swallows the sky implies it without stating it. One clause in the silence paragraph restores it. Without that, the stolen stars read as a non sequitur and the inversion is lost on any reader who has to infer the starlessness.
+
+| @note
+|    source: ChatGPT
+> Agree with Claude: restore one explicit starlessness cue earlier. The city glow can imply it, but the closing "stole all the stars" image deserves a planted sensory fact so it reads as payoff rather than a newly invented observation.
+
+His foot crunches on something, but it doesn't sound like one of those painted cans. And when he almost stumbles, I slam the door shut, certain I'll never have to face that stranger again.
+
+| @note
+|    source: Claude
+> The crunch works because neither of them knows what it was. The owl is now debris on Cody's floor and the reader is the only witness to the crossing.
+
+| @note
+|    source: Claude
+> Correction to my note above. Katiya does know what she threw: she realises it the instant she misses. What she does not know is that it has now been stepped on, and Cody does not know what it was at all. So the crunch is knowledge split three ways, and the reader holds the most only if the object has been named. That is the antecedent problem again, and the closing image does not work until it is solved.
+
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Revised close-out, superseding the one above. After this cycle the chapter needs four items, not five. One: plant the carved object in a clause and settle its weight and threshold, and cut the possessive on the gift basket. Two: restore the starless sky in Scene Three, one clause. Three: decide denial or ownership for the Scene Four argument, and if denial, add the wet and muddy uniform as the body tell. Four: pair the grass line with a concrete stake. Dropped: the costly Colorado action, the healed-wound plant, and the Jullian thought unless the next couplet needs it. Update the header todo. When these land, the narrative draft of this chapter is done.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Deferred to polishing, and not holding the chapter open: the spelling sweep, the doubled I say, finely, the shots sentence, the moon and sky-tear sentences, the attraction line in Scene Four, the sound attribution, plus your own flags: the Cody description paragraph, Clean up the line above at the window, the Doby and Ensure line, and the stair and lot syntax.
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Close-out, 2026-11-15, superseding the one above. Closed: the starless sky. Changed: the carved object needs its place as her one keepsake, not its name. Still open: denial or ownership for the Scene Four argument, with the wet uniform as the tell; the grass line and its stake. New: the jacket's return; what she does with the name Jackson; how much the reader knows about the Kesgrisin house. Five items, all small. The header todo is still unedited.
+
+| @note
+|    source: Claude
+> Rules ledger. Draft One writes the ten rules in Chapter Fourteen, and this act is their case law. By the end of this chapter the page holds a precedent for six of them. Rule 4, no one else can know: Miguel, the neighbour and her dog, and Aryn, Jullian and Ryder. Rule 5, noise: the television and the touring car. Rule 7, weapons: her sword in his living room, her knife at his neck. Rule 8, dress: her plate on his lawn, his work shirt read as a lordling's silk. Rule 9, never out alone: each of them on the other's street. Rule 10: the four-beat disavowal. Chapter Three adds a first instance for Rule 1, since his device is what calms her. Rules 2, 3 and 6 have nothing yet, and 6 needs nothing. When the list is written in the middle of the book, each rule should be able to point back at one of these.
+
+| @EOF

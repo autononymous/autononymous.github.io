@@ -308,6 +308,66 @@ span.MessageTo {
     word-wrap: break-word;
     line-height: 1.1em;
 }
+.MessageMeta {
+    display: inline-block;
+    font-size: 0.65em;
+    font-style: italic;
+    opacity: 0.8;
+    margin-bottom: 0.25em;
+}
+
+/* ProseMark narrative blocks. These preserve the reader's special-content
+   treatment while keeping artifacts distinct from authorial annotations. */
+p.ArtifactDocument,
+p.ArtifactInscription,
+p.ProseMarkDisplay,
+p.ProseMarkTranscript {
+    margin: 1.5rem auto;
+    padding: 1.25rem 1.5rem;
+    max-width: 90%;
+    text-align: left;
+    text-indent: 0;
+    border: 1px solid color-mix(in srgb, var(--TextColor) 45%, transparent);
+    border-radius: 3px;
+    background: color-mix(in srgb, var(--BackgroundColor) 78%, var(--TextColor));
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22);
+}
+p.ArtifactDocument {
+    font-family: "Cormorant Infant", serif;
+}
+p.ArtifactInscription {
+    font-family: "Cormorant Unicase", serif;
+    text-align: center;
+    letter-spacing: 0.08em;
+}
+p.ArtifactKatiya,
+p.ArtifactCody,
+p.ArtifactJade,
+p.ArtifactTitus {
+    font-family: "Caveat", cursive;
+    font-size: 1.15em;
+}
+.ArtifactHeader {
+    margin-bottom: 0.8rem;
+    padding-bottom: 0.45rem;
+    border-bottom: 1px solid color-mix(in srgb, var(--TextColor) 30%, transparent);
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 0.8em;
+    letter-spacing: 0.04em;
+    opacity: 0.8;
+}
+p.ProseMarkEpigraph {
+    margin: 2rem auto;
+    max-width: 80%;
+    text-align: center;
+    font-style: italic;
+}
+p.ProseMarkVerse {
+    margin: 1.5rem auto;
+    max-width: 80%;
+    white-space: normal;
+    text-align: center;
+}
 .Emphasis {
     font-style: italic;
 }

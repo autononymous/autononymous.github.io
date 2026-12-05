@@ -1,0 +1,1049 @@
+| @prosemark 0.1
+| @strict true
+| @project Knightfall & Daybreak
+
+| @chapter
+| @break true
+| @name Sealed Doors
+| @brief
+|    The morning after. Her door is sealed and his is still undecided, each of them keeps the object the other lost, and Cody's ordinary world closes back around him with a deadline: winter.
+| @purpose
+|    Begin the scene-by-scene Cody–Katiya alternation. Enact both halves of the Refusal of the Call. Establish Cody's working world, its baseline before Reed, and its winter deadline. Seed the latent grievances (Jackson's war, her father's calm) that will fuel the enmity. Katiya's working world and her winter move to Chapter Four.
+| @blurb unset
+| @groups
+|    arc: refusal
+|    relationship: cody-katiya
+| @todo
+|    Drafted (first pass, revision pending): C04, K04, C05.
+|    Chapter Four, plan, not page. K05: Katiya's first day; nightmare cold open with a wake-up anchor in her own terms (the watch bell, the lake, Bertram at the door); the quest board; the crossing-season scouting call; panic; Bertram covers. Her winter lands here.
+|    C06: Cody follow-up. Reed's arrival at the next stand-up. Decide first whether the parents' Monday drill visit, promised in C04, happens before it (see continuity).
+|    K06 at least: Jullian does not come, Erik does, or another Katiya scene.
+|    Owed on the page by C06 or C07: Cody's answer to crowbar or stronger seal. The old Chapter 12 act turn needs a physical barrier, an alarm or its replacement.
+|    Owed somewhere before Reed's first scene ends: the connected-hire detail that starts Cody's contempt. C05 seeds it with No; it does not yet deliver it.
+| @continuity
+|    C04 runs Saturday 2028-04-22, late morning to about 19:30. K04 steps back to just after the slam, past midnight into Saturday 2028-04-22. C05 is Monday 2028-04-24, mid-afternoon (to confirm; the page does not yet name the day).
+|    Katiya's side carries no weekdays while the two are apart. Her scenes are anchored by watch, bell, lake and event. Keep this ledger of true dates on Cody's calendar so the threads can be synchronised at re-contact: K04 = Saturday 2028-04-22, small hours. K05 = Saturday 2028-04-22, morning.
+|    C04 promises the parents come over Monday to drill holes for the shelves. If C05 is Monday, that visit falls on Monday evening, between C05 and Reed's arrival. Put it on the page, move it to another day in C04's text, or let it happen offstage and show only its result.
+|    End-state objects after C04: owl repaired with visible seams on Cody's counter; iPod under Katiya's cupboard, known by Cody to be beyond the door; lacrosse stick notched and slightly bent; raffle shirt ruined; senior project still in the Pelican case.
+|    End-state objects after K04: Katiya's knob fused into the deadbolt by accident; bookcase planted against the door; iPod and earbuds on her nightstand; Cody's ornate handle intact on his side.
+|    After C05: contract lost; effects in Q4, which Cody hears as winter; a new hire joins the next day without an opening.
+|    Literacy: both characters read the other's script (owl base in C04, iPod back in K04).
+
+| @note
+|    source: ChatGPT
+> Structural handoff to K04: the next scene returns from Saturday evening to Friday immediately after the slam. A clear opening time cue and new consequences rather than replayed confrontation will make this a purposeful small overlap, not a return to the old draft's extended rewind.
+
+| @note
+|    source: Claude
+> Chapter and scene names are working placeholders. Replace freely. Punch List is taken from Mom's line and from the punch-list line in Chapter One. Inventory, for K04, and Redlines, for C05, are the same kind of placeholder.
+
+| @note
+|    source: Claude
+> This pass, 2026-10-25. Your file came in with C04 unchanged and K04 changed in two places (my father, and the new last clause). So the C04 and K04 notes below are carried from the last pass, updated where your changes resolved them. C05 is annotated for the first time. Chapter pacing is at the end of the file.
+
+| @note
+|    source: Claude
+> This pass, 2026-11-15: all four chapters read in order against Draft One. Draft phase: narrative draft. C05 has a new ending on Geoffrey Broderick, which resolves two of my narrative comments at the end of this file; they are marked there. The header todo is partly stale: Chapter Four is drafted, the connected-hire detail is delivered, and C06 answers neither the crowbar question nor the parents' Monday visit, so both carry to C07. New comments below are few and mostly concern how this chapter hands off to its neighbours.
+
+| @scene
+| @name Punch List
+| @created 2026-10-13
+| @pov Cody
+| @characters
+|    Cody, Kimberly (by phone)
+| @mentioned
+|    Miguel, Kei, Alan
+| @setting
+|    Day: Saturday
+|    Date: 2028-04-22
+|    Time: Late morning to about 19:30
+|    Region: Colorado
+|    Area: Emerald Estates
+|    Location: Cody’s townhouse
+| @groups
+|    SaveTheCat:
+|        Debate
+|    Campbell:
+|        Refusal Of The Call
+| @brief
+|    Cody wakes to the evidence, finds the far door welded shut, repairs the carving he broke, lies about the handle, and leaves weighing whether to break in or seal himself off.
+| @summary
+|    Cody wakes slumped against the closet door, missing the iPod he always carries. Miguel's clean-up leaves only the ruined shirt, his healed skin and the notched stick to account for the night. Unarmed, he opens the closet and finds the far door's knob melted into the deadbolt and something heavy bracing it from the other side. At his feet are the broken pieces of a carved owl, inscribed to a sleepless child. He spends the day repairing it with his father's tools and the tools from his senior project's case, leaving the project itself untouched. He answers Miguel without answering his question, tells his mother the strange handle came from Home Depot, and leaves for his parents' house. Every search for the iPod has led back to the sealed door, and he weighs prying it open against walling himself off for good.
+| @premise
+|    Shut out at a sealed door, Cody gives a full day of care to a stranger's broken keepsake, using the tools from his own abandoned project. He can spend that attention only where nothing is asked of him in return, and he covers the impossible with an ordinary lie.
+
+| @note
+|    source: Claude
+> Status, carried from the last pass. The scene ends on a decision Cody defers: crowbar or a stronger seal. The choice is posed here and must be answered on the page by C06 or C07. Narrative items still open: the owl's break sequence (ChatGPT, below), what he sends Kei, the motive for leaving the stick, and one concrete difficulty to account for the lost day.
+
+| @ignore
+
+   P  A  R  A  G  A  T  E  
+   ACT 01  |  CHAPTER  03
+  ╓───────────────────────╖
+      :::::::      :::    
+     :+:   :+:   :+:+:    
+     +:+  :+:+     +:+    
+     +#+ + +:+     +#+    
+     +#+#  +#+     +#+    
+     #+#   #+#     #+#    
+      #######    #######  
+  ╙───────────────────────╜
+     >> CODY DUNSMORE <<
+
+| @endignore
+
+I wake up late Saturday morning with a splitting headache and sore muscles, surely indebted to yesterday for the happiness I stole.
+
+| @note
+|    source: Claude
+> Stole against indebted turns the hangover into guilt: the skipped dinner, Miguel's stolen thirty-rack. Keep it if that is the intent.
+
+Drool sticks my cheek to the closet door. My neck is twisted, and I find my shirt is missing — only covered by a sticky note on my chest that reads DRINK WATER.
+
+| @feedback
+|    source: ChatGPT
+|    phase: Polishing
+> The missing shirt cannot itself be covered by the sticky note: the note covers Cody's bare chest. Clarify the referent without disturbing the dry, physical comedy of waking against the door.
+
+| @note Claude [Agree with ChatGPT.]
+
+My feet are flat against the floor and my shoes are still on, bent as if I wedged myself in such a way that I could barricade the door all night, and with all the missing time I check my pockets for the three thick rectangles I take everywhere — wallet, phone, and the iPod Classic — and come up with nothing, though it's one of them that bothers me the most.
+
+| @note
+|    source: Claude
+> The body barricading the door before the mind decides is the recognition lock carried physically. It is the strongest image in the scene. Protect it from later compression. K04 mirrors it: Katiya's hand fuses her knob before she decides to seal. Both doors are sealed by the body first.
+
+There's not much to search, but I'd tear the house apart if Miguel didn't leave it so damn clean: the pillows are back on the futon, the blanket is folded, and all the beer cans vanished from the floor, leaving nothing more than the pallid walls of my undecorated home. On the marble counter, two glass cups were filled with ice water hours ago: the condensate leaving a wet puddle beneath the heel of the glass.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Chapter One, Scene One has a granite counter, where Cody nearly hits his head. This scene says marble four times. Pick one and sweep both files.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Two glass cups: a reader may wonder whose the second one is. If both are Miguel leaving water for Cody, a half-clause settles it. If the ambiguity is wanted, leave it.
+
+And to the side I find my wallet and phone, along with a bundle of scorched, tattered fabric with a familiar pattern — and it's only when I see the frayed Navidson-Monroe logo that it all comes back to me.
+
+I frantically rub at my chest to search for the sensitive edges of that scalding burn, and look down at my hand for any evidence of the bloody gash, but I can't find a hint of any pain or any scar.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Cody watched Aryn heal both wounds, and it all comes back to him one line earlier. Frantically, and finding no scar, still play as discovery. Make it a reflex he has to override, or a stated gap in memory, not a surprise.
+
+I mean, my body aches, but that's probably because I go to the gym only to *lift* twice a week, and Miguel had me chasing bad throws like I'm in prime shape — like I don't sit in a box for eight hours a day.
+
+| @note
+|    source: Claude
+> This works as dramatic irony. Cody blames the gym, and the reader knows Katiya drove her pauldron into his ribs and put him into a wall. The mouth refuses the impossible while the body keeps the record. Keep it.
+
+I lift my lacrosse stick from the floor to find it still has the same severe notch bludgeoned into it: the witness marks all pointed away like something sharp and heavy nearly sliced it in half.
+
+I slowly turn to face the closet door, still adorned with that strange handle, and my hand tenses around the lacrosse stick, feeling the slight bend at the middle, and decide to lean it against the wall.
+
+| @feedback
+|    source: ChatGPT
+|    phase: Narrative
+> This is his first consequential voluntary approach to the passage after Katiya attacked him. Setting the stick down could mean he expects the passage to be closed, wants to avoid provoking her, or decides curiosity is worth the risk. Choose the operative motive and make it legible in one concrete hesitation or calculation; deleting after much debate alone would not fully earn the choice.
+
+| @note
+|    source: Claude
+> Agree with ChatGPT, now that after much debate is gone. As written, the sentence runs straight from the bend in the shaft to setting the stick down, and a reader cannot tell which motive moved him. The bend may already be the reason: the stick failed against her sword once. If so, one clause linking the bend to the decision makes it legible.
+
+The door rattles a little against the jamb, and when I start to turn the handle, it all goes silent.
+
+I peek inside.
+
+The space is dark like any closet should be, and for a moment I breathe easy — until I find something glimmers on the floor — catching the faintest amber light of a low, narrow slit at the opposite wall.
+
+I turn on my phone's flashlight, finding the far wall textured differently from all the pallid plaster, and I realize it's a thick wooden door: hard to tell when the melted knob spills down the wood like a Salvador Dali painting.
+
+The brassy metal is cool to the touch. The handle's remains refuse to twist, and when I jolt the door for as much throw as the welded deadbolt will give me, I feel something incredibly heavy buttress the door on the other side.
+
+| @feedback
+|    source: ChatGPT
+|    phase: Polishing
+> Mechanical blocking: a fused handle/deadbolt can limit movement before a bookcase brace comes into play. Distinguish observable door travel and resistance from Cody's inference about the heavy object. K04 can later reveal the exact hardware and barricade without Cody diagnosing what he cannot see.
+
+| @note
+|    source: Claude
+> Agree with ChatGPT. K04 pays this off: the knob fused into the bolt, the bookcase planted against the door. Keep Cody's side to what he can feel. Also check the geometry. In K04 the knob melts on Katiya's side under her hand. For Cody to see a melted knob spilling down the wood on his side, the heat has to travel through the spindle to the other knob. That is plausible, but K04 should say the whole mechanism went soft, not only the knob in her grip.
+
+I back up, but then feel a familiar crunch beneath my shoe, and nearly stumble before I take the crumpled pieces into my hands.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Crumpled fits the beer cans. Carved wood snaps or splinters. A crunch is also what makes a glue repair plausible, so keep the break to a few clean pieces along the grain.
+
+The texture is nostalgic, reminding me of my younger years at mountain camp: whittling away at pollard branches, or like those massive log sculptures that seem to guard ski lodges like ascetic gargoyles.
+
+But this one is small. And when I gather all the pieces of the intricate work on my marble counter, I find it was a carving of an owl: the head and wings snapped off by my clumsy footing.
+
+| @feedback
+|    source: ChatGPT
+|    phase: Narrative
+> Object continuity: the scene summary says Cody broke the owl on the way out, but the prose attributes the head-and-wing damage to his shoe this morning. Fix the sequence, including how an intact or already-damaged carving reached Cody's side of the doorway. K04's recounting must agree without repeating this scene's discovery.
+
+| @note
+|    source: Claude
+> Agree with ChatGPT; the summary was mine and I have revised it. Chapter Two places the break on Friday night: Katiya throws the owl through the threshold and it lands intact, then Cody's foot crunches it as he backs through. Familiar crunch then makes this morning a second step on pieces that were already broken. That is the cleanest sequence. It needs only clumsy footing pointed at last night, not this morning. K04 does not recount the owl at all, which is correct: she knows she threw it, not that it broke.
+
+The base is the only feature uncarved by expert hands, except for the very bottom, engraved with words that I can read:
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> The base is described as uncarved, except for the very bottom, which is engraved. Clarify whether the engraving is the only work on an otherwise plain base.
+
+LET HIM WATCH YOUR WINDOW
+SO YOU CAN SLEEP
+
+| @note
+|    source: Claude
+> This inscription works. It hints at the sleeplessness without stating it, it is addressed to a child, and it leaves the nightmare its reveal in K05.
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Canon. K04 has Katiya read the back of the iPod, so the page treats literacy as part of the translation in both directions. The decision is made; what remains is to amend the lore note in Chapter One, Scene Two, which still defines it as speech only.
+
+The rest of the counter is littered with transient things — remotes, a wallet, and my phone — and when I inspect the remains of the only thing that might dignify this counter, I decide to give it my attention.
+
+The weekend ahead is so empty without the company I've taken for granted my whole life: so many times my tasks were halted by small breakaways, whether it was getting ice cream with Mom or holding something in place on the Corvette so Dad could use his muscles to torque it down. I sit at the counter as daylight fades again through the windows: fingers hardened with layers of 414 Loctite from the pack-out toolkit Dad left last week, and even a mini machinist's vise unwisely clamped against the marble counter, with several layers of paper towels to keep from scratching the fine polish.
+
+| @feedback
+|    source: ChatGPT
+|    phase: Polishing
+> Adhesive plausibility: LOCTITE 414 is a fast-fixturing, low-viscosity cyanoacrylate marketed principally for plastic, rubber and metal. It can be a plausible improvised choice for close-fitting fragments, but it is not an eight-hour curing process, and open wood-grain gaps deserve attention. If the elapsed time comes from reconstruction rather than glue setting, let that be the reason.
+
+| @note
+|    source: Claude
+> This seeds Alan as a hands-on technician before he appears at work, which matters for Act Three. The vise wrapped in paper towels is Cody's knowledge of machining shown in passing.
+
+I pull the tools I left in the pelican case, leaving nearly everything on the counter instead of the project itself, whether it's something to use as a chisel or something else to use as a clamp.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Still open. This is the sting the scene needed: he opens his own project's case for its tools and leaves the project inside. Syntax: as written, it reads as if he left everything on the counter in place of the project. Order: it comes after the daylight-fades sentence, so he gathers tools after the day has passed. Move it ahead of the sitting sentence. Capitalise Pelican, as Chapter One does.
+
+I look up when I've found a place for all the pieces. The room is dark again. The green seven-segment neon on the stove reads `07:28 PM`, and I realize I'm still wearing the same pants from work the day before.
+
+| @feedback
+|    source: ChatGPT
+|    phase: Narrative
+> The all-day time lapse is the scene's major character revelation: Cody can become absorbed in craftsmanship while his own project remains untouched. Give the reader at least one specific difficulty, small success, or repeated adjustment that accounts for his losing most of Saturday; no full repair tutorial needed. Otherwise three broken-off pieces seem too small a task for the elapsed hours.
+
+| @note
+|    source: Claude
+> Agree, with a limit: one specific difficulty, not a sequence. The ChatGPT adhesive note supplies a natural one. Cyanoacrylate grabs instantly, so a misaligned wing cannot be adjusted once it touches; it has to be broken free and refit. One sentence of that accounts for the hours and is Cody's kind of problem. C05 now echoes this absorption: he finishes a redline without noticing he had no music. So the lost Saturday is becoming a trait, which is a further reason to make it concrete here.
+
+| @feedback
+|    source: ChatGPT
+|    phase: Polishing
+> A modern stove's seven-segment display is usually LED or vacuum-fluorescent, not neon. Also decide whether the code styling around the time is an intentional iA Writer device or an artifact of drafting.
+
+| @note
+|    source: Claude
+> Note for the sweep: the same seven-segment neon phrase recurs in Act Four, Chapter 38, Scene One. If it is corrected here, correct it there. If it stays as Cody's idiom, keep it consistent in both.
+
+My phone lights up, reminding me of messages I received hours ago but never bothered to respond.
+
+| @feedback polishing Claude [never bothered to respond needs to: never bothered to respond to.]
+
+| @message @direction from @sender Miguel @recipient Cody @time 07:12
+> u gotta tell me whassup with that wack cosplay chick. neighbor? break-in? u invite rollplay hookers over when i was asleep?
+
+| @message @direction from @sender Miguel @recipient Cody @time 07:13
+> or shit maybe I dreamt it, doesnt explain the bruise on my leg unless something happened that i forgot
+
+And I respond:
+
+| @message @direction from @sender Miguel @recipient Cody @time 19:32
+> Thanks for cleaning up dude, you didn’t have to do that! Let’s chill next weekend. Not much else to do when everyone moved away :/
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Metadata, flagged for the fifth time. This message is tagged as Miguel to Cody, so the parser will attribute Cody's reply to Miguel. It should read @direction to @sender Cody @recipient Miguel, matching the Chapter One convention. C05 now uses a second, multi-line @message form; see the note there.
+
+| @note
+|    source: Claude
+> The dodge now lands as a choice. He replies after the welded door and the owl and ignores every question Miguel asked. Do not add narration pointing at it.
+
+Kei thanks me for my hospitality, reminding me not to be late for work again. My parents demand to come over Monday and drill some holes in my wall to put up the shelves. And Victor Chondria Polytechnic wants me to donate to the Alumni Foundation, though they're still dogging me every month with student loans.
+
+| @note
+|    source: Claude
+> Two setups here now have C05 to answer to. Not to be late for work again is paid by Nav in C05 (you need to get in early), which is good. The parents' Monday visit is not yet paid; see the chapter continuity block.
+
+I send my responses, slip on a dirty T-shirt from the floor, then gather my things together as I realize I don't have a change of clothes to last me another day.
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Still open. Decide what I send my responses means for Kei. Kei texted first, again, and Friday's promise was that he would be the one to text. A reply that only answers her keeps the pattern: she initiates, he responds, and the pinned thread still holds no message that starts with him. That is the strongest version, and what Act Two's bill needs. C05 continues the pattern: Kei messages him during the meeting and he does not reply. But I send my responses blurs her into the alumni office. If the beat matters, one clause pinning down what he sent her, or that he left her on read, settles it.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> I don't have a change of clothes to last me another day still reads oddly when he has just picked a T-shirt off his own floor. If the point is that he moved in Friday with almost nothing and his clothes are still at his parents' house, say so once. That also explains why he goes home.
+
+The phone rings. `KIMBERLY DUNSMORE` shows up on the screen, and I let it pass a couple rings before I answer it.
+
+"Why do you hate us so much?" My mom says. But then she laughs, to load levity into the words.
+
+| @note
+|    source: Claude
+> This line carries the weight of the skipped dinner without anyone stating it. It is the best new line in the draft.
+
+| @feedback polishing Claude [to load levity into the words explains the joke. The laugh is enough.]
+
+"Don't worry, I'm coming home," I say. "Broke something and had to fix it."
+
+"What was it?" She asks, and I regret saying too much. "You already filled out the punch list: what was it?"
+
+I look to the strange knob on the closet door. "One of the door handles. Went to Home Depot to fetch a new one, though it looks a little different," I say. "Adds character."
+
+| @note
+|    source: Claude
+> The first lie of the book is told to family. It disguises a true statement (he did break something and fix it) and pre-emptively explains the handle his parents will see on Monday. It pays off the secrecy that costs Alan in Act Three. Keep it as written. K04 pairs it: Cody lies to his mother, Katiya lies to herself (the bookcase has always been here).
+
+"Man of the house. Man of his *own* house," Mom says. "We're proud of you."
+
+"Thanks. I'll be over soon," I say, realizing I took nothing over and I have nothing to bring back, so I grab the keys from the counter, then hang up the phone.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> I took nothing over and I have nothing to bring back is unclear. It seems to mean he has no dish to return and nothing to bring to the meal, but it reads as though he moved nothing into the house. Clarify, or fold it into the clothes fix above. Also, I'll be over soon repeats I'm coming home from four lines earlier.
+
+The house is as empty as it was before, as if no party had ever happened. As I exit through the garage, the last sight that catches my eyes is the only organic shape in the space, seamed imperfectly with adhesive cracks, but not a single piece unaccounted.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Not a single piece unaccounted describes the object rather than Cody's virtue, and it quietly sets up the iPod, the one piece he cannot account for, which comes next. The only remaining trim: only organic shape repeats the only thing that might dignify this counter from earlier. Keep one of the two onlys.
+
+I pat my pockets down to find my wallet and phone, holding the keys in my hand, but remember the iPod, and how every attempt to retrace my steps — even outside — led to the threshold of that uncrossable door.
+
+| @note
+|    source: Claude
+> This replaces the deferral with knowledge, and it is the stronger version even though it moves away from your stated intent that he forgets. He has searched, offstage, all day between repairs, and every search ends at the sealed door. If you still want forgetting, this paragraph is where the choice sits.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Even outside is ambiguous. Outside his house in Colorado cannot lead to the door; outside on the Fosroth street, where he was last night, could only be reached through it. If it means he checked the car, the garage or the yard, say which.
+
+Maybe tomorrow I'll come back to claim it, to wedge myself through that far door with a crowbar. Or maybe I'll lock my world away from her with something stronger than a melted handle, and accept the sacrifice of one of the last keepsakes I have left.
+
+| @note
+|    source: Claude
+> This defers the scene's direction rather than resolving it. Cody's seal is a stated, open choice, not a missing beat. One of the last keepsakes I have left seeds Jackson without naming him, and the reader gets the name one scene later from the engraving in K04. That is the alternation working.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> This is the Debate beat stated as an interior either-or, and it sits in the exit. Both options are useful as setup, but the either-or structure is the scene explaining its own fork. Test whether the crowbar alone carries it, since that is the option a reader knows he will not take. Separately, the scene has four closing beats in a row: the owl, the pockets, the either-or, the car.
+
+The hatchback hums outside the garage in neutral as I press the glowing button on the garage wall, jump the invisible tripwire of the sensor, and watch the door close as I sit behind the wheel. The remade playlist blares over bluetooth speakers, breaking the silence on the empty street, but without those shitty wired earbuds, it never seems to sound the same.
+
+| @note
+|    source: Claude
+> This is the strongest closing image the scene has had. The loss is shown through a change in sound, with no statement. The garage door closing behind him while the earbuds sit on the far side of another door does the sealing for him without comment. Jumping the sensor is a good, specific detail.
+
+*For one last night,* I think, *I'm coming back.*
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Ambiguous referent. Coming back could mean coming back to his parents' house for one last night, which is what the plot says. It could also mean coming back to this house, or to the door. If the ambiguity is deliberate, it is too quiet to read as a choice. If it is not, it undercuts the earbud line, which is a better last beat. Recommendation: end on the playlist sentence, or make the thought plainly about his parents' house.
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Correction to my comment above. I judged this line alone, and it is half of a pair: I'm coming back is answered by And don't come back at the top of K04. Seen as a handoff, the ambiguity has a cause, since the phrase was chosen for the pass and not for this scene. That makes it the weakest of the act's word-passes, because both halves are bent to fit: this one is unclear about where he is going, and hers adds a line to an ending Chapter Two had already closed. The act now has four spoken handoffs in five scene changes: this one, my love, only a survivor like you, and ridiculous into unbelievable. The dial we set was verbatim rarely. If one is retired, retire this one, and then my earlier advice holds: end on the playlist.
+
+
+| @ignore
+
+   P  A  R  A  G  A  T  E  
+   ACT 01  |  CHAPTER  03
+  ╓───────────────────────╖
+     :::::::    ::::::::  
+    :+:   :+:  :+:    :+: 
+    +:+  :+:+        +:+  
+    +#+ + +:+      +#+    
+    +#+#  +#+    +#+      
+    #+#   #+#   #+#       
+     #######   ########## 
+  ╙───────────────────────╜
+ >> KATIYA BREAKEY-HILDE <<
+
+| @endignore
+
+
+| @scene
+| @name Inventory
+| @created 2026-10-23
+| @pov Katiya
+| @characters
+|    Katiya
+| @mentioned
+|    Cody, Jullian, Katiya's father, Jackson (in a photograph)
+| @setting
+|    Day: none shown (Saturday 2028-04-22 on Cody's calendar)
+|    Date: ledger only, see chapter continuity
+|    Time: Immediately after Chapter Two, Scene Four; past midnight until she sleeps
+|    Region: Gaffesend, Valenseia
+|    Area: Military District
+|    Location: Katiya's cadet cottage
+| @groups
+|    SaveTheCat:
+|        Debate
+|    Campbell:
+|        Refusal Of The Call
+| @brief
+|    Katiya seals the door, loses her hold on the panic as the Essence drains, finds Cody's iPod, and sleeps before Jullian ever knocks.
+| @summary
+|    The door between them slams from his side, and Katiya's still-burning hand fuses her knob into the deadbolt before she decides to seal it. She plants a full bookcase against it. When the Essence drains, the panic floods the space it leaves, and her father's breathing no longer holds it back. Taking stock of a cottage full of other people's things, she finds the device Cody dropped beneath her cabinet, reads its engraving, and finds a photograph of an older man in forest-patterned gear saying goodbye to a boy. The farewell quiets her. She cleans until nothing is left to put away, waits for a knock from Jullian that does not come, and falls asleep with the device beside her bed, forgetting both the prayer that keeps the fire away and the wish for her love to return.
+| @premise
+|    Katiya can seal a door with her bare hands, but not the fear that floods in when her power drains. What finally quiets her is a stranger's keepsake showing a farewell she recognises, while the person she is waiting for never knocks.
+
+| @note self [for reference, lead up of Katiya's last scene:]
+| @note self ["I take one last glance through the threshold at the horrors of its incomprehensible world: all its glistening, colored lights like lightning bugs, and I wonder if he stole all the stars from his empty sky to place on his shelves."]
+| @note self ["His foot crunches on something, but it doesn't sound like one of those painted cans. And when he almost stumbles, I slam the door shut, certain I'll never have to face that stranger again."]
+
+| @note self [This scene comprises 1.10 of the old draft.]
+
+| @note
+|    source: Claude
+> Status. First draft of K04, two changes since the last pass. Resolved: the antecedent (my father). New: the last clause, which builds the bridge into C05. Narrative items still open: the slam ownership against Chapter Two, the new term Eyr, the echo count, and the father-grounding beat that K05 also plans to use. Polishing items are inline. Under the calendar decision, this scene names no day, which is correct; the metadata above records its true date as a ledger entry only.
+
+"And don't come back," I tell him.
+
+And then his door slams shut in response.
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Still open. Continuity with Chapter Two. A01C02 ends with I slam the door shut, so Katiya slams. Here his door slams in response, and she reaches to slam hers afterwards. As written, the reaching-to-slam sentence below (as if the fight weren't already punctuated) reads as her slamming a second, harder time, which can reconcile the two. If that is the intent, Chapter Two can stand, and this sentence needs to make the second slam explicit. Separately, And don't come back is a new line not in Chapter Two. For a reader arriving from Cody's Saturday evening, the first line should be recognisable as Chapter Two's closing moment. His slam carries that cue, so either move it first or keep the new line very short.
+
+| @note
+|    source: Claude
+> See the correction at the end of Punch List: this line is the answer to his I'm coming back. Weigh the slam continuity and the handoff together. Without the handoff there is no reason for the new line.
+
+I still feel the Eyr kindling in my fingers: my hands scalding and my breaths heavy, but it feels better to leave the Essence in my hands — or else they'll be overcome with warm white static, just like the rest of my body.
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Still open. Eyr is a new term. It does not turn up in the bibles, and it sits one letter from the moon Eyris. If it names Human fire Essence, the reader needs it to land as such the first time, or it reads as a typo for Eyris. Either define it through use in a later line, add it to the Cosmology payload, or use Essence here.
+
+| @note
+|    source: Claude
+> Holding the Essence in her hands to keep the static out is a strong physiological rule. Power keeps the panic away, and the panic floods in when the power drains. It explains Chapter Two's flooded brake without stating it, and it makes her strength and her fear the same system. Protect it.
+
+I feel the aftershock still resonate in my muscles. With the heat still cycling in my body, I'll flame out if the calm doesn't return, and I feel angrier for every second the tremor persists.
+
+I reach to slam the closet door — as if the fight weren't already punctuated moments earlier — but the knob doesn't twist with my hand. The round melts into the workings of the bolt, and when I withdraw my hand, the outline of my fingers wraps all the way around the soft metal.
+
+| @note
+|    source: Claude
+> The seal is involuntary. Her body fuses the door before she decides to, which mirrors Cody's shoes barricading his door before he decided anything. This is the strongest echo in the couplet because it is about bodies, not objects, and no reader will catch it as a device.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Geometry, tied to the note in C04. For Cody to find the knob on his side spilling down the wood, the heat has to soften the whole mechanism, not only the round in her grip. One clause saying the metal sags through the door would make C04's Salvador Dali knob agree.
+
+It's melted all the way to the deadbolt: locked forever, though I never plan to cross the threshold again.
+
+| @sawdust [And then my anger slams it all the way, forever, reducing the handle to little more than a flat mess. ]
+
+I lift the bookcase from the opposite wall, careful to not spill six shelves of forgotten books as I plant it against the door, leaving nothing more than a suggestion that anything was ever there.
+
+| @note
+|    source: Claude
+> The order is right: the accidental seal, then the deliberate one. The bookcase also answers the old draft's bookcase-and-hypnosis beat in one move.
+
+And then my breath catches up with me again. The Essence in my circuits wanes, and that unforgivable weakness fills every space the Essence leaves. I slide down against the wall, refusing to think about how I'll react to *anything* if I can't survive this, fighting the urge to run when this is my home, and there's nowhere else to go.
+
+I try the breaths my father taught me, from all those late nights sitting at the cabin's window as I watched the vast unknown, feeling undigested by the darkness that swallowed Hillfar every night, leaving nothing more than the faint, ravenous growl of the distant war. I try to take in the details of my new cottage from a different angle, but there's nothing familiar enough to console me; no mementos from past memories to ward off how foreign this borrowed space feels.
+
+| @note Claude [Resolved: my father fixes the antecedent. The father's calm is now seeded unambiguously.]
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Still open. Sequencing with K05. The plan opens K05 with the nightmare and her father's grounding questions, as in old 4.2. Here his breathing technique is already in use, and it fails. Two father-grounding beats in consecutive Katiya scenes risk repeating. They can escalate instead: here his method fails while she is awake; in K05 his voice arrives in the nightmare, where she cannot use it. Decide which scene owns the technique and which owns the voice.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Feeling undigested by the darkness does not parse as intended. Swallowed is the image, and undigested inverts it.
+
+| @note
+|    source: Claude
+> Late nights at the cabin's window, watching the vast unknown. One scene earlier Cody read LET HIM WATCH YOUR WINDOW SO YOU CAN SLEEP. The child kept watch, and the owl was carved to take the watch over. Neither character can make that connection and the reader makes it unaided. It is the best cross-thread rhyme in the chapter, and it works because neither side points at it.
+
+*I can still make this my own,* I think: more than that shared nightstand in the barracks that could only fit a single keepsake. The space is full yet so lifeless and morose, full of things left behind — like the quilt over there, stitched with curious scraps of fabric and an unfamiliar family crest. There was hardly anything I could bring on the way up here, and this time, it wasn't because I've subsisted my entire life without desire for surplus. The only thing I've added to this place so far is a man-sized dent in the far wall, and a narrow scratch across the top of the ceiling.
+
+| @note
+|    source: Claude
+> The dent and the ceiling scratch are the best lines in the scene: wry, specific, and they render the fight's aftermath as decoration. The quilt with an unfamiliar crest is a good quiet plant. If the previous tenant's family is the KESGRISIN on the key, the crest can pay off with Aryn later. Do not name it here.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> This time, it wasn't because I've subsisted my entire life without desire for surplus is tangled. It seems to mean she usually owns little by choice, and this time she owns little because she could carry little. Settle the tense and the claim.
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> A nightstand that could only fit a single keepsake, and one paragraph up, no mementos to console her. If the single keepsake was the owl, she threw it through the door an hour ago and has just welded that door shut, and this inventory is the moment she would know it. The scene never says what the keepsake was or where it is now. Naming the absence here gives her what Cody already has: something of her own on the far side. At present only he has a reason to want the door open, and the next movement of the act needs both of them to. It also gives the nightmare in Chapter Four a cause that is hers, in place of a forgotten prayer.
+
+*The bookcase has always been here,* I tell myself, but from this angle, I find an incongruous shape beneath the cutout of the kitchen cabinet.
+
+| @note
+|    source: Claude
+> Her lie is to herself; Cody's, in C04, is to his mother. Same move, different audience. The pair works without comment.
+
+Like all the things of that other realm, it's perfectly smooth and square, polished like a river rock — but the closer I look, I can tell it's been worn from years and years of continuous use. It would look like an ingot if it wasn't so flat: hardly enough for a blacksmith to hammer into anything.
+
+And when I turn the block in my hands, I find that I'm able to read the foreign words on the back, etched in white beneath an image of a bitten fruit:
+
+| @artifact
+|    type: inscription
+|    title: "Stone Marker"
+> LOVE YOU JACKIE D
+> MERRY CHRISTMAS
+> CODY 2010
+> 160 GB
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Still open. Echo count. The couplet has three concrete rhymes: each finds the other's object; each object carries a family dedication shown as a block inscription; and each object becomes the only keepsake on display. Each is good alone. Together, in back-to-back scenes, the second is where a reader starts to see the machinery, because the two inscriptions are presented identically on the page. The engraving carries real information, the name Jackson and Cody's gift, and it answers C04's one of the last keepsakes, so it may be worth keeping. If you keep it, present it differently from the owl's block, for instance read through her eyes as words, not set apart, so the two scenes do not rhyme visually.
+
+| @note
+|    source: Claude
+> Hardware check: the 160 GB iPod Classic sold from 2007 and took laser engraving, so a 2010 Christmas gift is plausible. Cody was about eight in 2010, which reads as a family gift in his name; that is fine. LOVE YOU also lands on Katiya, who in Chapter Two realised she and Jullian had not said those three words in ages. With the new last clause, the scene now names that longing at the close, so the engraving no longer has to carry it alone.
+
+A set of long, slender threads snake from the bottom of it, ending with white buds that look like they could grow into flowers. *Does it work with electricity?* Because it's certainly not connected to anything.
+
+A light tug pulls out the buds by their roots, and I panic for a second until I realize I'll never have to return this thing to him. And when I jam the buds' metal root back into the space that it was planted, the dark square on the front turns on, glowing with an impossibly radiant white, labeled with words in black.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Hardware plausibility: plugging earbuds into an iPod Classic does not wake it; the click wheel or a button does. Her first touch of the wheel can wake it instead. It is a small thing, but it is Cody's object, and his readers will be engineers.
+
+It takes a while to figure it out, but when my finger glides on the circle, the window changes. I settle the bar on `PHOTOS`, expecting an image to dispense from the tiny slot on the bottom.
+
+But the window shows a gateway to an entirely different world, reminding me of the moving projections that I heard were in the theatre rooms of the capital, though this one is so impossibly small — and it reminds me of the screaming woman behind the window on Cody's wall.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Reminding me and it reminds me in one sentence. Keep one comparison: the theatre projections or the screaming woman. The second is better because it is hers and recent.
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Canon check, new. Moving projections in the theatres of the capital is a claim about Valenseia's technology: it implies something like cinema exists there. Expecting an image to dispense from the slot implies she knows something like instant printing. Both may be intended, but they set the floor for every later misreading she makes of Cody's world. If Valenseia has projections, a television is less alien to her than the scene's tone suggests. Check against the Setting Bible and decide the floor once.
+
+There are so many tiny squares of color that make the picture: some of the rarest pigments that only royals can afford, but in the image, two figures stand facing each other — surrounded entirely by stone, glass, and automobiles, like the one that tore past me on the street — without a plant in sight, and only luggage.
+
+One is much smaller than the other, but they embrace each other, and I recognize the posture of a long farewell after saying goodbye to my own family only three months earlier.
+
+There are square bags everywhere with handles: though the larger man's bag is furnished with the only green in the entire image, patterned with smudges of the forest, and I guess he's some type of a hunter, or a warrior.
+
+| @note
+|    source: Claude
+> This is the strongest change from old 10.1. The old draft showed the brothers building something; this one shows a departure in fatigues. It seeds Jackson's war, and Katiya reads the soldier as someone she would honour, which is exactly the opposite of how Cody resents that war. Neither of them knows the irony yet. The estrangement detail works: stone, glass and automobiles, no plants, only luggage.
+
+The two share the same buds between their ears, and the older one holds this same device to the younger man.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Ages. One is much smaller than the other, which reads as a child, then the younger man, which reads as an adult. Pick one. If Cody is a boy at the farewell, the dates matter: a 2010 gift, and a departure some years later. If he is a young man, much smaller should go.
+
+| @note
+|    source: Claude
+> The older brother holding the iPod out to the younger one at the farewell implies the gift came back to Cody at the departure. That makes it Cody's keepsake of Jackson, not Jackson's of Cody, and explains one of the last keepsakes I have left in C04. Leave it implied.
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Miguel told her, in Chapter Two, that Cody has been in a rough state since Jackson. She now holds JACKIE D and a soldier's farewell and does not put them together. See the comment at Miguel's line: decide whether she connects them here or whether he never finishes the name.
+
+I try the strange ritual with the round white shapes, but nothing happens, and when I press another relief on the side, the screen goes black, reflecting my eyes in its worn yet polished surface.
+
+My awareness returns to the space around me, feeling as if I was fully transported to the sights of another time by the magic of the box, and I realize the panic has entirely left me.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> I realize the panic has entirely left me names the result. Her hands are the instrument the scene has used for panic all along: the static, the heat, the curling fingers. Let her notice her hands are steady, and the reader will draw the conclusion. This is also the first time Cody's world calms her rather than terrifying her, so it is worth rendering exactly.
+
+I clean the rest of the house, trying to convince myself that Jullian's detour will come to an end with the knock on the door, but when there's nothing left to organize and all my provisions from the barracks are stored away neatly in the closets, there's nothing left but the profuse wealth of things I can never truly come to possess.
+
+| @note
+|    source: Claude
+> Dramatic irony from Chapter One. The reader saw Jullian come to her door with Aryn and Ryder while Cody bled on the step, and leave without knocking. She is waiting for a knock that already failed to happen. Keep it unremarked, as the Chapter One note asked.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> The profuse wealth of things I can never truly come to possess states the scene's theme. The quilt and the borrowed shelves have already shown it. Also, there's nothing left appears twice in one sentence.
+
+I run upstairs with the device in my hand, leaving the square pod and its tangled wires as the first decoration on my nightstand. I don't even have to draw the covers to find myself in deep slumber, forgetting to send my nightly prayers to the Gods to ward off the dreams of smoke and fire: or at least a wish for my love to return to me.
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> New clause. Or at least a wish for my love to return to me exists to hand C05 its first line, and the bridge is a good idea (see C05). It has two costs here. First, the scene showed her waiting for Jullian's knock one paragraph ago, so the wish states what the wait already rendered. Second, the sentence used to end on smoke and fire, which handed K05 its nightmare. It now ends on Jullian, so the nightmare cold open loses its cause in the last words the reader reads before two scenes pass. The fix is about order, not deletion. If the wish comes first and the prayer against fire comes last, K04 still ends on the fire. But then C05's but my love no longer follows directly. You have to choose which handoff this sentence serves. My lean: C05's bridge, because it lands immediately, and K05 is two scenes away and can carry its own cause. Also, the colon before or at least is the wrong join. The clause is a second thing she forgot, not an explanation of the first.
+
+| @note
+|    source: Claude
+> The forgotten prayer still gives the nightmare a cause without explaining the trauma. Both scenes end with the object as the room's only real keepsake, and that echo is quiet enough to stay.
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Couplet pacing, carried. K04 runs on the same skeleton as C04: alone in a house, taking stock, finding the object, an absorbing task, the evening ends. K04 escapes the Dead Zone risk better than expected because the panic gives it a physical clock and her estrangement makes the iPod mechanics fresh. The soft spot is the iPod operating sequence (tug, plug, wheel, menu), which runs as a process. Trim it to the steps that surprise her. Then the photograph arrives sooner, and the photograph is the scene's payoff.
+
+
+| @ignore
+ 
+   P  A  R  A  G  A  T  E  
+   ACT 01  |  CHAPTER  03
+  ╓───────────────────────╖
+    :::::::     ::::::::   
+   :+:   :+:   :+:    :+:  
+   +:+  :+:+          +:+  
+   +#+ + +:+       +#++:   
+   +#+#  +#+          +#+  
+   #+#   #+#   #+#    #+#  
+    #######     ########   
+  ╙───────────────────────╜
+     >> CODY DUNSMORE <<
+     
+| @endignore
+
+
+| @scene
+| @name Redlines
+| @created 2026-10-25
+| @pov Cody
+| @characters
+|    Cody, Kei, Naveen, Mike, Wilford (present, silent), the rest of the Battery Division engineers
+| @mentioned
+|    Erickson, the new hire
+| @setting
+|    Day: Monday (to confirm on the page)
+|    Date: 2028-04-24
+|    Time: About 15:00 to 16:00
+|    Region: Colorado
+|    Area: Navidson-Monroe
+|    Location: Battery Division cubicles and conference room
+| @groups
+|    SaveTheCat:
+|        Debate
+|    Campbell:
+|        Refusal Of The Call
+| @brief
+|    Back at work, Cody finishes a redline without noticing he had no music, is reprimanded in front of Kei, and learns the contract is lost, layoffs come in winter, and someone new is being hired anyway.
+| @summary
+|    Cody finishes a redline and realises he did it without music. He brings it to Kei, the only other young engineer, and their banter shows the closeness and the gap between them: she checks his fractions, stays late, and is waiting on three jobs he has not finished. Nav overhears, asks how many he did today, and in a lowered voice holds Kei up as the standard Cody is failing. Cody promises them by end of day. Nav then calls the team into a meeting: the contract is lost and the effects arrive in Q4, which Cody hears as winter. Mike says aloud what everyone fears, that their department goes first. Nav's good news is a new hire who starts tomorrow, though there was no opening. Cody goes back to his desk and his phone.
+| @premise
+|    Cody is losing his place at work by inches: late, slow and measured against Kei. When the job itself is threatened, the company finds a chair for someone else, and the first thing Cody feels is relief.
+
+| @note
+|    source: Claude
+> Status. First draft of C05. This is the baseline scene you planned, and it works as a baseline. Before Reed exists, the reader knows Cody's standing (behind, measured against Kei), Nav's method (transparency and pressure), Kei's warmth (she checks his work and texts him in the meeting), and the lifers' fatalism. Reed will change every one of those relations, and the reader now has something to measure the change against. The winter clock lands. The scene is the chapter's first escalation of stakes. Five narrative items: the connected-hire detail is absent; the ending trails past its hook; the bridge from K04; Cody's two answers about the redlines; and the day is never named. Polishing items are inline.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> The scene block is behind the page. Characters needs Geoffrey Broderick. The summary still ends on Cody going back to his desk and his phone, and the brief has no executive in it. The setting's day can drop to confirm once the title-block dates are filled in.
+
+But my love never seemed to return. Or maybe it's because the work was oversold to me: surrounded by so much innovation on that interview tour eighteen months ago, that I thought I'd be at the vanguard every day.
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> The bridge. K04 ends on her love (Jullian); C05 takes the word and turns it to his love for the work. It is a strong hinge. It joins the threads by contrast, not by plot, which is the alternation's best tool. It has two costs. First, POV: with no name and no setting for two sentences, a reader may hear Katiya continuing, and Or maybe it's because reads as her reasoning. Interview tour fixes it in the second sentence and redline in the fourth. That is a short disorientation, which is acceptable once. Second, frequency. Use this device once or twice in the book, at hinges that matter. If every scene handoff passes a word, the reader sees the stitching. Also, never seemed to return is past tense in a present-tense narration. That may be deliberate reflection, but check it.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Eighteen months here and a year and a half later in this scene; two years in Chapters One and Four. See the tenure comment in Chapter One, Scene One.
+
+Or at least I'd find a moment of it.
+
+I realize I'm done working on the redline when my hands stop moving: yellow highlighter embellished over every red-inked mark of the engineering drawing, and when I reach for an earbud to come up with nothing, I realize I did the whole thing without music.
+
+| @note
+|    source: Claude
+> This is earned. The iPod's absence escalates across two Cody scenes. In C04 the music sounds wrong without the earbuds. Here he does not notice it is gone until the work ends. It also repeats the owl repair's absorption at work, which is the first time we see that he can still lose himself in a task he resents. Keep it. One trim: I realize twice in one sentence.
+
+| @note [Put in actual dates here.]
+
+| @note
+|    source: Claude
+> The title-block dates are your day anchor. You do not need narration to name Monday. DUNSMORE, 04/24/28 does it in Cody's own professional idiom, and an engineer would write it without thinking. Fill these in and the day problem below is solved.
+
+In the title block I put `DUNSMORE, XX/XX/XX`.
+
+Checked by `OZAKI, XX/XX/XX`, so I have an excuse to talk to Kei.
+
+Designed by `PRADESH, XX/XX/XX`, the guy who keeps giving me these sheets with red scribbles on them, telling me exactly the changes to make, leaving me no room for creativity or judgement.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Check the title-block convention. On a drawing, drawn by, checked by and designed or approved by are dated when each person signs. Cody cannot date Kei's check before she checks it. If he fills in her name only, that is accurate and still gives him the excuse.
+
+| @note
+|    source: Claude
+> The three-line title block is the scene's best structural idea. It introduces the hierarchy (Cody draws, Kei checks, Nav designs) as a form, and each line carries Cody's attitude to that person. Leaving me no room for creativity or judgement is the only one that explains itself. The other two let the reader infer.
+
+Control-P. Landscape. Tabloid. Margins wide, and black-and-white lines, so the sheet looks bleaker than the office.
+
+My computer talks to the printer, sounding off a distant whir rows down. I rise from the cubicle, untucking the collared shirt from my jeans, opposite of what I used to do when I started here. And it seems like everyone else in the Battery Division has settled on the fact that we're not flashy enough to get customer visits, unless something's seriously wrong. That's for the suit-wearing showmen of the R&D Division, playing Skunkworks off in their hangar.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Whir wiz rows down: wiz looks like a typo for whiz, and rows down needs a preposition (a few rows down). Also, untucking the collared shirt, opposite of what I used to do, is a good detail of decline shown through clothing. Keep it.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Old Draft One calls the elevated group the Aerospace team; this scene calls it the R&D Division. Pick one name for the sweep.
+
+The paper is warm when it spins two sheets off the press: one copy of my drawing, and another copy of the reference drawing I used from the fifties, lifted off an old aperture punch-card scanned straight from the microfilm.
+
+I take both drawings to the only other engineer near my age in this division. She's poised at her standing desk when I approach her, focused on rotating a model of a battery enclosure.
+
+"Hey there, Kei," I say.
+
+She lifts a finger. I rest my elbow against the divide of her cubicle. She refuses eye contact, glued to some calculation as her lips move without words. Then she asks, "Point five-nine-three-seven-five, what's that one again?"
+
+I squint as my eyes roll. *Just past half,* I think, and say, "nineteen thirty-seconds?"
+
+| @note
+|    source: Claude
+> This is correct (19/32 = 0.59375) and does real work. Cody's competence appears exactly where his reputation says he has none. It also sets up the scene's irony: Kei asks him, and minutes later Nav tells him to be like her.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> I squint as my eyes roll: two face actions at once, and eyes rolling reads as contempt, which is not the moment. Pick the squint.
+
+Her manicured nails key in the fraction on the pink keyboard. "Seems right. No wonder they called that Erickson guy that got fired the tornado."
+
+"What happened?"
+
+"He typed in all the fractionals as one-place decimals on the model, and then it jacks up the drawing. Now the shop has holes that don't fit the battery brackets," she says.
+
+| @note
+|    source: Claude
+> A colleague fired for a precision error, mentioned in passing as a joke. In a layoff scene, this is a good plant: the reader learns that people here get removed, and that the reasons are small.
+
+I set my pages across the corner of her cubicle, and the sheets sag in the middle. "Here's some more fun for you, when you get the chance."
+
+"Fun how?"
+
+"Do you have your Ouija board?"
+
+And it finally gets Kei to look up at me, anticipating my punchline more than her completion. "I left it at home with the Halloween stuff, why?"
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> More than her completion: completion of what? If it means finishing her calculation, say so; as written it is unclear.
+
+"The person who made this would be a hundred-and-twenty or so," I say. "Since you couldn't call them during retirement, I thought you might try the afterlife."
+
+It gets half a laugh. "I thought seances were for the sales team, trying to predict the next contract."
+
+"And selling things before we design them," I say: "how do they know when we'll finish?"
+
+"The same reason meteors always land in craters, I'd guess," Kei says. "You know, I thought Student Government was the end of you asking seniors for help," she says.
+
+| @note
+|    source: Claude
+> The banter is the best of its kind in the chapter. It is quick, it is in the language of their trade, and Kei wins it. Meteors landing in craters is a real joke about the sales team's hindsight. The Student Government line brings in their history without exposition. The next contract also plants the meeting's subject before the meeting.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Two dialogue tags on one speech: Kei says, then she says. Cut one. The punctuation in I say: "how do they know" should be a comma or a full stop, not a colon.
+
+"I'd ask one of the lifers if I wanted a senior's ideas," I say. "But I don't want an oral history of hand drafting."
+
+"Then add it to the pile," she says, pointing to the far corner of her desk that's stacked neatly wth folded sheets. "I'll get to it later today."
+
+| @feedback polishing Claude [wth: with.]
+
+"It's almost three-thirty," I say.
+
+"I'm staying late," she says.
+
+"But you got in early?"
+
+"Too much to do," Kei says. "Speaking of that, how about the three things I sent you?"
+
+"Three things? Oh, the redlines, you mean." I scratch the back of my head. "Still in the works. I'm almost done with the second one."
+
+"But it's been like two weeks."
+
+And then Naveen Pradesh peeks above the wall of his cubicle, and I know exactly what's in store.
+
+I say, "I know, but with the enclosure redesign, I just—"
+
+"How many today, Cody?" Nav asks.
+
+"I did two of them," I say. "Sir." My voice cracks. "But I had to scan the old aperture cards through on the projector, on the old computer, and..."
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Cody's two answers. To Kei: almost done with the second one. To Nav, moments later: I did two of them. Either it is a slip, or it is Cody inflating his count for the boss. If it is a lie, it is a good one. It is his second lie in two scenes, both told to protect himself from people who care about him, and it escalates the Home Depot lie from family to work. But nothing on the page marks it, so it reads as a continuity error. If it is deliberate, Kei needs to hear it: a glance from her, or her silence, is enough. If it is not deliberate, make the numbers agree.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Sir with a cracked voice is a good, specific humiliation. My voice cracks may be one beat too many after it, since the Sir already shows the strain.
+
+"Our team is behind, Cody, We need all hands on deck here, or else we're never going to beat all the stuff the machine shop is sending us."
+
+| @feedback polishing Claude [Cody, We: full stop after Cody, or lower-case we.]
+
+"I know that," I say. "I'll—"
+
+He looks around, making sure few of the others in our group are away, but he still lowers his voice. "You need to get in early. And you need to stay the full time. Like Kei: sometimes even longer than eight hours. Just because you're salaried doesn't mean every day can be a half day."
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Making sure few of the others in our group are away is garbled. It seems to mean he checks that most of the group are away from their desks. Also, he lowers his voice but says this in front of Kei, which is the cruelty of the moment. Make sure the sentence lets the reader see she can hear it.
+
+I nod in disagreement.
+
+| @note
+|    source: Claude
+> Keep this. It is the same split as the gym line in C04, where the mouth denies what the body knows, inverted: here the body agrees and the mind refuses. It is the most compressed line in the scene. It should stand alone, as it does, so the reader takes it as intended rather than as an error.
+
+"You want to be on her level, don't you?"
+
+I blush, stumbling over the response as that familiar pang of anxiety arrests me. My nails bite the flesh of my palms.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> This is your known failure mode at an emotional peak. That familiar pang of anxiety names the feeling, and my nails bite the flesh of my palms renders it. The second does the work. Cut the naming.
+
+"Y-yeah. Yes," I say, and the poisonous feeling rises in my stomach: the same one I've felt all those times before, every time my ambition was axed with sharp critique.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Same issue, in the next sentence. The poisonous feeling, and every time my ambition was axed with sharp critique, explain the wound. Y-yeah. Yes. already shows it. If the history of critique matters, it belongs in a later scene, attached to a specific memory, not to a general statement here.
+
+The words that follow are the ones I've rehearsed a thousand times. "I promise I'll do better," I say, and turn to Kei before retreating to my desk. "And thanks. I'll have all your stuff done by tomorrow."
+
+"I was hoping you'd have it in by today," Nav says.
+
+"End of day," I say, and it takes everything I have not to give in.
+
+| @note
+|    source: Claude
+> The deadline ratchets from two weeks, to tomorrow, to today, to end of day, in three lines. This is the scene's pressure made concrete, and the winter clock arrives right after it on a larger scale. Good construction.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Not to give in: to what? Anger, tears, quitting? The phrase is a placeholder for a specific urge. Name the urge, or cut the clause and let End of day stand.
+
+I turn left at the end towards my row of cubes, only to hear Nav and Kei get up, too.
+
+"But not now," Nav says. "We need to discuss the new contract."
+
+So I turn right instead, and I'm followed by the rest of them. Our missing colleagues are all gathered in the dinky conference room with aged water spots in the ceiling tiles, grumbling about a three-thirty meeting when most of them leave early to go play golf.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> I'm followed by the rest of them, then our missing colleagues are all gathered already. The rest cannot both follow him and be waiting there. Also, the colleagues leave early to play golf, right after Nav scolded Cody for half days. That is a good irony; make sure it reads as one.
+
+I sit in the last seat in the corner, away from the desk, so Kei can sit at the table. We all wait in silence then for Naveen to open his mouth, as he sets his laptop against the mahogany table, not even bothering to plug it in.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Desk, then table, for the same furniture. Not even bothering to plug it in is a good tell that the meeting will be short and the news decided.
+
+"It will be a quick meeting," he says. "You know I swear to be transparent with all of you when it comes to our work. They monitor what they tell me because they *know* I will always be honest with you."
+
+We hold our breath.
+
+"It's about the contract," Naveen says. "We were outbid, but the effects of that won't hit us immediately."
+
+I get a full view of the dim room from the corner. The lifers are the calmest, like Wilford and Michael, masking their feelings to fit-in with all the other splinters that are far easier to remove. Kei looks nervous, but I find that all of them look towards me: the newest of the bunch, though I've been here more than a year and a half.
+
+| @note
+|    source: Claude
+> All of them look towards me is the scene's sharpest image. Without a word, the room decides who goes first. Keep it exactly.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> The splinters metaphor is muddled. If the lifers are hard to remove and the young are easy, the sentence has the comparison backwards or unclear: they mask their feelings to fit in with splinters that are easier to remove. Also fit-in should be fit in. A year and a half repeats eighteen months from the scene's first paragraph; keep one.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Wilford. Draft One's lifer who snores all day is Wilbur. Pick one name for the sweep. Michael here becomes Mike two lines later. Readers can make the link, but it reads more cleanly if the narration uses one name.
+
+Kei types something in her phone, and my watch vibrates with a message.
+
+| @message
+|    direction: from
+|    sender: Kei
+|    recipient: Cody
+|    time: 15:11
+|    service: Teams
+> I thought I had tenure?
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Two problems. Time: Cody says it is almost three-thirty before the meeting, so 15:11 is too early; the message needs to be after 15:30. Format: this is a multi-line @message form, and C04 uses the inline form (@message @direction from @sender X @recipient Y @time). Under strict parsing, pick one form for the whole manuscript. The service field is a good addition; if you keep it, add it to the inline form too.
+
+It's an inside joke from when we had several electives together, and a professor was fired right in front of us. I hate that it almost makes me laugh, but it makes this new layer of overshadowing panic settle into my life a lot easier.
+
+| @note
+|    source: Claude
+> Kei texts him first, again, during the worst news of the year, and he does not reply. That is the C04 pattern carried into the office without comment. Keep the non-reply.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> This new layer of overshadowing panic settle into my life a lot easier names the feeling and the effect of her joke. I hate that it almost makes me laugh does the work.
+
+Mike, the no-nonsense Mechanical asks, "so when's it going to hit?"
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Comma after Mechanical, and capital S on So. Mechanical as a noun for a mechanical engineer is trade usage and fits Cody's voice. Keep it if the reader can follow it.
+
+"Q4," Naveen says. "So Winter."
+
+"Winter," I repeat to myself.
+
+| @note
+|    source: Claude
+> The chapter's deadline lands here. Cody repeating it to himself is the right size: a single word, no commentary. It also rhymes with Katiya's lake and probation without either character knowing. Lower-case winter in Nav's line unless it is a proper noun in this house style.
+
+"But it doesn't mean our department will be hit." Naveen clasps his hands. "Not particularly. But I do have some good news—"
+
+"Not particularly?" Mike says, balling his fists. "Of course we'll be the first to go. When was the last time we designed anything new like the pukes up in their glass tower? And with the AI that my grandkid showed me, making pictures? They'll be making drawings soon."
+
+| @note
+|    source: Claude
+> Mike says aloud what the room feels, so Cody does not have to. Pukes echoes Alan's office pukes, which places Mike in the same generation and attitude as Cody's father. The AI line is a quiet threat to exactly Cody's job: redlines and drawings. Good.
+
+"But I have good news," he says. "Someone new will be joining our team."
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> He says: the last speaker is Mike, so he reads as Mike. Use Nav. The repeated But I have good news after the interruption is right; Nav pushing past Mike is in character.
+
+"We had an opening?" I ask: a strange relief like finding a seat in musical chairs.
+
+"No."
+
+It's then that a sharply-dressed executive fills the frame of the doorway beyond the conference room with his lumbering size.
+
+"Is now a good time, Naveen?"
+
+My boss slides back in his chair at the voice, bumping into the conference table. "Of course, Mr. Broderick—er, Geoff," he says.
+
+"It's been a while since I've been down here," says the executive, and his face looks familiar, but I can't quite place it. He turns to Nav as he leans against the door frame. "I left right after I trained you, back when you were a young engineer."
+
+"Yeah," Nav says, unable to meet his gaze, so he turns to us instead. "Geoffrey went off to lead R&D after Monroe's son left," he says.
+
+"The Aerospace guys needed me," he says. He notices me shift in my chair at the phrase, and after squinting at me for a moment, he says, "Say, kid, how's your father's C5 running? Did that column-lock thing strand him again?"
+
+I stare at him blankly, stammering over a response.
+
+He chuckles, then turns back to Nav. "Anyways. You'll be seeing slightly more of me," he offers, flashing a sincere smile, and his polished watch glistens beneath our filthy, yellow fluorescents as he adjusts his tie. "I need to check in on my son, after all. Tomorrow is a big day for him."
+
+| @note
+|    source: Claude
+> The new ending works, and it resolves both narrative comments below: the chapter ends on the stranger, and the connected-hire detail arrives as my son without anyone explaining it. The C5 question is the better half. It tells the reader that an executive knows Cody's father by his car, one scene before Cody decides he only matters if he knows someone. It also hands off to Chapter Four by rhyme, with no shared word: a father checking in on his son, then a father dying beside his daughter. That is the dial setting to aim for.
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Two gaps the new ending opens. First, Cody's reaction. He stammers at the car question and then has nothing for my son, which is fine as a last beat, but No. two exchanges earlier still passes without a mark on him, and that is where the contempt was meant to start. Second, Alan. Geoffrey's question assumes Cody's father is a known man at this company. I cannot find it stated anywhere in Chapters One to Four that Alan works at Navidson-Monroe; the technicians who tease Cody in Chapter Four are the nearest thing. Since Draft One's third act turns on Alan losing this job, the reader should hold the fact before this line. A half-clause would do it, and the toolkit in Punch List is the easiest place.
+
+
+
+| @sawdust ["But he'll be joining us tomorrow," Nav says, "introduced at our stand-up meeting after I'll share the rest of what I hear from management."]
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> The connected-hire detail is missing. Your plan was that the meeting drops that someone is being hired because his dad knows someone, to start Cody's contempt. The page has a good seed of it: Cody feels relief, like finding a seat in musical chairs, and Nav's No turns the metaphor. A new body and no new chair means someone loses a chair. That turn is the scene's best idea. But the page does not let it land. Cody has no reaction to the No, and the scene moves straight on to the stand-up and back to his desk. The contempt has to start in Cody, in this beat. It can be a single physical reaction or a single thought, at the moment the relief reverses. The detail about whose son he is can wait, even until Reed's first scene, if Cody has already begun to resent a man he has not met. Who drops the detail later is open. Mike is the obvious source: he is the room's grumbler, he is of Alan's and John Broderick's generation, and he would know whose son it is.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> Introduced at our stand-up meeting after I'll share the rest is garbled. It seems to mean: he will be introduced at tomorrow's stand-up, after I share the rest of what I hear from management.
+
+| @sawdust [We shamble out of the room, and I finally arrive at my desk to doom-scroll through social media, trading the personal feeling of apathy for a more global feeling of hopelessness — and after all the marriage announcements from acquaintances and friends make redlines preferable to that feeling that I've been left behind, I move my lethargic hands once more.]
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> The ending trails past its hook. The scene's and the chapter's hook is the new hire who starts tomorrow, with no opening, in a department facing winter cuts. This paragraph steps past it into a new subject, loneliness and being left behind, and names three feelings in one sentence: apathy, hopelessness, left behind. The marriage announcements are a good, specific detail and worth keeping somewhere, possibly near Kei, where they could cost something. As the chapter's last sentence, though, it ends Chapter Three on Cody returning to work, which is the C04 ending's inertia again. Options: end the scene at the No and Cody's reaction to it; or keep a short return to the desk, but end on an image of the empty redlines or the empty chair, not on a named mood. Your call, but the chapter should end on the stranger.
+
+| @feedback
+|    source: Claude
+|    phase: Polishing
+> If the paragraph stays: lethargic hands names a state. And the sentence's structure, after all the marriage announcements make redlines preferable, runs long for a closing beat.
+
+| @note
+|    source: Claude
+> Status of the three comments above. The connected-hire comment and the trailing-ending comment were written against the old close, which is now sawdust. Both are resolved by the Geoffrey ending, apart from Cody's reaction to No, which is carried in the comment above the sawdust. The marriage announcements are still a good detail without a home; his talk with Kei in C06 is where they would cost him something.
+
+| @note
+|    source: Claude
+> Chapter pacing, this pass. The chapter now runs quiet, quiet, then stakes, which is the shape we planned, and C05 supplies the rise the chapter needed. C04 is still the longest and slowest scene. Its remaining fixes are compression at the close (four beats) and one concrete repair difficulty, not new material. K04 is the tightest of the three. C05's middle, from Kei's desk through Nav's ratchet, is the best-paced sequence in the chapter. It slows only where emotion is named (the pang, the poison, the panic, the closing mood). Cutting those namings would shorten the scene by a few lines and quicken every peak. The chapter's one structural gap is the hook: fix the last paragraph and Chapter Three ends on Reed, two days before he arrives.
+
+| @note
+|    source: Claude
+> For Chapter Four. K05 now follows a Cody scene set two days later on his calendar. Under the calendar decision, her side names no weekday, so the reader will not catch the date. The wake-up anchor still has to arrive in her own terms, inside the first page, because the nightmare cold open has no time of its own. C06 as the follow-up should open at the stand-up, where Nav's promised introduction is a scheduled event the reader is waiting for. Decide before drafting whether the parents' Monday drill visit, promised in C04, happens offstage, on the page, or on another day.
+
+| @feedback
+|    source: Claude
+|    phase: Narrative
+> Carried forward, 2026-11-15. C06 is drafted and pays none of this chapter's debts on the door side: no answer to crowbar or seal, no trace of the parents' Monday visit (shelves on the wall, or Alan looking at a handle that did not come from Home Depot), and no further step in the missing-music sequence that ran from the car in C04 to the redline in C05. Any one of them would give C06 its door touch. The first is owed by C07 at the latest. Calendar: K05 and K06 both fall on Saturday the 22nd in the ledger, and C06 is Tuesday the 25th, so her thread ends Chapter Four three days behind his. Her side has to pass those days before re-contact, and the aftermath of the fire is the obvious place to spend them.
+
+|
+| @EOF
+|

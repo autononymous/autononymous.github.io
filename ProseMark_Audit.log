@@ -1,0 +1,65 @@
+ProseMark source audit
+Source directory: C:\Users\rkiss\iCloudDrive\27N4MQEA55~pro~writer\02 - Story - Paragate\PARAGATE - Narrative Revision (2)
+Files inspected: 6
+Generated: 2026-12-05T23:09:24.046188Z
+Issue counts: {"info": 6, "warning": 53}
+
+[WARNING] UNKNOWN_DIRECTIVE A01C01.txt:479 — Unregistered directive @lore is preserved as an extension.
+[WARNING] ANNOTATION_BODY_MISSING A01C01.txt:526 — @note has no immediately visible quoted or inline body.
+[WARNING] ANNOTATION_BODY_MISSING A01C01.txt:550 — @note has no immediately visible quoted or inline body.
+[WARNING] UNSET_METADATA A01C01.txt:609 — @name is explicitly unset.
+[WARNING] UNSET_METADATA A01C01.txt:610 — @created is explicitly unset.
+[WARNING] UNSET_METADATA A01C01.txt:611 — @pov is explicitly unset.
+[WARNING] UNSET_METADATA A01C01.txt:626 — @brief is explicitly unset.
+[INFO] IA_EOF_SENTINEL A01C01.txt:883 — @EOF is treated as an iA/source boundary, not manuscript content.
+[WARNING] UNKNOWN_DIRECTIVE A01C02.txt:237 — Unregistered directive @mentioned is preserved as an extension.
+[WARNING] UNKNOWN_DIRECTIVE A01C02.txt:420 — Unregistered directive @mentioned is preserved as an extension.
+[INFO] IA_EOF_SENTINEL A01C02.txt:931 — @EOF is treated as an iA/source boundary, not manuscript content.
+[WARNING] UNKNOWN_DIRECTIVE A01C03.txt:54 — Unregistered directive @mentioned is preserved as an extension.
+[WARNING] UNKNOWN_DIRECTIVE A01C03.txt:398 — Unregistered directive @mentioned is preserved as an extension.
+[WARNING] UNKNOWN_DIRECTIVE A01C03.txt:649 — Unregistered directive @mentioned is preserved as an extension.
+[INFO] CARRIER_SEPARATOR A01C03.txt:1047 — Carrier-only line is preserved as a separator.
+[INFO] IA_EOF_SENTINEL A01C03.txt:1048 — @EOF is treated as an iA/source boundary, not manuscript content.
+[INFO] CARRIER_SEPARATOR A01C03.txt:1049 — Carrier-only line is preserved as a separator.
+[WARNING] NONCANONICAL_HEADER_WHITESPACE A01C04.txt:2 — Header uses tab spacing; canonical output uses ordinary spaces.
+[WARNING] NONCANONICAL_HEADER_WHITESPACE A01C04.txt:3 — Header uses tab spacing; canonical output uses ordinary spaces.
+[WARNING] NONCANONICAL_HEADER_WHITESPACE A01C04.txt:4 — Header uses tab spacing; canonical output uses ordinary spaces.
+[WARNING] UNSET_METADATA A01C04.txt:7 — @name is explicitly unset.
+[WARNING] UNSET_METADATA A01C04.txt:40 — @name is explicitly unset.
+[WARNING] UNSET_METADATA A01C04.txt:41 — @created is explicitly unset.
+[WARNING] UNSET_METADATA A01C04.txt:57 — @brief is explicitly unset.
+[WARNING] UNSET_METADATA A01C04.txt:631 — @name is explicitly unset.
+[WARNING] UNSET_METADATA A01C04.txt:632 — @created is explicitly unset.
+[WARNING] UNSET_METADATA A01C04.txt:648 — @brief is explicitly unset.
+[WARNING] UNSET_METADATA A01C04.txt:1258 — @name is explicitly unset.
+[WARNING] UNSET_METADATA A01C04.txt:1259 — @created is explicitly unset.
+[WARNING] UNSET_METADATA A01C04.txt:1275 — @brief is explicitly unset.
+[WARNING] NONCANONICAL_HEADER_WHITESPACE A01C05.txt:1 — Header uses tab spacing; canonical output uses ordinary spaces.
+[WARNING] NONCANONICAL_HEADER_WHITESPACE A01C05.txt:2 — Header uses tab spacing; canonical output uses ordinary spaces.
+[WARNING] NONCANONICAL_HEADER_WHITESPACE A01C05.txt:3 — Header uses tab spacing; canonical output uses ordinary spaces.
+[WARNING] UNSET_METADATA A01C05.txt:585 — @name is explicitly unset.
+[WARNING] UNSET_METADATA A01C05.txt:586 — @created is explicitly unset.
+[WARNING] UNSET_METADATA A01C05.txt:587 — @pov is explicitly unset.
+[WARNING] UNSET_METADATA A01C05.txt:602 — @brief is explicitly unset.
+[INFO] IA_EOF_SENTINEL A01C05.txt:837 — @EOF is treated as an iA/source boundary, not manuscript content.
+[WARNING] NONCANONICAL_HEADER_WHITESPACE A01C06.txt:1 — Header uses tab spacing; canonical output uses ordinary spaces.
+[WARNING] NONCANONICAL_HEADER_WHITESPACE A01C06.txt:2 — Header uses tab spacing; canonical output uses ordinary spaces.
+[WARNING] NONCANONICAL_HEADER_WHITESPACE A01C06.txt:3 — Header uses tab spacing; canonical output uses ordinary spaces.
+[WARNING] UNSET_METADATA A01C06.txt:6 — @name is explicitly unset.
+[WARNING] UNSET_METADATA A01C06.txt:21 — @name is explicitly unset.
+[WARNING] UNSET_METADATA A01C06.txt:22 — @created is explicitly unset.
+[WARNING] UNSET_METADATA A01C06.txt:23 — @pov is explicitly unset.
+[WARNING] UNSET_METADATA A01C06.txt:38 — @brief is explicitly unset.
+[WARNING] UNSET_METADATA A01C06.txt:92 — @name is explicitly unset.
+[WARNING] UNSET_METADATA A01C06.txt:93 — @created is explicitly unset.
+[WARNING] UNSET_METADATA A01C06.txt:94 — @pov is explicitly unset.
+[WARNING] UNSET_METADATA A01C06.txt:109 — @brief is explicitly unset.
+[WARNING] UNSET_METADATA A01C06.txt:226 — @name is explicitly unset.
+[WARNING] UNSET_METADATA A01C06.txt:227 — @created is explicitly unset.
+[WARNING] UNSET_METADATA A01C06.txt:228 — @pov is explicitly unset.
+[WARNING] UNSET_METADATA A01C06.txt:243 — @brief is explicitly unset.
+[WARNING] UNSET_METADATA A01C06.txt:277 — @name is explicitly unset.
+[WARNING] UNSET_METADATA A01C06.txt:278 — @created is explicitly unset.
+[WARNING] UNSET_METADATA A01C06.txt:279 — @pov is explicitly unset.
+[WARNING] UNSET_METADATA A01C06.txt:294 — @brief is explicitly unset.
+[WARNING] PLACEHOLDER_PROSE A01C06.txt — Lorem ipsum placeholder text is present in the manuscript source.
