@@ -1,11 +1,11 @@
 {
    "Metadata": {
       "ActCount": 5,
-      "ChapterCount": 53,
-      "SceneCount": 159,
-      "WrittenCount": 159,
+      "ChapterCount": 54,
+      "SceneCount": 161,
+      "WrittenCount": 161,
       "UnwrittenCount": 0,
-      "Summary": "\n=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=\n     SUMMARY FOR STORY \"Paragate\" by SavantGuarde:\n=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=\n > Word count is 221,803.\n > There are 5 acts, 53 chapters, and 159 scenes.\n > This manuscript averages:\n   - 1394 words per scene.\n   - 4184 words per chapter.\n   - 3.0 scenes per chapter.\n > Out of 159 planned scenes, 159 are written.\n > So the Zero Draft is approximately 100.0% complete.\n"
+      "Summary": "\n=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=\n     SUMMARY FOR STORY \"Paragate\" by SavantGuarde:\n=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=\n > Word count is 230,313.\n > There are 5 acts, 54 chapters, and 161 scenes.\n > This manuscript averages:\n   - 1430 words per scene.\n   - 4265 words per chapter.\n   - 2.98 scenes per chapter.\n > Out of 161 planned scenes, 161 are written.\n > So the Zero Draft is approximately 100.0% complete.\n"
    },
    "ChapterList": [
       {
@@ -2380,8 +2380,6 @@
          "Character": [
             "Katiya",
             "Cody",
-            "Katiya",
-            "Cody",
             "Katiya"
          ],
          "Summary": "The true conflict of Paragate begins as witness replaces doubt and preparation replaces denial. Aldrin sees enough to gamble on Katiya, while Cody leaves Navidson-Monroe uncertain of what his honesty has bought him but sure he is not done yet. Both protagonists step fully into the roles they have been resisting, and the story pivots from argument into mobilization.",
@@ -2389,26 +2387,6 @@
          "Written": true,
          "Release": "03/04/27",
          "Settings": [
-            {
-               "Date": "",
-               "Time": "",
-               "ISO": "",
-               "DoSettingTag": "Yes",
-               "Region": "Unspecified",
-               "Area": "Unspecified",
-               "Location": "Unspecified",
-               "Place": "Unspecified"
-            },
-            {
-               "Date": "",
-               "Time": "",
-               "ISO": "",
-               "DoSettingTag": "Yes",
-               "Region": "Unspecified",
-               "Area": "Unspecified",
-               "Location": "Unspecified",
-               "Place": "Unspecified"
-            },
             {
                "Date": "",
                "Time": "",
@@ -2446,19 +2424,30 @@
          "Act": 4,
          "ActName": "Act Four: Winter",
          "Chapter": 50,
-         "ChapterName": "Knightfall",
+         "ChapterName": "",
          "ChapterNumber": "Fifty",
          "Character": [
             "Cody",
             "Katiya",
-            "Cody",
-            "Katiya"
+            "Titus",
+            "Katiya",
+            "Cody"
          ],
-         "Summary": "The battle turns when Cody is the first to notice movement across the frozen lake and realizes the defense is pointed the wrong way. As the first line is held by powers and allies beyond the core cast, the real threat reveals itself as a coordinated strike against the city itself. Katiya is forced into the exact shape of the nightmare that made her who she is, and Cody refuses to leave her to face it entirely alone.",
-         "Blurb": "Winter arrives with teeth just when the defenses start to hold. ",
+         "Summary": "",
+         "Blurb": "",
          "Written": true,
          "Release": "03/11/27",
          "Settings": [
+            {
+               "Date": "",
+               "Time": "",
+               "ISO": "",
+               "DoSettingTag": "Yes",
+               "Region": "Unspecified",
+               "Area": "Unspecified",
+               "Location": "Unspecified",
+               "Place": "Unspecified"
+            },
             {
                "Date": "",
                "Time": "",
@@ -2506,17 +2495,17 @@
          "Act": 4,
          "ActName": "Act Four: Winter",
          "Chapter": 51,
-         "ChapterName": "Daybreak",
+         "ChapterName": "Knightfall",
          "ChapterNumber": "Fifty-One",
          "Character": [
             "Katiya",
-            "Katiya",
+            "Cody",
             "Katiya"
          ],
-         "Summary": "Katiya confronts the living shape of her oldest trauma and proves that what she has learned is stronger than fear. As Nhytyx recreates the emotional architecture of the nightmare that once broke her, Katiya saves her family through action instead of paralysis, while Cody disobeys her only enough to make one small but crucial difference. At dawn, Katiya completes her arc not just by surviving the past, but by replacing it with a new public truth.",
-         "Blurb": "At the edge of dawn, courage means returning to the exact place fear was born.",
+         "Summary": "The battle turns when Cody is the first to notice movement across the frozen lake and realizes the defense is pointed the wrong way. As the first line is held by powers and allies beyond the core cast, the real threat reveals itself as a coordinated strike against the city itself. Katiya is forced into the exact shape of the nightmare that made her who she is, and Cody refuses to leave her to face it entirely alone.",
+         "Blurb": "Winter arrives with teeth just when the defenses start to hold. ",
          "Written": true,
-         "Release": "03/11/27",
+         "Release": "03/18/27",
          "Settings": [
             {
                "Date": "",
@@ -2552,16 +2541,18 @@
          "Location": "/data/sectioned/Paragate/4/51.json"
       },
       {
-         "Act": 5,
-         "ActName": "Epilogue",
+         "Act": 4,
+         "ActName": "Act Four: Winter",
          "Chapter": 52,
-         "ChapterName": "Parasmagate",
+         "ChapterName": "Daybreak",
          "ChapterNumber": "Fifty-Two",
          "Character": [
-            "Cody"
+            "Katiya",
+            "Katiya",
+            "Katiya"
          ],
-         "Summary": "The epilogue gives Paragate its emotional closure before leaving one quiet fracture open for the future. Cody and Katiya emerge from the battle changed, no longer using each other&apos;s worlds as refuge from their own lives, and their relationship finally rests on chosen commitment instead of mutual escape.",
-         "Blurb": "On the western tower, two silhouettes face what&apos;s next.",
+         "Summary": "Katiya confronts the living shape of her oldest trauma and proves that what she has learned is stronger than fear. As Nhytyx recreates the emotional architecture of the nightmare that once broke her, Katiya saves her family through action instead of paralysis, while Cody disobeys her only enough to make one small but crucial difference. At dawn, Katiya completes her arc not just by surviving the past, but by replacing it with a new public truth.",
+         "Blurb": "At the edge of dawn, courage means returning to the exact place fear was born.",
          "Written": true,
          "Release": "03/18/27",
          "Settings": [
@@ -2574,21 +2565,41 @@
                "Area": "Unspecified",
                "Location": "Unspecified",
                "Place": "Unspecified"
+            },
+            {
+               "Date": "",
+               "Time": "",
+               "ISO": "",
+               "DoSettingTag": "Yes",
+               "Region": "Unspecified",
+               "Area": "Unspecified",
+               "Location": "Unspecified",
+               "Place": "Unspecified"
+            },
+            {
+               "Date": "",
+               "Time": "",
+               "ISO": "",
+               "DoSettingTag": "Yes",
+               "Region": "Unspecified",
+               "Area": "Unspecified",
+               "Location": "Unspecified",
+               "Place": "Unspecified"
             }
          ],
-         "Location": "/data/sectioned/Paragate/5/52.json"
+         "Location": "/data/sectioned/Paragate/4/52.json"
       },
       {
          "Act": 5,
          "ActName": "Epilogue",
          "Chapter": 53,
-         "ChapterName": "Threaded Echoes",
+         "ChapterName": "Parasmagate",
          "ChapterNumber": "Fifty-Three",
          "Character": [
-            "Default"
+            "Cody"
          ],
-         "Summary": "",
-         "Blurb": "Titus&apos; past catches up with him.",
+         "Summary": "The epilogue gives Paragate its emotional closure before leaving one quiet fracture open for the future. Cody and Katiya emerge from the battle changed, no longer using each other&apos;s worlds as refuge from their own lives, and their relationship finally rests on chosen commitment instead of mutual escape.",
+         "Blurb": "On the western tower, two silhouettes face what&apos;s next.",
          "Written": true,
          "Release": "03/25/27",
          "Settings": [
@@ -2604,6 +2615,33 @@
             }
          ],
          "Location": "/data/sectioned/Paragate/5/53.json"
+      },
+      {
+         "Act": 5,
+         "ActName": "Epilogue",
+         "Chapter": 54,
+         "ChapterName": "Threaded Echoes",
+         "ChapterNumber": "Fifty-Four",
+         "Character": [
+            "Default"
+         ],
+         "Summary": "",
+         "Blurb": "Titus&apos; past catches up with him.",
+         "Written": true,
+         "Release": "04/01/27",
+         "Settings": [
+            {
+               "Date": "",
+               "Time": "",
+               "ISO": "",
+               "DoSettingTag": "Yes",
+               "Region": "Unspecified",
+               "Area": "Unspecified",
+               "Location": "Unspecified",
+               "Place": "Unspecified"
+            }
+         ],
+         "Location": "/data/sectioned/Paragate/5/54.json"
       }
    ]
 }

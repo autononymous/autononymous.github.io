@@ -1,0 +1,71 @@
+{
+  "$schema": "https://prosemark.dev/schema/0.1/chapter-index.json",
+  "prosemark_version": "0.1",
+  "project": {
+    "name": "Knightfall & Daybreak"
+  },
+  "partition_kind": "chapter",
+  "chapters": [
+    {
+      "id": "A01C01",
+      "filename": "Chapter_A01C01.json",
+      "act": 1,
+      "chapter": 1,
+      "name": "Firsthand Home",
+      "uid": "chapter-fb6790ba0de4",
+      "word_count": 7292,
+      "scenes": 3
+    },
+    {
+      "id": "A01C02",
+      "filename": "Chapter_A01C02.json",
+      "act": 1,
+      "chapter": 2,
+      "name": "Secondhand Cottage",
+      "uid": "chapter-8d6b63b75568",
+      "word_count": 6015,
+      "scenes": 4
+    },
+    {
+      "id": "A01C03",
+      "filename": "Chapter_A01C03.json",
+      "act": 1,
+      "chapter": 3,
+      "name": "Sealed Doors",
+      "uid": "chapter-7457c6930229",
+      "word_count": 4196,
+      "scenes": 3
+    },
+    {
+      "id": "A01C04",
+      "filename": "Chapter_A01C04.json",
+      "act": 1,
+      "chapter": 4,
+      "name": null,
+      "uid": "chapter-50ccbb0d8b23",
+      "word_count": 7904,
+      "scenes": 3
+    },
+    {
+      "id": "A01C05",
+      "filename": "Chapter_A01C05.json",
+      "act": 1,
+      "chapter": 5,
+      "name": "The Uninvited Guest",
+      "uid": "chapter-e58ffcb0b76f",
+      "word_count": 6395,
+      "scenes": 4
+    },
+    {
+      "id": "A01C06",
+      "filename": "Chapter_A01C06.json",
+      "act": 1,
+      "chapter": 6,
+      "name": null,
+      "uid": "chapter-3c1870eebed8",
+      "word_count": 1768,
+      "scenes": 4
+    }
+  ],
+  "count": 6
+}

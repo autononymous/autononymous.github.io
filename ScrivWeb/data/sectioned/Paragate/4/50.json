@@ -2,7 +2,182 @@
    [
       [
          "BodyCody",
-         "Watching the drone feed, Cody spots enemy figures crossing the lake and realizes the defenses are no longer where they need to be. When comms fail, he leaves the drone idling and runs into the storm to warn Katiya in person. ",
+         "We&apos;re at a hundred and sixty three percent charge because I wrote all the power code for the standard battery. ",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "It&apos;s not the standard battery: it&apos;s the Essenced one.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "In the Pelican case, the drone hums with more life than it&apos;s ever had before, arcing with a small glow of crimson beneath the chassis. I find myself radiate the same energy, but it&apos;s not the two energy drinks I chugged before I made my break for the Aerospace tower. ",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "It&apos;s nervousness.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "I run the math as I&apos;m upstairs digging through the closet, searching for all the hangers still turned the other way &mdash; denoting clothes I haven&apos;t worn since I moved in. It&apos;s hanging between my high school letter jacket and graduation gown: something I thought would live on the rack like all the others without ever being worn, especially with all the holes I patched with duct tape from the other side, the inner fabric still dried with family  blood.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "The jacket still reads DUNSMORE, and it&apos;s white, just like the snowpants that came with it. If there are any holes I&apos;ll add to it, I&apos;m sure they&apos;ll be far larger: or maybe it&apos;ll burn in ashes like the rest of my brother&apos;s body that&apos;s scattered across the Rockies.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "But I can&apos;t think of that when I&apos;m already lugging the case into Katiya&apos;s world. The sirens have stopped. Foot traffic went from chaotic crowds of exodus to the slow patrol of all the ones that decided to dig their heels in, and when I make it to her front door, I realize it&apos;s the first time I&apos;ve left without her since she booted me out.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "I pull JAX from the foam, etched with the same three letters that are written in sharpie on the inside of my jacket, waiting for the right pulse of hesitant adrenaline to rush outside, but it never comes.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "Katiya&apos;s voice startles me over the walkie-talkie, crackling into focus when we&apos;re no longer a dimension apart. Others relay callsigns I couldn&apos;t hope to understand, but I decide not to raise my voice until I&apos;m settled somewhere that I can help her.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "I run with the meager conditioning Katiya forced on me as another world&apos;s snow catches on the fabric of my black beanie. The snow is so dense that the mountains are invisible: the lake rendered  to no more than a long, frozen field, but I see a tall building in the center of the town: the one I recognize as a clocktower.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "My breath burns my throat when I make it into the heart of the town. Nobody asks questions when the only villagers left are militia that look nothing alike, and when I near the tower, a familiar voice calls to me: the only one unbound to the conflict.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "&quot;Cody,&quot; Rayna says. She wears Katiya&apos;s headband. &quot;Cody, what are you doing here?&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "&quot;Anything,&quot; I say, holding the otherworldly piece of technology in my palms. &quot;I can guide her.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "She looks down at the drone. &quot;They won&apos;t let me fight unless I force myself out there, and with ears and a tail like this . . . well, maybe I can do my part with you,&quot; she says.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "I look up at the tower, finding a small balcony at the top. I try the door, only to find it&apos;s been welded shut ages ago.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "&quot;You wouldn&apos;t get in here without me,&quot; she says. I expect her to kick in the door, but instead, she tugs my sleeve to bring me around back. &quot;They only keep it around because they like the way it looks. It&apos;s an old smuggling hole,&quot; she reasons, exposing a hole behind several metallic sheets that barely fits the drone.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "I hear explosions stir somewhere far in the distance. Whatever&apos;s happening has just begun, and when Rayna finds the sudden panic on my face, she stops me.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "&quot;Listen, Cody, you&apos;re a civilian. This is your last chance to turn around,&quot; she says. &quot;I have something to prove, maybe, but you don&apos;t have to be here.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "We hear shouts: maybe voices in a tongue I&apos;ve never heard.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "&quot;I don&apos;t think I could live with the result.&quot; I grab the rope pulley attached to the small platform. &quot;And it wasn&apos;t me, but I think I have something to make right, too.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "&quot;If you&apos;re sure,&quot; she says, and I gesture to the pulley. She pulls the rope as I hold the drone and the tablet, and we slowly ascend three stories before making it to the top of the tower.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "I hold the drone on one hand and the walkie-talkie with the transponder in the other, framed by the tattered double doors looking out to the balcony: a perfect spot to set my creation in motion, maybe feeling a presence of someone beyond the two of us.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "I find a periscope on the ground, and pick it up as the drone runs its initialization code, peering through the lens to find the masses clash in the far distance.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "The piezo buzzer chimes when the tablet connects.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "And in one smooth throw, the engine whirs to life, climbing as the small, matte, metal bird vanishes into the blinding blizzard. ",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "And when the time is right &mdash; my eyes locked on the screen for just the right moment as the drone whirs to life &mdash; I press the call button at just the right time to send my first words over Katiya&apos;s comms.",
          true,
          false,
          false
@@ -18,7 +193,1012 @@
    [
       [
          "BodyKatiya",
-         "Katiya realizes the initial front only held because of the overwhelming strength of the bonus allies fighting there. As the Essence rifle runs dry, Cody finally reaches her on foot just as the drone crashes into the snow. ",
+         "His voice crackles over the comms: a voice I haven&apos;t heard in a long time.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;There is a lo&mdash;&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I press and hold. &quot;You have to hold the button down when you&apos;re talking, Ryder,&quot; I say, staring out across the landscape as I stand in the old clocktower. ",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I see the masses move across the open fields near the old castle &mdash; the three groups named after old Human heroes &mdash; and my brother stands beside me, using a periscope pinched between damaged wooden shutters. My heart pulses in the tight headband tied around my right bicep.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Captain of EVELLA company says it&apos;s time to make the call,&quot; Ryder says. &quot;Do you have vantage?&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I hold again. &quot;No sign of anything yet. But we need to be ready,&quot; I say, and I can feel the sphere vibrate in my pocket. Surely Aliaki has it to the ground: it shakes with the heartbeat of a hundred soldiers.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;We need to decide,&quot; Erik says. &quot;We all decided there were three options.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;And only enough forces for one or two of them,&quot; I say. I spend precious time on a pause. &quot;What do you think?&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;I don&apos;t have the insight, Katiya,&quot; he argues.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;If their intel is old, they might take the smuggling route &mdash; the one that Rayna showed us. They want maximum damage.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;But it won&apos;t fit that many of them,&quot; Erik says. &quot;It&apos;s pitch black in the old mining tunnels, and the Ahkvasa are made for that.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;So it has to be one and another,&quot; I say. &quot;We have an even number of resources.&quot; I click the transponder, reaching someone else on the line. &quot;Aryn. Tell the commander of KHIRAS company to lead the forces to the tunnel egress points. We need to plug the holes.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "Her voice crackles. &quot;Sure thing.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;That&apos;s one,&quot; Erik says. &quot;There&apos;s two more. EVELLA and ULLRICH.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;We need an order for ULLRICH company,&quot; Naya hisses over the line: the Ahkvasan intonation in her voice. ",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I grab Erik&apos;s sleeve: so sudden he drops the periscope on the floor, and I lead him towards the shoddy lift. &quot;Elevation isn&apos;t helping us at all. It&apos;s a matter of logic,&quot; I say. &quot;And we can&apos;t spread them thin. EVELLA and ULLRICH should be together.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "His hands fling the rope through the pulley, and the small platform lowers. Between labored breaths, he says, &quot;but where?&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "The static flutters my circuits. I tension my  nails against my palms just to hold on, and I breathe deeply, trying to think of the landscape from their perspective.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Old intel,&quot; I say. I think of my first encounter of Jade: how she chose the old castle &mdash; her surprise at how large the town of Gaffesend was. Expecting something different.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;The castle. They&apos;re going to rush the castle,&quot; I say, just as the platform crashes to the ground.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "We sneak through the hole that Aryn&apos;s sister once showed us, replacing the steel sheet as a familiar face comes near.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Rayna,&quot; I say.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;I want to fight,&quot; she says.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;But how would they tell you apart?&quot; I ask. &quot;Naya has the armor to mark her otherwise, but you don&apos;t.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "She look shattered, and I can tell the face because it&apos;s the one I wear: when you have so much left to prove.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Join the militia here,&quot; I say, and I withdraw the headband from my arm, tying it around her head. &quot;You can do your part.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "Erik drags me towards the front line as my mind races between choices. The obvious. And then the meta-obvious. And then the uncertainty of if they think we know they know that we know what they&apos;re thinking &mdash; but isn&apos;t this a surprise so it wouldn&apos;t matter? What if we slipped up and they knew they didn&apos;t have the surprise?",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Katiya. Katiya!&quot; Erik exclaims. He lightly slaps me on the cheek as we cross the hole in the fence I once blasted through. &quot;It&apos;s time to decide.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "My heart pulses though I think I know the right answer. I think of the instruction that killled my own cherished friend. I think of all that hesitation in the exam, drowning in a feeling that rhymes even stronger than the root of my failure.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I think of Cody and the future we have a chance to share together. Of my family. Of my arriving new half-sister, and I find just enough to make the call.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I wait a little longer, as if some answer will magically come from over the comms as I hear the whir of something mechanical flutter overhead.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;They&apos;re not going to wrap around to come from the southwest,&quot; I finally declare, holding down the talk button. &quot;EVELLA and ULLRICH should go for the old castle.&quot; I think of the old buildings in the keep I passed beneath Aldrin&apos;s spotlight. &quot;They run on centuries-old intel when people used to live there.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I release the button, taking a breath as I continue jogging for the field, preparing myself to follow my own orders with ULLRICH, still feeling the sickness of ambiguity poison my stomach.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "Ten minutes pass as precious time solidifies the irreversible choice. I jog with the Essence rifle Cody made for me, with batteries tucked in loops of my belt, knowing the others are scattered across the ranks. ",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "But I hear a different voice crackle over the transceiver, and it gives me relief, in exchange for a different kind of fear.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;A hundred plus tangoes headed for the old castle. Fifty headed for the mining tunnels. But there&apos;s another small company headed to wrap southwest.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Who is this?&quot; Ryder asks.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;This is overwatch,&quot; Cody says. &quot;Eyes in the sky.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Cody,&quot; I mutter, off-mic, an then a plan coalesces in my head. I press the button. &quot;Slight change. Aryn, split off a small detachment to handle the southwest: we don&apos;t need all of KHIRAS at the egress.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;We can join,&quot; says Titus. &quot;I&apos;m with Sylvia and Naya, and a small company.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "The sphere reverberates with Aliaki&apos;s voice. &quot;The vavue of reconnaissance appears to be exhausted. Toss the sphere behind you, and Jade and I will join the campaign from the front.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I drop it, and I hear a whoosh as two figures step from the disturbance. I feel time halt like it did all those months ago when I first met Jade, but excluded from that experience this time &mdash; finding the cereal grasses singed to stubs where they raced toward the southwestern front.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;We&apos;re there,&quot; Jade exclaims over comms, out of breath.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Good,&quot; I say. &quot;Now hold your positions. They&apos;re here.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "EndOfScene",
+         " ",
+         true,
+         false,
+         false
+      ]
+   ],
+   [
+      [
+         "BodyTitus",
+         "My lungs ache with a feeling of flame in my breath as I follow Katiya&apos;s orders.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "The odd device from Cody&apos;s world crackles in Sylvia&apos;s hand, and I hear it ramble behind me as we rush southwest with callsigns and orders. It&apos;s odd to hear it all miniaturized into a tiny box, but it all sounds the same &mdash; the desperate synthesis of order from chaos, and it rhymes with familar sounds of devastation from my homeland.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "I pray to whatever Gods will listen that Katiya&apos;s guidance won&apos;t end up the same way. But Sylvia&apos;s not listening: too busy fiddling with the device to try to send a response, listening to the unified sound-scape of seven different hands refusing to release the talk button.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "We arrive at the old Gaffesend gate, scanning the trees for signs of life. I&apos;m at the front, then Sylvia, then Naya and a handful of other guards, and at the back is the true authority &mdash; Captain Nevin of the Gaffesend Royal Guard.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "A whoosh of wind pulses the landscape, nearly casting the infantry to their knees as they draw their weapons, but I remain still, recognizing the figures that coalesce in front of us, still full of vigor. The landscape wasn&apos;t exchanged for another sample of land, but a trail of smoke singes the cereal grasses as Jade&apos;s eyes alight like Valentina&apos;s once did with an emerald glow.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "&quot;We&apos;re there,&quot; Jade exclaims &mdash; out of breath &mdash; then hands one of the travel spheres to Aliaki as Katiya confirms their position over comms.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "&quot;You have the weapon,&quot; Aliaki asks, declaratively. ",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "A familiar voice responds, but I don&apos;t quite pin it; too busy hearing the orders of the captain as he urges his soldiers to gather along the stone wall, still questioning Katiya&apos;s judgment as he debates whether to turn his forces elsewhere.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "He can&apos;t sense how right Katiya is. To the attuned whose circuits resonate like strong magnets, the enemy&apos;s Essence signature feels like the armored Ahkvasan girl Naya standing beside us, fur frayed though she tries to steady the rapier in her hands. She can sense it, too.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "The rustle of something unfamiliar in the brush on the other side of the road, crunching its footprints on heavy snow and twigs.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "&quot;There&apos;s nothing there. Return to the old castle,&quot; Captain Nevin orders. &quot;We&apos;re not wasting time on a false front.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "&quot;But they&apos;re right there,&quot; Sylvia gestures, but she&apos;s just a kid to him.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "&quot;I promise they&apos;re there,&quot; Katiya orders, her voice crackling with distance over the box. &quot;They&apos;re going to try to get around us.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "&quot;You&apos;re wrong about this, kid,&quot; Captain Nevin says. &quot;Trust me.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "I decide to prove Katiya for him without so much as a spark of Essence. I feel the sense of fear come back to visit for the first time in ages as I remember the shape of the four charge cylinders in my pocket; the makeshift scrap-gun cinched over my shoulder; and the uncertain promise of whether or not I&apos;ll be eviscerated.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "I step through the gate, my footsteps crunching through the snow as I raise the rifle, chambering a power cylinder that magnetizes into place by the machine&apos;s hunger for wanton destruction. I feel an unholy matrimony of worlds coalesce in the belly of the metal machine, and after I close my eyes, I pull the trigger.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "A controlled line of Essenced plasma eviscerates a narrow line of the hillside instead of launching in an uncontrolled blast, tracing an odd line as I slip in the snow, blasted with such power that I&apos;m nearly thrusted backwards through the gate, scribbling on the hillside with crimson Essence like my little sister with a purple crayon.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "I&apos;m on the ground when I release my death-grip on the trigger to find radiant pockets of plasma deposited on the hillside. The trees are cleanly severed without chips of bark and wood, along with several Ahkvasans that hid behind them; some half between flesh and bone writhing in the dirt and pine needles with whatever muscle they have left.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "But now their eyes catch the light from the fading pockets of Essenced plasma, shimmering between the trees with the colors of the jungle: low-hanging ornaments in pairs that are too bright for the muted green of the pine needles.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "And there are so many of them.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "I try the trigger again to find the muzzle bent beneath my fall, so rich with heat that it glows amber. Nevin&apos;s command is too late for his soldiers to shoulder the wall when they&apos;re heading in the other direction, so Sylvia and I fill for their ignorance.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "&quot;You were right, Katiya. It&apos;s begun,&quot; Sylvia calls, pocketing the small speaker box before she draws her hands from her pockets to connect with divine strength.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "I hear the faint feathering of a drone overhead as I retreat behind the gate, retrieving one of Gaffesend&apos;s rifles as Nevin&apos;s company prepares to engage.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "Katiya&apos;s voice speaks my mind before I can tell the others &quot;They&apos;re guerrilla insurgents! They weren&apos;t expecting to deal with distance. Use the open road to your advantage.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "I stick the rifle inside the knotted hole of a wooden entrance pillar as I feel Sylvia&apos;s hand grasp my shoulder. Strands of her hair illuminate with divine, pallid light, and I feel the ache of my fall taper away.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "I wait for the first Ahkvasan to claw down the embankment and rush the road, while Sylvia still tries to calibrate her divine connection.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "&quot;Just promise me you won&apos;t lose yourself,&quot; I say.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "&quot;I promise I&apos;ll never leave,&quot; she says, stepping out first if none of the Ahkvasans dare to be the first to die. A plume of flames expel from her hands: not enough to roast them with the distance, but enough to relight the grasses and puddles of Essence with fresh fire.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "And now we finally identify our targets, realizing they&apos;re countable.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "Nevin&apos;s command urges them to fire, and either the Ahkvasans cower behind the trees to, or rush the road with  cries of an unfamiliar tongue.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "The dense flakes accelerate along a stretch of the road, but Aliaki&apos;s mastery makes the road stretch wider, until it becomes a near shooting range. Jade centralizes the flow of time to work in our favor, but it&apos;s such a wide area that she can only slow the thick snowflakes to a gentler crawl through the frigid air. My hands scald with motion every time I reload my weapon, as if the laws of this world can&apos;t accept my sudden sleight-of-hand. Sylvia withdraws her bow, priming it with Essenced flintheads that erupt in plumes of flame whether they contact Ahkvasan flesh or frosted ground, and as the elongated street collects with bodies that reek of burning hair and flesh, we begin to find their numbers dwindle &mdash; but they aren&apos;t all corpses yet. ",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "Nevin says, &quot;we&apos;d be fighting hand-to-hand if we didn&apos;t get here this early.&quot; I begin to count the living, but his line beats me to it. &quot;Not a soul of ours lost to the Reservoir. The girl was right.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "Sylvia tells Katiya. &quot;It worked,&quot; she exclaims, as her grasp tightens around the radio box.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "&quot;Well, now they&apos;re headed north,&quot; Cody says. &quot;They&apos;re joining the main front.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "&quot;They&apos;re focusing on the old castle,&quot; Katiya says, &quot;I&apos;m here right now. And the tunnels?&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "&quot;&mdash;lding,&quot; Ryder says, then tries again. &quot;Holding.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "&quot;Alright, then.&quot; Nevin eyes the Chosen among our ranks. &quot;You better go chase down the northern front so we can seal them off. We can hold the line here.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "Jade looks out of breath, but not from physical exertion. The world returns to natural time when she lowers her paws, and the feeling of frost finally reaches us. &quot;I can get us there if&mdash;&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "&quot;Not a chance,&quot; Aliaki says, &quot;you&apos;ve done quite enough.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "&quot;But you&apos;re just as tired as I am,&quot; Jade growls, too tired to grimace, but Aliaki responds by throwing the sphere on the ground.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "&quot;We&apos;re approaching from the north,&quot; says a familiar female voice from the other side of the sphere. &quot;It&apos;s still going to be a while. But we have her with us.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "&quot;Is he going to be a problem for her?&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "Aliaki takes a breath of our exhale, replacing it with air.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyTitus",
+         "&quot;I&apos;m uncertain,&quot; Aliaki says. &quot;I guess we&apos;ll have to find out.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "EndOfScene",
+         " ",
+         true,
+         false,
+         false
+      ]
+   ],
+   [
+      [
+         "BodyKatiya",
+         "&quot;It worked,&quot; Sylvia says. ",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "The exaspirated hope in her voice might give me relief if it weren&apos;t for the fight inside me that I haven&apos;t used yet. I&apos;m breathless from running and shouting into the small radio, my head too full of plans for the next couple of minutes to wonder if Aldrin is listening to these successes somehwere on the other end.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "Essenced Humans never get cold, but I might shiver if I noticed the unsettling familiarity of the landscape. The loud sounds of crashing steel and blasts of gunpowder are buffeted by the walls of the Servants&apos; Quarters, and the ghost of the deserted landscape is covered in sheets of white: the blue chalk smudged into the wall I shoulder where Bertram once practiced at losing his life.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I don&apos;t hear his words of disappointment anymore because I don&apos;t have the space for him. All I know is the immense tunnel system beneath my feet leads out to an opening somewhere, and it&apos;s somewhere that none of our detachment of ULLRICH company knows&mdash;though we swear we can feel time slow in the fall of the fat flakes in lieu of Ahkvasans that surely wait in siege.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I return the hand radio to my pocket, wondering if I hear the drone whir overhead as I grasp at the place on my arm the exam headband used to be.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I don&apos;t need it anymore. ",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "My brother Erik stalks behind me, lightly dipping his toes in the snow with every footstep, followed by Jullian, Ryder, and Pax: their rifles raised while I withdraw my sword.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "The comms are silent. Cody said he&apos;d only speak on this channel once he saw something &mdash; but though the slender steel bird makes long passes overhead, he remains quiet to hone our focus on the shadow of anything sliding between the alleys.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;They could come from the other end,&quot; Jullian whispers.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Or from the opening,&quot; Ryder says. &quot;Or one of the openings. We don&apos;t know if Aryn&apos;s plugged that far in.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;We&apos;ll find it,&quot; I tell them. &quot;The rest of ULLRICH is holding strong outside the walls. We just need to plug this hole.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "Relative to our progress through the Servants&apos; Quarters there&apos;s no question the front on the open fields is now behind us: cheating forward through the forgotten pocket of castle walls and decrepit buildings without Aldrin&apos;s watchful looking glass to foreshadow their advances: just passes of Cody&apos;s steel drone whirring overhead, and absolute radio silence.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "Jullian faces west. Paxton and Erik face south, and Ryder faces east, while I lead us forward through one of the main thoroughfares of the old block, crunching our feet softly against the ground as the growing weight of heavy snowfall will surely crack something old and wooden and ancient, and as we hold our breath with hands primed on triggers and tensed around swords, pressing further into the abandoned district feels like diving deep into Gaffesend Lake.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "Something cracks behind us, but it doesn&apos;t scare Erik or Pax. I can hear them pivot their rifles while the other check alleys. Then something else cracks: metallic this time, like the cadets that threw pebbles against the scrap to intimidate us.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "The fear is in my stomach. My hands tremble as my body remembers the landscape of those feelings coming back to me, but my legs don&apos;t stop.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I feel the radio pulse in my pocket on low volume: the call button, meaning Cody sees something ahead, and then it pulses, again and again and again, and I know he&apos;s pressing it as fast as he can or holding it, causing my muscles to tighten in my grasp on the sword.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "The third sound is quieter this time, but I hear its direction: from Jullian&apos;s side, and when I extend my sword faster than he can point his rifle, something heavy and muscular sputters for breath as it slides further into my blade: expecting Jullian&apos;s neck in its jaws, but instead finding my sword in its lungs.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "My blade assures its mortailty, but Jullian catches the full weight of its body. He crashes to the ground as the rifle fires into its chest just below my sword, casting a bright red spray across the walls, wetter and realer than the red-blue chalk, and it collapses with every ounce of its strength to the ground.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "The use of silence no longer stands when Jullian&apos;s blast still rings in our ears. I withdraw the sword, wiping off foreign blood against a layer of pure powder as I extend my hand to Jullian, and when our hearing returns, we hear the rustle of Ahkvasans diving between crumpled structures like rats in the market, all coming from the same direction.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I lift Jullian from the ground. &quot;We need to fan west,&quot; I say.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Just what I was thinking,&quot; Erik says. ",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;You head up the middle,&quot; I tell him. &quot;The four of you split left and right.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Let&apos;s split by muscle,&quot; Pax says, flashing a toothy grin. &quot;I&apos;ll take left with Jullian.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Then we&apos;re right,&quot; I tell Ryder, and we take the narrow alley a block over: saturated with shadow until we cast a unified plume of flames down the alley.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "Ryder has the brawn and the traction to withstand an attack without stumbling, so he withdraws his sword. I take one of Cody&apos;s rifles in my hand: the one I asked him to dial down a thousandfold, and I feel its strange energy radiate from the D-size battery in the chamber.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "Something stirs beyond the smoke and flames of the old, crackling debris, and when I see the eyes glow in the dark, I pull the trigger, delivering a brilliant pulse of Essence that glows as it barrels down the alley, stopping only when it meets bare fur, leaving a plasmic hole in its unarmored chest.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "And then the panic sets them all upon us.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I pull at the trigger again and again, casting volleys of glowing Essence down the alley until nothing that stands in the corridor is left alive, leaving Ryder without anything but to watch as he stares down the narrow cross-corridors for signs of life from our comrades. The steel is hot, but I can withstand it, pulling so hard and so fast that the energy depletes in under ten seconds, melting the steel between my hands as the barrel bends like the branches beneath snow.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I toss it aside, feeling the remaining D-batteries take up space in my pocket as Ryder hands me his rifle. ",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "He readies his sword for close and ugly conflict. ",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "My instincts from the range are faster than Ahkvasans can warp time, pulling center-of-mass like Aryn showed me until the clip expends and the loud clang beckons from the gun to ask for more.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "They&apos;ve dissolved into the periphery: no longer heading up the three main alleys, and as the smell of old, burning wood and singed flesh and fur fill our noses, something primal awakes inside of us.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Reloading,&quot; I caution Ryder. &quot;They&apos;re trying to go around!&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "An Ahkvasan tries to ambush us from the side, but Ryder subdues it: grabbing it by the head and crashing its body into an old crate before cleaving the life from its neck. I struggle to reload, settling instead on my sword as I let the memory of muscle work without fear holding it back.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "They try to spring from the walls with their short, curved swords: whatever surface gives them leverage to pounce and absorb all the the affects of time, but my poise is vertical, casting them upwards and away as my feet remain planted in the ashen ground, letting Essence channel its way into the blade to carve flesh perfectly.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "A voice calls over our radios.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;The front is holding. They&apos;re losing their advantage,&quot; Naya exclaims, as something magnificent and powerful raises flames beyond the walls of the servants&apos; quarters. &quot;The plan is working!&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;If the front beyond the Castle is strong, they&apos;ll be heading for the tunnels,&quot; I say. I feel the pouch of Essence and the batteries take up too much space in my pocket, waiting to be useful &mdash; useless when separated &mdash; and when Erik exclaims that he found the hole, I rush there in an instant.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I withdraw the polished cylinders with my left hand, and loosen the string on the bag of dead Essence in my other hand. It&apos;s an old trap door in the exposed cellar: surrounded by three Ahkvasan corpses with bullet holes, and when I jump down to basement level, I pinch the bag in the middle &mdash; separating the dead Essence powder from the five large batteries.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Get back,&quot; I tell them. &quot;Get back as far as you can! We&apos;re sealing off their last entrance.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;What are you doing?&quot; Erik asks.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I think of Cody&apos;s world, and only one explanation is enough to suffice.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Coca-Cola and Mentos,&quot; I say. ",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;What do you mean?&quot; asks Jullian.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I turn to the radio. &quot;Aryn, clear the tunnels!&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;None of us are in the tunnels,&quot; she says. &quot;We&apos;re at the entrance. Your plan is working.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Get everyone to back off. We need to&mdash;&quot; then I hear lots of commotion below, and it primes my hand to release the fingers partitioning the bag.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "My heart seizes in my chest.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Get back, get the fuck back!&quot; I scream, feeling an immeasurable warmth radiate from the bag as I drop the pouch into the hole, spending no time to shut the trap door as I spring from the floor of the stone cellar.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "My legs can&apos;t hinge enough in the metal armor to find a foothold. The heavy steel weighs me down as I hang from the edge, feeling an impossible energy feather my circuits as every living creature in a hundred-yard radius shudders for a reason it can&apos;t comprehend.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I kick and thrash against the wall for the smallest imperfection, but I can&apos;t find it, just suspended there as I&apos;m certain the blast will even evaporate stone.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "And then I feel a hand upon my collar, dragging me upwards, and in the moment I find myself believing my best friend has returned to save my life one last time.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "But then another hand grabs, and then another, and then another, and the four lift me from the excised cavity of the cellar, tugging me further for the momentum to flee as we all race for the main street.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "Our flesh shivers as the profaned union of science and magic reaches its azimuth. For two seconds, the land falls to silence as all the attackers and defenders feel something unholy pass over them like the static of sleeping limbs. All we hear is the sound of our breath and the crunch of our footsteps, the feeling of energy so dense in the air that it feels like running through water.",
          true,
          false,
          false
@@ -34,23 +1214,259 @@
    [
       [
          "BodyCody",
-         "Cody watches Katiya redirect half the forces back toward the lake and the city, where orange light is already staining the storm. She understands at once that this is a pincer attack and that the real horror has been aimed where it will hurt her most. ",
+         "Katiya shouts expletives through the walkie-talkie, as Rayna twitches like she walked through a spiderweb. Her ears and tail perk up as she races to the balcony. My eyes still watch the screen as I sit on a barrel, where scores of motionless heat signatures start to blend with the landscape.",
          true,
          false,
          false
       ],
       [
-         "EndOfScene",
-         " ",
+         "BodyCody",
+         "&quot;What?&quot; I ask.",
          true,
          false,
          false
-      ]
-   ],
-   [
+      ],
       [
-         "BodyKatiya",
-         "Katiya sees the panic of her childhood rising inside her as the city burns under the same conditions that once scarred her. Cody tells her only she can do this, and she runs back toward the place where her life first broke. ",
+         "BodyCody",
+         "&quot;Did you . . . no, of course you can&apos;t feel that,&quot; Rayna says. &quot;Over there.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "I watch the screen, and even from a wide view, nothing changes: earlier, Katiya and her allies cut through the Ahkvasan insurgents with harrowing efficiency, and now the only glowing spots on the screen are the five of them, running past the wells of Essenced plasma still white-hot like napalm.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "Rayna recoils as if she were three thousand yards closer to the front line, winding up as if to be struck by something, and when I watch the screen, it begins to glitch and flicker, resonating with something I&apos;m certain is attuned to the magic battery: yet all I see is just a stationery, white-hot pixel burning into the screen of my handheld somewhere deep inside the abandoned block of buildings &mdash; until it grows to two, and then four, and by the time I try to zoom in, I feel a different kind of glow burn a pixel the periphery of my vision.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "I don&apos;t have the time to look up before the clocktower doors flutter violently, as a great gust of wind blasts Rayna directly into me, casting us both to the floor, though my hand is still death-gripped on the controllers",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "The drone&apos;s thermal camera flashes with a perfect white before the tablet reboots itself, and in a couple seconds of idle silence, the cascade of something hard and small clatters against the roof like hail.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "&quot;Are you alright?&quot; I ask Rayna. I fish for the radio with a free arm as Rayna struggles to get off me, clasping the call button. &quot;Katiya! Katiya, are you alright?&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "All I get is silence.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "I curse as I bash the side of the controller as it slowly pulses through the start-up screen, wishing I didn&apos;t program the cool JAX logo to flash before loading. &quot;Katiya? Katiya, are you there?&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "The screen reads CONNECTING. I never had the chance to program a solid auto-pilot on this amateur project, so I pray the drone is still coasting up there, feeling every second as it searches for the signal.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "Something changes over the radio. I listen to the sound of heavy breathing for a while, then a crash, and slowly after, the sound of laughter.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "&quot;Tunnel&apos;s closed,&quot; Katiya says, followed by a raspy cough.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "I find the space to breathe again. My grasp lightens on the tablet.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         " Katiya asks, &quot;Aryn, is everyone alright?&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "&quot;Yeah,&quot; she says, &quot;and what the Res was that?&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "&quot;Don&apos;t worry about it,&quot; Katiya says. &quot;All they have left is the front at the Castle. Take your team and advance.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "&quot;I&apos;ll talk to command,&quot; Aryn says.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "Rayna helps me to my feet. I find an unfamiliar smile across her face, and she says, &quot;I think Katiya&apos;s really done it. Her plan worked!&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "&quot;I knew she could do it,&quot; I say, about ready to breathe a little easier when the low battery alarm chimes over the tablet.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "&quot;It was still strong at seventy,&quot; I say, and when I lift it off the ground, I realize it&apos;s not chiming from low battery. The drone is scattered with a hundred distant signatures. It must be playing back: that&apos;s the only explanation when it looks like we&apos;re starting all over again.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "But the signatures are colder, and sharper: not retaining heat in their coat like the furry bastards to the west. ",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "They&apos;re gray and black.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "I clutch the talk button. &quot;Are you seeing heavy action at the castle?&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "&quot;Negative,&quot; says Naya.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "&quot;Okay, because&mdash;&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "I hear a sudden commotion below, prompting me to move to the opposing balcony: the one facing the lake, and just as I do, the same siren blares over the speakers.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "My eyes squint to try to discern anything through the blistering snow: not even my old polarized snowboard goggles can help, but I can hear a clashing below.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "I look down at the screen as the drone flies so low over the city that I can hear it &mdash; the battery draining now from fifty, to forty, to twenty, all the way until it reaches five before embedding itself in a tall pine tree along the lakeshore.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "Through the slender pine needles, the black shapes are approaching, so cold that the snow renders white, racing in droves across the flat frozen expanse as the alarm blares overhead. The frontmost buildings burn. The militia struggles with something sharp and otherworldly that uses its arms as swords.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "Then a volley of bright light saturates the feed, dipping the thermocouple temperature readings to minus 200 degrees Celsius before JAX freezes to death in a fate far colder than its namesake.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "All I can do is grab the call button one last time, though I&apos;m sure they hear the siren. It takes me a while to conjure the name.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "&quot;Its the &mdash; them, they&apos;re crossing the ice,&quot; I say, but there&apos;s no answer. &quot;Katiya? Katiya!&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "&quot;We need to get out of here,&quot; Rayna says, as the commotion grows somewhere far below. The aged window glass at the far bottom of the clocktower shatters inward. Something fumbles at the steel door. Rayna approaches the western balcony, kicking the old railing to splinters to expose the eaves of a neighboring house maybe half a story down.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "I try to remember the different types of powder from a hundred ski trips as I steel myself to jump the gap, too afraid to look down the long shaft again as the pulley rope wavers, and something indiscernible chatters below.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "Rayna cuts the rope, then gestures for me to leap to the adjoining roof. &quot;You first. I&apos;m the one that has to protect you.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyCody",
+         "I don&apos;t protest, nor do I allow myself to check the distance. Leaving everything behind except the last Essence rifle &mdash; strapped across my shoulder &mdash; I race for the gap to launch myself skyward like the drone I threw moments earlier.",
          true,
          false,
          false

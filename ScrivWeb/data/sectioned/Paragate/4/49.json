@@ -650,39 +650,315 @@
    [
       [
          "BodyKatiya",
-         "With no time to be formally legitimized, Katiya throws herself into directing the defense in mixed common clothes and Guard armor. She distributes comms, coordinates with Aldrin, and begins leading people more powerful than she is. ",
+         "The sirens stopped when I was halfway to the base, and it was hard to notice with the loudness of the city scrambling in preparation. Some families pack enough provisions and possessions to survive in the south. Others that have spanned generations dig in for whatever conflict awaits.",
          true,
          false,
          false
       ],
-      [
-         "EndOfScene",
-         " ",
-         true,
-         false,
-         false
-      ]
-   ],
-   [
-      [
-         "BodyCody",
-         "Cody bundles himself in Jackson&apos;s old camo jacket, carries the drone into Katiya&apos;s world, and takes up overwatch from a tower. His voice over comms is shaky, but he is there, and that matters to Katiya more than she wants to admit. ",
-         true,
-         false,
-         false
-      ],
-      [
-         "EndOfScene",
-         " ",
-         true,
-         false,
-         false
-      ]
-   ],
-   [
       [
          "BodyKatiya",
-         "Katiya executes a defense that mirrors the exam she once failed, and this time Cody&apos;s drone gives her the advantage she needs. Even as comms begin to falter in the storm, it feels for one dangerous moment like they may actually survive this. ",
+         "The situation room I wait in overlooks the town from three stories high: one level above the window I shattered with Aryn, and right next to Aldrin&apos;s office. I bide my time counting the allies that legitimize me: Aldrin&apos;s tenuous confidence; my brother&apos;s rueful trust; the Masks&apos; resilient power; my friends&apos; faithful diligence; and Rayna&apos;s knowledge of the underworld.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "They gather in the room like lifelong scholars heeding the words of some small Seminarian: somewhere stuck between anxiety and annoyance, unwilling to bend their careers so easily to the words of a dropout.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "But Aldrin stands behind me as I sit at the head of the table, with a hooded Jade and Aliaki to my right, and Titus and Sylvia to my left. ",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "Without a word, I feel Aldrin tie something to my arm, and it feels uncomfortably nostalgic. I look down to find it&apos;s the golden headband from my last exam.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;We have quorum,&quot; the secretary says, and they all stand at attention instead of sitting at the table, and I know it&apos;s not because their commander is here. They look to Aldrin, refusing eye contact with anyone lower than his chest. ",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "One officer speaks the first word, and suddenly it&apos;s everybody rushing to propose the same thing. &quot;Motion to discuss,&quot; is the common phrase, and they word the motion in a dozen different strings of verbal cacophony.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Seconded,&quot; replies just as many of them.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Yes, that&apos;s what we&apos;re here for,&quot; Aldrin says. &quot;Limited resources, and a burgeoning front of a war that none of us could have expected.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "One general points the motion. &quot;There already exists procedure in the Gaffesend addendum of the Valensend handbook. This meeting requires no,&quot; and he looks at us, &quot;unqualified visitors to interlope on higher matters.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "The others nod, stone-faced and resilient to showing any feeling. But Aldrin responds.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Five pages. Two of them maps, and three of them specifying exactly nothing about the west. Tell me, when was the last time we went to war with the Ahkvasa?&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "The general counts, as the others look down at Jade: maybe most of them haven&apos;t even seen an Ahkvasan up until now. &quot;A hundred and seventy years.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;One hundred and seventy-six,&quot; Aldrin says. &quot;That aside, the Valensend handbook is written with only one enemy in mind. The Ahkvasan matter is only listed as a rare contingency &mdash; in case of &apos;separatist adversaries.&apos; And this is no small party.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;How many?&quot; Another asks.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "Aldrin looks down at me. I look to Jade and Aliaki, and then my voice cracks.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Three hundred or so.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Or so?&quot; They say. ",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "But I dig in instead of letting go this fast. I gesture to Jade.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Our Ahkvasan contact says this attack holds no semblance of standard strategy. The new royalty threw out the rulebook. They expect to surprise us with little resistance, and their intelligence on Gaffesend is outdated: more than half a century, back when we last traded with outer villages before their agrarian revolution&mdash;&quot; I can feel them all staring at me. &quot;As, uh, Jade said. But it&apos;s on good authority.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;So just a friend,&quot; they say. &quot;Your friends here.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I can feel my &quot;friends&quot; and their anger rise quickly, but I still temper my words. &quot;Not just friends, but Chosen Masks, general.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;And how do we trust the words of a cat?&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "Jade stands to attention, slamming her fist on the table. After hesitating, she withdraws her hood to expose something that any of them would immediately understand.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "Her golden strands of fur shimmer in the light. &quot;I am the rightful heir to the Ahkvasan throne. My end is not giving information for money, general. It is reclaiming a wrongfully-abdicated throne and saving my people from vengeful rule.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I find a space to enter. &quot;The Ahkvasa strike without precedent, but so does Gaffesend have that same advantage. I&apos;m not asking for authority, or even forgiveness for the past. I&apos;m just asking for you to deploy your wisdom over my insight.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I feel Aldrin&apos;s cold glare over my shoulder, and then they begin to sit at the table. Aldrin joins when the last member takes a seat, then he starts us off.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;So. What do we have, and what&apos;s approaching?&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I share my intelligence. The four other Masks introduce themselves and share their or advantages. In the matter of an hour, we define choke points, and I gently advise not spreading ourselves too thin, but choosing tactically.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "Jade says they are after destruction. To send a message to the Chymaera of their new allegiance, and to bring a bastard sense of newfound national pride. ",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "We&apos;ll send three-quarters of the reserves and all the Guard. The militia coordinator enlists about a hundred to defend the middle ground and the city, and the other quarter on reserve will aid their defense of the heart.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "The central tower will be the bellwether of this conflict: the center of motion, and if it falls,  with Blackwater gone, so will our grasp of the north.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "The edicts are put to action without hesitation. It&apos;s the next move of every officer as soon as they leave, and when the room thins, Aldrin takes me in confidence before he returns to his office.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;The world spins and spins without any true pattern &mdash; our careers are staked on rhythm and prediction. But sometimes the entire spinning world rotates about one point for a little while. And that point right now is you.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "I swallow hard when it&apos;s time to put my words to action. Maybe I&apos;d have another panic attack if the windows weren&apos;t cracked to let in a little bit of the cold winter air.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "The four Masks leave the room, and all that remain are just a couple generals scribbling in their field notebooks, mouthing words as they stare at the map on the table. One of the new generals approaches me once he&apos;s sure the others have left.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Impressive, Katiya. You&apos;ve come a long way.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Thanks,&quot; I say.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Are you the one from Hillfar?&quot; He asks.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;That&apos;s right,&quot; I say.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;I used to serve over there when I was young. It took a long time to get through to Gaffesend. And I can see you took your own path to return.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;I still have debts to pay,&quot; I say.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;That you do.&quot; He clasps my hand and I feel a familiar tinge of frost. &quot;Just know there are people out there still counting on you: even if you&apos;re the last one left.&quot;",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;Sure,&quot; I say, only beginning to feel how the cold lingers.",
+         true,
+         false,
+         false
+      ],
+      [
+         "BodyKatiya",
+         "&quot;I never stopped counting, Katiya,&quot; he calls. &quot;And maybe someday soon, we&apos;ll get to zero.&quot;",
          true,
          false,
          false
