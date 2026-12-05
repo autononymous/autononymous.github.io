@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>ProseMark Reader</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="reader" class="reader-shell" data-mode="light">
+    <header class="reader-toolbar" aria-label="Reader controls">
+      <div class="reader-brand" aria-label="ProseMark Reader">
+        <span class="reader-brand-mark" aria-hidden="true">✦</span>
+        <span>ProseMark</span>
+      </div>
+
+      <div class="reader-controls" role="group" aria-label="Reading settings">
+        <button class="control-button" type="button" data-action="font-down" aria-label="Decrease text size" title="Decrease text size">A−</button>
+        <output id="font-size-label" class="control-value" aria-live="polite">100%</output>
+        <button class="control-button" type="button" data-action="font-up" aria-label="Increase text size" title="Increase text size">A+</button>
+        <span class="control-divider" aria-hidden="true"></span>
+        <button class="control-button" type="button" data-action="spacing-down" aria-label="Decrease line spacing" title="Decrease line spacing">↕−</button>
+        <button class="control-button" type="button" data-action="spacing-up" aria-label="Increase line spacing" title="Increase line spacing">↕+</button>
+        <button class="control-button" type="button" data-action="theme" aria-label="Toggle dark mode" title="Toggle dark mode"><span aria-hidden="true">◐</span><span class="sr-only">Dark mode</span></button>
+        <button class="control-button" type="button" data-action="fullscreen" aria-label="Enter fullscreen" title="Enter fullscreen"><span aria-hidden="true">⛶</span><span class="sr-only">Fullscreen</span></button>
+      </div>
+    </header>
+
+    <div id="status" class="reader-status" role="status" aria-live="polite">Loading chapter…</div>
+
+    <article id="content" class="reader-content" aria-busy="true"></article>
+  </main>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
