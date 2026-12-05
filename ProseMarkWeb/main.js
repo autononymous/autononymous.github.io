@@ -1530,7 +1530,11 @@ class ChapterBinder {
                     }
                     wasEOL = isEOL;
                 });
-                chapterContent += `<div class='section' id='${SectionID}'> ${sectionContent} </div>`;
+                // Keep the resolved POV on the scene itself.  The ProseMark partition
+                // is authoritative for mixed-POV chapters; the legacy TOC only has a
+                // reliable scene voice for older Scrivener exports.
+                const sceneTheme = this.escapeProseMarkText(sceneStyle);
+                chapterContent += `<div class='section' id='${SectionID}' data-theme='${sceneTheme}'> ${sectionContent} </div>`;
                 thisSection += 1;
             });
             // Actual deployment of chapter content to target element.
@@ -1925,6 +1929,7 @@ class ThemeDriver {
      * @returns The computed {@link ScrollBreaks}.
      */
     getScrollBreaks(doReport = true) {
+        var _a;
         if (!this.TextContainer) {
             console.warn("ThemeDriver.getScrollBreaks\n", "Text container not found.");
             return [];
@@ -1947,8 +1952,20 @@ class ThemeDriver {
             console.warn("ThemeDriver.getScrollBreaks\n", "No .section nodes found under the text container.");
             return [];
         }
-        // IMPORTANT NOTE: The character tag for each break defines the theme for the NEXT section.
-        this.ScrollBreaks = [{ Theme: this.DataCard.Data.TOC.Character[0], atPercent: 0, atPoint: 0, scenenum: 1 }];
+        // ProseMark scenes carry their resolved POV on the section element.  Read
+        // that value here so a chapter such as Cody -> Katiya -> Cody produces
+        // the same theme sequence during scrolling.  The TOC remains a fallback
+        // for legacy Scrivener JSON that has no data-theme attribute.
+        const tocThemes = Array.isArray((_a = this.DataCard.Data.TOC) === null || _a === void 0 ? void 0 : _a.Character)
+            ? this.DataCard.Data.TOC.Character
+            : [];
+        const sceneThemes = sceneContainers.map((section, index) => {
+            var _a, _b, _c;
+            const sectionTheme = String((_a = section.dataset.theme) !== null && _a !== void 0 ? _a : "").trim();
+            const tocTheme = String((_c = (_b = tocThemes[index]) !== null && _b !== void 0 ? _b : tocThemes[0]) !== null && _c !== void 0 ? _c : "Default").trim();
+            return sectionTheme || tocTheme || "Default";
+        });
+        this.ScrollBreaks = [{ Theme: sceneThemes[0], atPercent: 0, atPoint: 0, scenenum: 1 }];
         let sceneHeightSum = 0;
         let sceneNumber = 1;
         for (let i = 1; i < sceneContainers.length; i++) {
@@ -1956,7 +1973,7 @@ class ThemeDriver {
             sceneHeightSum += sceneContainers[i - 1].getBoundingClientRect().height;
             const scrollPercent = (sceneHeightSum / this.TravelHeight) * 100;
             this.ScrollBreaks.push({
-                Theme: this.DataCard.Data.TOC.Character[i],
+                Theme: sceneThemes[i],
                 atPercent: scrollPercent,
                 atPoint: sceneHeightSum,
                 scenenum: sceneNumber,
@@ -1964,7 +1981,7 @@ class ThemeDriver {
         }
         // Push the final value at the end of travel (constant theme).
         this.ScrollBreaks.push({
-            Theme: this.DataCard.Data.TOC.Character[sceneContainers.length - 1],
+            Theme: sceneThemes[sceneContainers.length - 1],
             atPercent: 100,
             atPoint: this.TravelHeight,
             scenenum: sceneNumber,
@@ -2053,6 +2070,7 @@ class ThemeDriver {
      * @returns A {@link LookingAtThis} info object (voice, percent, keyframe progress, scene index).
      */
     getFrame(scrollPosition = null) {
+        var _a, _b;
         const frameInfo = {
             voice: "Default",
             position: 0,
@@ -2076,7 +2094,7 @@ class ThemeDriver {
         const darkTheme = this.DataCard.NightMode ? "Dark" : "Light";
         const currentKey = this.findKeyframe(scrollPosition);
         if (currentKey == null) {
-            frameInfo.voice = this.DataCard.Data.TOC.Character[0];
+            frameInfo.voice = (_b = (_a = this.ScrollBreaks[0]) === null || _a === void 0 ? void 0 : _a.Theme) !== null && _b !== void 0 ? _b : "Default";
             return frameInfo;
         }
         frameInfo.scene = currentKey.scenenum;

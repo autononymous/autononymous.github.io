@@ -1594,7 +1594,11 @@ class ChapterBinder {
                 }
                 wasEOL = isEOL;              
             });            
-            chapterContent += `<div class='section' id='${SectionID}'> ${sectionContent} </div>`;
+            // Keep the resolved POV on the scene itself.  The ProseMark partition
+            // is authoritative for mixed-POV chapters; the legacy TOC only has a
+            // reliable scene voice for older Scrivener exports.
+            const sceneTheme = this.escapeProseMarkText(sceneStyle);
+            chapterContent += `<div class='section' id='${SectionID}' data-theme='${sceneTheme}'> ${sectionContent} </div>`;
             thisSection += 1;            
         });
         // Actual deployment of chapter content to target element.
@@ -2076,8 +2080,20 @@ class ThemeDriver {
             return [];
         }
 
-        // IMPORTANT NOTE: The character tag for each break defines the theme for the NEXT section.
-        this.ScrollBreaks = [{ Theme: this.DataCard.Data.TOC.Character[0], atPercent: 0, atPoint: 0, scenenum: 1 }];
+        // ProseMark scenes carry their resolved POV on the section element.  Read
+        // that value here so a chapter such as Cody -> Katiya -> Cody produces
+        // the same theme sequence during scrolling.  The TOC remains a fallback
+        // for legacy Scrivener JSON that has no data-theme attribute.
+        const tocThemes = Array.isArray(this.DataCard.Data.TOC?.Character)
+            ? this.DataCard.Data.TOC.Character
+            : [];
+        const sceneThemes = sceneContainers.map((section, index) => {
+            const sectionTheme = String(section.dataset.theme ?? "").trim();
+            const tocTheme = String(tocThemes[index] ?? tocThemes[0] ?? "Default").trim();
+            return sectionTheme || tocTheme || "Default";
+        });
+
+        this.ScrollBreaks = [{ Theme: sceneThemes[0], atPercent: 0, atPoint: 0, scenenum: 1 }];
 
         let sceneHeightSum = 0;
         let sceneNumber = 1;
@@ -2088,7 +2104,7 @@ class ThemeDriver {
 
             const scrollPercent = (sceneHeightSum / this.TravelHeight) * 100;
             this.ScrollBreaks.push({
-                Theme: this.DataCard.Data.TOC.Character[i],
+                Theme: sceneThemes[i],
                 atPercent: scrollPercent,
                 atPoint: sceneHeightSum,
                 scenenum: sceneNumber,
@@ -2097,7 +2113,7 @@ class ThemeDriver {
 
         // Push the final value at the end of travel (constant theme).
         this.ScrollBreaks.push({
-            Theme: this.DataCard.Data.TOC.Character[sceneContainers.length - 1],
+            Theme: sceneThemes[sceneContainers.length - 1],
             atPercent: 100,
             atPoint: this.TravelHeight,
             scenenum: sceneNumber,
@@ -2231,7 +2247,7 @@ class ThemeDriver {
         const currentKey = this.findKeyframe(scrollPosition);
 
         if (currentKey == null) {
-            frameInfo.voice = this.DataCard.Data.TOC.Character[0];
+            frameInfo.voice = this.ScrollBreaks[0]?.Theme ?? "Default";
             return frameInfo;
         }
 
