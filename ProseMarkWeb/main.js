@@ -752,7 +752,7 @@ class StoryConfig {
         Object.entries(this.config.Styles).forEach((entry) => {
             this.TagConfig[entry[0]] = entry[1].SettingTagPrefs;
         });
-        console.error(this.TagConfig);
+        console.debug("StoryConfig.constructor\n", "Loaded setting-tag preferences.", this.TagConfig);
         return;
     }
     doesThemeExist(characterName, ignoreDefault = false) {
