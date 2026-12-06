@@ -13,6 +13,8 @@ The reader does not request the table of contents, StoryConfig, maps, announceme
 
 There are no runtime package dependencies or remote font requests; the reader uses local system font fallbacks.
 
+The toolbar uses `logo-prosemark.png`, the supplied ProseMark mark, in a compact white tile so it remains readable in both light and dark mode. A small CSS hue shift keeps the teal aligned with the reader palette.
+
 ## Local preview
 
 Serve the repository root over HTTP so the chapter JSON can be fetched:

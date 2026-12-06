@@ -80,9 +80,15 @@ button {
   text-transform: uppercase;
 }
 
-.reader-brand-mark {
-  color: var(--reader-accent);
-  font-size: 1.1rem;
+.reader-brand-logo {
+  display: block;
+  width: 2.2rem;
+  height: 1.8rem;
+  padding: 0.1rem;
+  border-radius: 0.35rem;
+  background: #fff;
+  object-fit: contain;
+  filter: hue-rotate(12deg) saturate(1.15);
 }
 
 .reader-controls {
